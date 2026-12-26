@@ -2,6 +2,8 @@
 
 Taksira menaksir harga iklan mobil bekas di Inggris dari spesifikasinya, lengkap dengan kisaran harganya. Aplikasinya dibuat dengan Streamlit.
 
+**Coba aplikasinya: [taksira.streamlit.app](https://taksira.streamlit.app)**. Kalau lama tidak dibuka, aplikasinya tertidur dan perlu dibangunkan dulu lewat tombol di layarnya.
+
 <p>
   <img src="gambar/tampilan/hasil_laptop.webp" alt="Hasil taksiran Volkswagen Golf 2019 di laptop: £22.814" width="70%">
   <img src="gambar/tampilan/hasil_hp.webp" alt="Hasil taksiran yang sama di HP" width="21%">

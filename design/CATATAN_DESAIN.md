@@ -31,7 +31,8 @@ Kalau ada keputusan baru yang mengubah salah satu baris di bawah, perbarui baris
 - Baris bacaan di Tentang paling panjang sekitar 80 huruf.
 
 ### HP (lebar sampai 640 piksel)
-- Menu melayang di bawah dan tidak tembus pandang.
+- Menu melayang di bawah dan tidak tembus pandang. Jaraknya 54 piksel dari tepi bawah, supaya tidak tertutup lencana Streamlit Cloud.
+- Kartu isian paling pendek 470 piksel. Tanpa itu, halaman sempat memendek saat isian langkah berikutnya dimuat dari server, lalu layar melompat ke atas dan tombolnya hilang dari layar.
 - Di langkah pertama, kartu mobil di atas dan pendek, jadi pilihan merek langsung terlihat.
 - "Ubah mesin" dan "Ubah pemakaian" dibuka di pertanyaannya, bukan di atas halaman.
 - Mulai lebar 375, bahan bakar dan transmisi masing-masing satu baris.

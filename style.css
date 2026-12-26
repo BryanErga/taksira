@@ -360,9 +360,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--tinta) !importa
 }
 /* ---------- HP ---------- */
 @media (max-width: 640px) {
-  [data-testid="stMainBlockContainer"] { padding: .85rem .85rem 7rem; }
-  /* Menu melayang di bawah: hanya halaman aktif yang memakai tulisan */
-  .st-key-menu { position: fixed; z-index: 100; left: 50%; bottom: 16px; transform: translateX(-50%); padding: 6px; box-shadow: 0 10px 34px rgba(16, 17, 20, .28); }
+  [data-testid="stMainBlockContainer"] { padding: .85rem .85rem 9.5rem; }
+  /* Menu melayang di bawah: hanya halaman aktif yang memakai tulisan. Jaraknya 54px supaya di atas lencana Streamlit Cloud (tinggi 46px) */
+  .st-key-menu { position: fixed; z-index: 100; left: 50%; bottom: 54px; transform: translateX(-50%); padding: 6px; box-shadow: 0 10px 34px rgba(16, 17, 20, .28); }
   .st-key-menu a { min-height: 48px; padding: 0 20px; }
   .st-key-menu [class*="st-key-menu_"]:not([class*="_kini"]) a p { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .kepala h1 { font-size: 1.85rem; }
@@ -387,7 +387,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--tinta) !importa
   .studio.awal small { grid-column: 1 / -1; margin: 4px 0 0; }
   .kotak { padding: 10px; }
   [class*="st-key-isi_"], .lembar { border-radius: 24px; padding: 20px 16px; }
-  .st-key-isi_formulir { min-height: 0; }
+  /* Hampir setinggi langkah terpendek: saat isian langkah berikutnya masih dimuat, halaman tidak memendek dan tidak melompat ke atas */
+  .st-key-isi_formulir { min-height: 470px; }
   /* Keempat bahan bakar dan ketiga transmisi muat dalam satu baris */
   [data-testid="stButtonGroup"] [role="radiogroup"] { gap: 6px; }
   [data-testid="stButtonGroup"] button { padding: 0 9px; }
