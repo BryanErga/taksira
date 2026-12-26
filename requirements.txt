@@ -1,0 +1,7 @@
+# Python 3.12. Hanya paket untuk aplikasi (app.py): berkas ini yang dipasang Streamlit Cloud.
+# Untuk notebook, pakai requirements-notebook.txt.
+streamlit==1.67.0
+pandas==3.1.0
+numpy==2.5.4
+scikit-learn==1.9.1  # model tersimpan harus dibuka dengan versi yang sama
+joblib==1.6.0

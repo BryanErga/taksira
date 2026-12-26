@@ -1,0 +1,7 @@
+# Python 3.12, env conda: dm_usedcars. Paket aplikasi ditambah paket yang hanya dipakai notebook.
+-r requirements.txt
+matplotlib==3.11.1
+seaborn==0.13.2
+shap==0.54.1       # penjelasan model (bagian 7 notebook sederhana)
+jinja2==3.1.6       # tabel kamus data di 2.1 (df.style)
+ipykernel==7.3.0    # menjalankan notebook

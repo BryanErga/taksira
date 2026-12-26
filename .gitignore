@@ -1,0 +1,21 @@
+# Data mentah: hak redistribusinya tidak jelas, cara unduh ada di README
+Dataset/
+usedcars.zip
+
+# Python dan Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Rahasia
+.env
+.streamlit/secrets.toml
+
+# Hak cipta orang lain: materi kuliah dan PDF jurnal
+file_materi/
+reference/**/*.pdf
+
+# Sistem operasi
+Thumbs.db
+.DS_Store
+desktop.ini

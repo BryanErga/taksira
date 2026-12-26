@@ -1,0 +1,4657 @@
+brand,model,engineSize,fuelType,year,mpg,tax,iklan
+audi,A1,1.0,Petrol,2015,67.3,0,18
+audi,A1,1.0,Petrol,2016,67.3,0,76
+audi,A1,1.0,Petrol,2017,67.3,145,59
+audi,A1,1.0,Petrol,2018,62.8,150,19
+audi,A1,1.0,Petrol,2019,47.9,145,86
+audi,A1,1.0,Petrol,2020,47.9,145,36
+audi,A1,1.2,Petrol,2012,55.4,30,1
+audi,A1,1.2,Petrol,2013,55.4,30,6
+audi,A1,1.2,Petrol,2014,55.4,30,3
+audi,A1,1.4,Petrol,2010,53.3,125,1
+audi,A1,1.4,Petrol,2011,53.3,125,1
+audi,A1,1.4,Petrol,2012,52.3,125,5
+audi,A1,1.4,Petrol,2013,53.3,125,25
+audi,A1,1.4,Petrol,2014,53.3,125,30
+audi,A1,1.4,Petrol,2015,56.5,30,75
+audi,A1,1.4,Petrol,2016,56.5,30,143
+audi,A1,1.4,Petrol,2017,56.5,145,125
+audi,A1,1.4,Petrol,2018,55.4,145,42
+audi,A1,1.5,Petrol,2019,44.8,145,33
+audi,A1,1.5,Petrol,2020,44.8,145,33
+audi,A1,1.6,Diesel,2011,70.6,20,1
+audi,A1,1.6,Diesel,2012,74.3,0,8
+audi,A1,1.6,Diesel,2013,74.3,0,15
+audi,A1,1.6,Diesel,2014,74.3,0,10
+audi,A1,1.6,Diesel,2015,80.7,0,46
+audi,A1,1.6,Diesel,2016,76.3,0,55
+audi,A1,1.6,Diesel,2017,76.3,0,25
+audi,A1,1.6,Diesel,2018,76.4,148,4
+audi,A1,2.0,Diesel,2012,68.9,20,3
+audi,A1,2.0,Diesel,2013,68.9,20,1
+audi,A1,2.0,Diesel,2014,68.9,20,2
+audi,A1,2.0,Petrol,2014,39.8,235,1
+audi,A1,2.0,Petrol,2015,39.8,235,8
+audi,A1,2.0,Petrol,2016,40.1,218,6
+audi,A1,2.0,Petrol,2017,39.8,150,8
+audi,A1,2.0,Petrol,2018,39.2,145,1
+audi,A1,2.0,Petrol,2019,40.9,145,42
+audi,A1,2.0,Petrol,2020,40.4,145,2
+audi,A2,1.4,Diesel,2003,65.7,30,1
+audi,A3,1.0,Petrol,2016,60.1,20,18
+audi,A3,1.0,Petrol,2017,60.1,145,27
+audi,A3,1.0,Petrol,2018,60.1,145,11
+audi,A3,1.0,Petrol,2019,47.1,145,18
+audi,A3,1.0,Petrol,2020,49.6,150,5
+audi,A3,1.2,Petrol,2013,57.6,30,1
+audi,A3,1.2,Petrol,2014,57.6,30,8
+audi,A3,1.2,Petrol,2015,57.0,30,4
+audi,A3,1.2,Petrol,2016,56.5,30,3
+audi,A3,1.4,Hybrid,2014,188.3,0,1
+audi,A3,1.4,Hybrid,2015,176.6,0,7
+audi,A3,1.4,Hybrid,2016,176.6,0,3
+audi,A3,1.4,Hybrid,2020,141.3,135,2
+audi,A3,1.4,Petrol,2008,43.5,160,1
+audi,A3,1.4,Petrol,2009,48.7,150,1
+audi,A3,1.4,Petrol,2010,48.7,145,1
+audi,A3,1.4,Petrol,2013,54.3,30,11
+audi,A3,1.4,Petrol,2014,60.1,20,17
+audi,A3,1.4,Petrol,2015,58.9,30,47
+audi,A3,1.4,Petrol,2016,58.9,30,114
+audi,A3,1.4,Petrol,2017,60.1,30,75
+audi,A3,1.4,Petrol,2018,58.9,145,1
+audi,A3,1.5,Petrol,2017,55.4,145,41
+audi,A3,1.5,Petrol,2018,55.4,145,57
+audi,A3,1.5,Petrol,2019,42.2,145,122
+audi,A3,1.5,Petrol,2020,43.5,145,11
+audi,A3,1.6,Diesel,2010,68.9,20,1
+audi,A3,1.6,Diesel,2011,65.7,30,2
+audi,A3,1.6,Diesel,2012,68.9,20,3
+audi,A3,1.6,Diesel,2013,74.3,0,13
+audi,A3,1.6,Diesel,2014,74.3,0,18
+audi,A3,1.6,Diesel,2015,74.3,0,56
+audi,A3,1.6,Diesel,2016,74.3,0,71
+audi,A3,1.6,Diesel,2017,70.6,145,51
+audi,A3,1.6,Diesel,2018,68.1,145,12
+audi,A3,1.6,Diesel,2019,51.8,145,146
+audi,A3,1.6,Diesel,2020,52.3,145,9
+audi,A3,1.6,Petrol,2005,35.3,240,1
+audi,A3,1.6,Petrol,2009,40.9,200,3
+audi,A3,1.6,Petrol,2010,40.9,200,3
+audi,A3,1.6,Petrol,2012,40.9,205,3
+audi,A3,1.8,Petrol,1998,30.4,265,1
+audi,A3,1.8,Petrol,2008,38.0,248,2
+audi,A3,1.8,Petrol,2012,50.4,125,2
+audi,A3,1.8,Petrol,2013,50.4,125,7
+audi,A3,1.8,Petrol,2014,50.4,125,4
+audi,A3,1.8,Petrol,2015,43.5,160,5
+audi,A3,1.8,Petrol,2016,42.8,200,4
+audi,A3,1.9,Diesel,2003,44.5,240,1
+audi,A3,1.9,Diesel,2007,53.3,145,1
+audi,A3,1.9,Diesel,2008,53.3,150,1
+audi,A3,1.9,Diesel,2009,55.4,150,1
+audi,A3,2.0,Diesel,2007,48.7,200,1
+audi,A3,2.0,Diesel,2008,48.7,200,3
+audi,A3,2.0,Diesel,2009,53.3,148,4
+audi,A3,2.0,Diesel,2010,55.4,135,3
+audi,A3,2.0,Diesel,2011,64.2,30,2
+audi,A3,2.0,Diesel,2012,64.2,30,4
+audi,A3,2.0,Diesel,2013,67.3,20,15
+audi,A3,2.0,Diesel,2014,67.3,20,20
+audi,A3,2.0,Diesel,2015,68.1,20,66
+audi,A3,2.0,Diesel,2016,65.7,20,73
+audi,A3,2.0,Diesel,2017,65.7,145,51
+audi,A3,2.0,Diesel,2018,62.8,145,7
+audi,A3,2.0,Diesel,2019,51.4,145,46
+audi,A3,2.0,Diesel,2020,55.4,145,5
+audi,A3,2.0,Petrol,2005,38.1,240,1
+audi,A3,2.0,Petrol,2006,36.7,305,1
+audi,A3,2.0,Petrol,2007,31.0,325,1
+audi,A3,2.0,Petrol,2008,37.7,260,1
+audi,A3,2.0,Petrol,2009,39.2,235,1
+audi,A3,2.0,Petrol,2011,39.2,235,1
+audi,A3,2.0,Petrol,2014,40.6,200,2
+audi,A3,2.0,Petrol,2015,40.4,202,8
+audi,A3,2.0,Petrol,2016,43.5,160,27
+audi,A3,2.0,Petrol,2017,43.5,145,56
+audi,A3,2.0,Petrol,2018,43.5,145,21
+audi,A3,2.0,Petrol,2019,34.9,145,77
+audi,A3,2.0,Petrol,2020,34.5,145,9
+audi,A3,2.5,Petrol,2016,34.9,300,2
+audi,A3,2.5,Petrol,2018,43.5,145,1
+audi,A4,1.4,Petrol,2016,53.3,125,20
+audi,A4,1.4,Petrol,2017,51.4,145,69
+audi,A4,1.4,Petrol,2018,51.4,145,67
+audi,A4,1.8,Petrol,2005,33.6,300,1
+audi,A4,1.8,Petrol,2011,39.8,200,1
+audi,A4,1.8,Petrol,2013,46.6,175,4
+audi,A4,1.8,Petrol,2015,47.6,152,2
+audi,A4,2.0,Diesel,2006,46.0,218,2
+audi,A4,2.0,Diesel,2007,33.2,325,1
+audi,A4,2.0,Diesel,2008,51.4,160,3
+audi,A4,2.0,Diesel,2009,55.4,145,1
+audi,A4,2.0,Diesel,2010,53.3,142,2
+audi,A4,2.0,Diesel,2011,61.4,30,3
+audi,A4,2.0,Diesel,2012,62.8,30,5
+audi,A4,2.0,Diesel,2013,61.4,30,26
+audi,A4,2.0,Diesel,2014,61.4,30,29
+audi,A4,2.0,Diesel,2015,61.4,30,55
+audi,A4,2.0,Diesel,2016,70.6,20,195
+audi,A4,2.0,Diesel,2017,67.3,145,123
+audi,A4,2.0,Diesel,2018,64.2,145,18
+audi,A4,2.0,Diesel,2019,48.7,145,136
+audi,A4,2.0,Diesel,2020,49.6,145,15
+audi,A4,2.0,Petrol,2005,34.9,300,1
+audi,A4,2.0,Petrol,2006,34.0,300,1
+audi,A4,2.0,Petrol,2007,34.9,305,1
+audi,A4,2.0,Petrol,2012,47.1,145,3
+audi,A4,2.0,Petrol,2013,43.8,172,2
+audi,A4,2.0,Petrol,2014,42.2,200,1
+audi,A4,2.0,Petrol,2016,49.6,125,19
+audi,A4,2.0,Petrol,2017,50.4,145,32
+audi,A4,2.0,Petrol,2018,44.8,145,11
+audi,A4,2.0,Petrol,2019,38.7,145,128
+audi,A4,2.0,Petrol,2020,39.2,145,35
+audi,A4,2.5,Diesel,2004,36.2,315,1
+audi,A4,3.0,Diesel,2005,36.7,325,1
+audi,A4,3.0,Diesel,2008,34.6,318,2
+audi,A4,3.0,Diesel,2013,49.6,150,1
+audi,A4,3.0,Diesel,2014,46.8,202,2
+audi,A4,3.0,Diesel,2015,43.8,200,2
+audi,A4,3.0,Diesel,2016,59.5,125,14
+audi,A4,3.0,Diesel,2017,55.4,145,9
+audi,A4,3.0,Diesel,2019,40.4,145,22
+audi,A4,3.0,Diesel,2020,39.5,145,22
+audi,A4,3.0,Petrol,2011,29.4,325,1
+audi,A4,3.0,Petrol,2014,34.2,300,2
+audi,A4,3.0,Petrol,2015,35.8,260,1
+audi,A4,3.0,Petrol,2017,38.2,145,12
+audi,A4,3.0,Petrol,2018,36.7,145,13
+audi,A4,3.2,Petrol,2009,30.7,325,1
+audi,A4,4.2,Petrol,2006,22.8,570,1
+audi,A5,1.4,Petrol,2018,52.3,145,4
+audi,A5,1.4,Petrol,2019,53.3,145,1
+audi,A5,1.8,Petrol,2009,39.8,235,1
+audi,A5,1.8,Petrol,2010,39.8,200,1
+audi,A5,1.8,Petrol,2013,49.6,148,2
+audi,A5,1.8,Petrol,2014,48.7,145,1
+audi,A5,1.8,Petrol,2015,46.4,152,2
+audi,A5,1.8,Petrol,2016,44.8,165,3
+audi,A5,2.0,Diesel,2010,49.6,165,1
+audi,A5,2.0,Diesel,2011,49.6,160,4
+audi,A5,2.0,Diesel,2012,60.1,125,5
+audi,A5,2.0,Diesel,2013,60.1,30,15
+audi,A5,2.0,Diesel,2014,58.9,125,28
+audi,A5,2.0,Diesel,2015,57.6,125,42
+audi,A5,2.0,Diesel,2016,56.5,145,61
+audi,A5,2.0,Diesel,2017,65.7,145,70
+audi,A5,2.0,Diesel,2018,67.3,145,16
+audi,A5,2.0,Diesel,2019,49.6,145,108
+audi,A5,2.0,Diesel,2020,50.4,145,36
+audi,A5,2.0,Petrol,2009,42.8,160,1
+audi,A5,2.0,Petrol,2010,39.2,235,2
+audi,A5,2.0,Petrol,2012,40.4,200,1
+audi,A5,2.0,Petrol,2013,40.4,200,3
+audi,A5,2.0,Petrol,2015,40.9,200,3
+audi,A5,2.0,Petrol,2016,45.6,165,5
+audi,A5,2.0,Petrol,2017,49.6,145,21
+audi,A5,2.0,Petrol,2018,50.4,145,16
+audi,A5,2.0,Petrol,2019,39.8,145,141
+audi,A5,2.0,Petrol,2020,39.8,145,19
+audi,A5,2.7,Diesel,2008,42.2,235,1
+audi,A5,3.0,Diesel,2014,49.6,160,4
+audi,A5,3.0,Diesel,2015,44.8,200,7
+audi,A5,3.0,Diesel,2016,44.8,200,3
+audi,A5,3.0,Diesel,2017,60.1,145,8
+audi,A5,3.0,Diesel,2018,58.9,145,5
+audi,A5,3.0,Diesel,2020,40.9,150,1
+audi,A5,3.0,Petrol,2013,34.9,300,1
+audi,A5,3.0,Petrol,2014,34.9,300,3
+audi,A5,3.0,Petrol,2015,35.8,260,5
+audi,A5,3.0,Petrol,2016,35.8,260,5
+audi,A5,3.0,Petrol,2017,37.7,150,13
+audi,A5,3.0,Petrol,2018,36.7,148,4
+audi,A6,1.8,Petrol,2018,47.9,145,7
+audi,A6,2.0,Diesel,2007,42.2,222,2
+audi,A6,2.0,Diesel,2008,44.1,200,1
+audi,A6,2.0,Diesel,2010,49.6,160,4
+audi,A6,2.0,Diesel,2012,56.5,145,3
+audi,A6,2.0,Diesel,2013,56.5,145,12
+audi,A6,2.0,Diesel,2014,62.8,30,29
+audi,A6,2.0,Diesel,2015,64.2,30,47
+audi,A6,2.0,Diesel,2016,61.4,30,130
+audi,A6,2.0,Diesel,2017,61.4,145,76
+audi,A6,2.0,Diesel,2018,60.2,145,32
+audi,A6,2.0,Diesel,2019,47.9,145,120
+audi,A6,2.0,Diesel,2020,47.9,145,7
+audi,A6,2.0,Petrol,2010,36.2,260,1
+audi,A6,2.0,Petrol,2018,40.9,150,1
+audi,A6,2.0,Petrol,2019,34.0,145,4
+audi,A6,2.0,Petrol,2020,34.0,145,3
+audi,A6,2.5,Diesel,2003,35.8,308,2
+audi,A6,2.7,Diesel,2007,39.8,300,1
+audi,A6,2.7,Diesel,2011,44.1,235,1
+audi,A6,3.0,Diesel,2011,47.1,200,1
+audi,A6,3.0,Diesel,2012,47.9,200,2
+audi,A6,3.0,Diesel,2014,44.8,202,8
+audi,A6,3.0,Diesel,2015,51.8,155,16
+audi,A6,3.0,Diesel,2016,52.3,160,28
+audi,A6,3.0,Diesel,2017,50.4,150,9
+audi,A6,3.0,Diesel,2018,45.1,145,4
+audi,A6,3.0,Diesel,2019,37.7,145,42
+audi,A6,3.0,Diesel,2020,37.7,145,1
+audi,A6,3.0,Petrol,2019,31.4,145,1
+audi,A6,3.0,Petrol,2020,30.7,150,1
+audi,A6,4.0,Petrol,2015,30.7,325,3
+audi,A6,4.0,Petrol,2016,30.7,330,1
+audi,A6,4.0,Petrol,2017,29.4,325,1
+audi,A6,4.0,Petrol,2018,29.4,145,2
+audi,A6,4.2,Petrol,2004,19.3,325,1
+audi,A7,2.0,Diesel,2019,47.1,145,9
+audi,A7,3.0,Diesel,2011,54.4,145,2
+audi,A7,3.0,Diesel,2013,47.9,200,5
+audi,A7,3.0,Diesel,2014,47.9,200,10
+audi,A7,3.0,Diesel,2015,52.3,160,8
+audi,A7,3.0,Diesel,2016,53.3,145,9
+audi,A7,3.0,Diesel,2017,52.3,145,14
+audi,A7,3.0,Diesel,2018,52.3,145,6
+audi,A7,3.0,Diesel,2019,38.2,145,22
+audi,A7,3.0,Diesel,2020,38.2,150,1
+audi,A7,3.0,Petrol,2015,37.2,260,1
+audi,A7,3.0,Petrol,2018,39.8,150,2
+audi,A7,4.0,Petrol,2015,29.7,325,1
+audi,A7,4.0,Petrol,2016,29.7,325,1
+audi,A7,4.0,Petrol,2017,29.7,148,2
+audi,A8,3.0,Diesel,2006,33.6,325,1
+audi,A8,3.0,Diesel,2011,42.8,235,1
+audi,A8,3.0,Diesel,2012,44.1,235,2
+audi,A8,3.0,Diesel,2013,44.1,235,1
+audi,A8,3.0,Diesel,2014,47.5,202,2
+audi,A8,3.0,Diesel,2015,47.9,200,6
+audi,A8,3.0,Diesel,2016,47.9,200,5
+audi,A8,3.0,Diesel,2017,48.8,145,8
+audi,A8,3.0,Diesel,2018,50.4,145,32
+audi,A8,3.0,Diesel,2019,40.4,145,20
+audi,A8,3.0,Diesel,2020,39.2,145,6
+audi,A8,3.0,Petrol,2018,37.7,145,6
+audi,A8,3.0,Petrol,2019,37.7,145,4
+audi,A8,4.0,Petrol,2013,29.7,325,1
+audi,A8,4.2,Diesel,2012,38.2,300,1
+audi,A8,4.2,Diesel,2016,38.7,300,1
+audi,Q2,1.0,Petrol,2017,55.4,150,14
+audi,Q2,1.0,Petrol,2018,55.4,145,11
+audi,Q2,1.0,Petrol,2019,47.1,145,31
+audi,Q2,1.0,Petrol,2020,44.6,145,2
+audi,Q2,1.4,Petrol,2016,52.3,125,3
+audi,Q2,1.4,Petrol,2017,52.3,145,114
+audi,Q2,1.4,Petrol,2018,52.3,145,49
+audi,Q2,1.5,Petrol,2019,40.9,145,112
+audi,Q2,1.5,Petrol,2020,43.5,145,31
+audi,Q2,1.6,Diesel,2017,64.2,145,23
+audi,Q2,1.6,Diesel,2018,64.2,145,15
+audi,Q2,1.6,Diesel,2019,49.6,145,142
+audi,Q2,1.6,Diesel,2020,46.3,145,3
+audi,Q2,2.0,Diesel,2017,57.7,145,18
+audi,Q2,2.0,Diesel,2018,58.9,145,3
+audi,Q2,2.0,Diesel,2019,46.3,145,19
+audi,Q2,2.0,Diesel,2020,44.8,145,3
+audi,Q2,2.0,Petrol,2017,44.8,150,1
+audi,Q2,2.0,Petrol,2018,44.4,145,2
+audi,Q2,2.0,Petrol,2019,33.2,145,53
+audi,Q2,2.0,Petrol,2020,32.5,145,7
+audi,Q3,1.4,Petrol,2014,47.9,145,5
+audi,Q3,1.4,Petrol,2015,47.9,145,13
+audi,Q3,1.4,Petrol,2016,47.9,145,49
+audi,Q3,1.4,Petrol,2017,47.9,145,123
+audi,Q3,1.4,Petrol,2018,48.7,145,33
+audi,Q3,1.5,Petrol,2018,38.2,145,1
+audi,Q3,1.5,Petrol,2019,39.8,145,86
+audi,Q3,1.5,Petrol,2020,40.1,145,34
+audi,Q3,2.0,Diesel,2012,48.8,180,6
+audi,Q3,2.0,Diesel,2013,49.6,160,25
+audi,Q3,2.0,Diesel,2014,49.6,165,37
+audi,Q3,2.0,Diesel,2015,52.3,150,74
+audi,Q3,2.0,Diesel,2016,52.3,145,157
+audi,Q3,2.0,Diesel,2017,55.4,145,63
+audi,Q3,2.0,Diesel,2018,56.5,145,7
+audi,Q3,2.0,Diesel,2019,45.6,145,139
+audi,Q3,2.0,Diesel,2020,47.1,145,27
+audi,Q3,2.0,Petrol,2011,38.7,235,1
+audi,Q3,2.0,Petrol,2012,38.7,235,2
+audi,Q3,2.0,Petrol,2013,36.7,260,2
+audi,Q3,2.0,Petrol,2014,36.7,260,5
+audi,Q3,2.0,Petrol,2015,40.4,202,12
+audi,Q3,2.0,Petrol,2016,40.4,200,12
+audi,Q3,2.0,Petrol,2017,40.4,145,31
+audi,Q3,2.0,Petrol,2018,40.4,145,16
+audi,Q3,2.0,Petrol,2019,31.7,145,93
+audi,Q3,2.0,Petrol,2020,31.4,145,26
+audi,Q3,2.5,Petrol,2015,32.8,325,1
+audi,Q5,2.0,Diesel,2008,42.1,230,1
+audi,Q5,2.0,Diesel,2009,42.1,235,1
+audi,Q5,2.0,Diesel,2011,41.2,232,2
+audi,Q5,2.0,Diesel,2012,47.9,200,3
+audi,Q5,2.0,Diesel,2013,47.1,200,11
+audi,Q5,2.0,Diesel,2014,47.9,200,13
+audi,Q5,2.0,Diesel,2015,47.1,200,37
+audi,Q5,2.0,Diesel,2016,47.1,200,73
+audi,Q5,2.0,Diesel,2017,55.4,145,29
+audi,Q5,2.0,Diesel,2018,56.0,145,18
+audi,Q5,2.0,Diesel,2019,38.2,145,177
+audi,Q5,2.0,Diesel,2020,38.2,145,28
+audi,Q5,2.0,Hybrid,2019,117.7,135,5
+audi,Q5,2.0,Hybrid,2020,117.7,135,5
+audi,Q5,2.0,Petrol,2009,33.2,300,1
+audi,Q5,2.0,Petrol,2010,33.2,300,1
+audi,Q5,2.0,Petrol,2011,33.4,300,2
+audi,Q5,2.0,Petrol,2013,37.7,235,3
+audi,Q5,2.0,Petrol,2014,37.7,240,7
+audi,Q5,2.0,Petrol,2015,37.7,238,4
+audi,Q5,2.0,Petrol,2016,36.5,250,4
+audi,Q5,2.0,Petrol,2017,40.4,145,17
+audi,Q5,2.0,Petrol,2018,40.4,145,23
+audi,Q5,2.0,Petrol,2019,32.1,145,55
+audi,Q5,2.0,Petrol,2020,32.1,145,19
+audi,Q5,3.0,Diesel,2009,37.6,290,1
+audi,Q5,3.0,Diesel,2010,37.6,300,1
+audi,Q5,3.0,Diesel,2012,37.6,300,1
+audi,Q5,3.0,Diesel,2013,41.5,260,4
+audi,Q5,3.0,Diesel,2014,41.5,260,11
+audi,Q5,3.0,Diesel,2015,42.8,235,19
+audi,Q5,3.0,Diesel,2016,42.2,235,35
+audi,Q5,3.0,Diesel,2017,42.2,235,5
+audi,Q5,3.0,Diesel,2018,48.7,150,1
+audi,Q5,3.0,Diesel,2019,34.5,145,14
+audi,Q5,3.0,Diesel,2020,34.5,145,20
+audi,Q5,3.0,Petrol,2017,34.0,145,15
+audi,Q5,3.0,Petrol,2018,34.0,145,16
+audi,Q5,3.0,Petrol,2019,34.0,145,3
+audi,Q7,3.0,Diesel,2008,28.8,570,1
+audi,Q7,3.0,Diesel,2011,38.2,300,1
+audi,Q7,3.0,Diesel,2012,38.2,300,4
+audi,Q7,3.0,Diesel,2013,38.2,300,7
+audi,Q7,3.0,Diesel,2014,38.2,300,6
+audi,Q7,3.0,Diesel,2015,47.9,200,11
+audi,Q7,3.0,Diesel,2016,47.9,200,34
+audi,Q7,3.0,Diesel,2017,47.9,150,19
+audi,Q7,3.0,Diesel,2018,33.2,145,22
+audi,Q7,3.0,Diesel,2019,33.2,145,128
+audi,Q7,3.0,Diesel,2020,33.2,145,18
+audi,Q7,4.0,Diesel,2016,39.2,300,3
+audi,Q7,4.0,Diesel,2017,39.2,145,21
+audi,Q7,4.0,Diesel,2018,39.2,145,24
+audi,Q7,4.0,Diesel,2019,30.1,145,3
+audi,Q7,4.0,Diesel,2020,29.4,145,7
+audi,Q7,4.1,Diesel,2012,28.5,555,1
+audi,Q7,4.1,Diesel,2014,28.5,555,1
+audi,Q8,3.0,Diesel,2018,32.8,145,6
+audi,Q8,3.0,Diesel,2019,33.6,145,37
+audi,Q8,3.0,Diesel,2020,32.8,145,7
+audi,Q8,4.0,Diesel,2019,30.7,150,4
+audi,Q8,4.0,Diesel,2020,30.7,145,1
+audi,R8,4.2,Petrol,2007,21.0,515,1
+audi,R8,4.2,Petrol,2008,21.0,580,1
+audi,R8,4.2,Petrol,2013,21.0,570,2
+audi,R8,4.2,Petrol,2014,22.8,570,1
+audi,R8,4.2,Petrol,2015,22.8,570,1
+audi,R8,5.2,Petrol,2014,21.9,575,2
+audi,R8,5.2,Petrol,2016,24.5,570,2
+audi,R8,5.2,Petrol,2018,23.0,148,2
+audi,R8,5.2,Petrol,2019,21.4,145,11
+audi,R8,5.2,Petrol,2020,21.1,145,3
+audi,RS3,2.5,Petrol,2013,31.0,325,1
+audi,RS3,2.5,Petrol,2015,34.9,300,7
+audi,RS3,2.5,Petrol,2016,34.9,300,6
+audi,RS3,2.5,Petrol,2017,34.0,145,2
+audi,RS3,2.5,Petrol,2018,34.0,145,4
+audi,RS3,2.5,Petrol,2019,30.1,145,7
+audi,RS3,2.5,Petrol,2020,29.7,145,3
+audi,RS4,2.9,Diesel,2019,33.6,150,1
+audi,RS4,2.9,Petrol,2018,32.1,145,5
+audi,RS4,2.9,Petrol,2019,29.1,145,9
+audi,RS4,2.9,Petrol,2020,29.1,145,4
+audi,RS4,4.2,Petrol,2013,26.4,555,1
+audi,RS4,4.2,Petrol,2014,26.4,555,4
+audi,RS5,2.9,Petrol,2017,32.5,145,2
+audi,RS5,2.9,Petrol,2018,32.5,145,3
+audi,RS5,2.9,Petrol,2019,29.7,145,15
+audi,RS5,4.2,Petrol,2014,26.6,555,2
+audi,RS5,4.2,Petrol,2015,26.9,555,1
+audi,RS6,4.0,Petrol,2014,28.8,555,1
+audi,RS6,4.0,Petrol,2015,29.4,325,5
+audi,RS6,4.0,Petrol,2016,29.4,325,10
+audi,RS6,4.0,Petrol,2017,29.4,148,12
+audi,RS6,4.0,Petrol,2018,29.4,150,1
+audi,RS6,4.0,Petrol,2020,22.1,150,3
+audi,RS7,4.0,Petrol,2014,28.8,555,1
+audi,S3,1.8,Petrol,2003,39.8,325,1
+audi,S3,2.0,Petrol,2014,40.9,202,2
+audi,S3,2.0,Petrol,2015,39.8,205,5
+audi,S3,2.0,Petrol,2016,43.5,160,5
+audi,S3,2.0,Petrol,2017,41.6,148,4
+audi,S3,2.0,Petrol,2018,43.5,150,1
+audi,S4,3.0,Diesel,2019,39.2,145,2
+audi,S4,3.0,Diesel,2020,39.2,145,1
+audi,S4,3.0,Petrol,2018,35.8,150,1
+audi,S4,4.2,Petrol,2005,22.4,330,1
+audi,S4,4.2,Petrol,2007,20.3,555,1
+audi,S5,3.0,Petrol,2011,30.1,325,1
+audi,S5,3.0,Petrol,2013,34.9,300,1
+audi,S5,3.0,Petrol,2014,36.7,260,1
+audi,S8,4.0,Petrol,2015,30.1,315,2
+audi,S8,4.0,Petrol,2017,29.2,352,2
+audi,SQ5,3.0,Diesel,2013,41.5,260,1
+audi,SQ5,3.0,Diesel,2014,41.5,260,2
+audi,SQ5,3.0,Diesel,2015,41.5,260,3
+audi,SQ5,3.0,Diesel,2016,42.2,235,1
+audi,SQ5,3.0,Petrol,2017,34.0,145,5
+audi,SQ7,4.0,Diesel,2017,39.2,145,7
+audi,TT,1.8,Petrol,2002,30.1,310,2
+audi,TT,1.8,Petrol,2004,30.8,325,1
+audi,TT,1.8,Petrol,2011,43.5,200,1
+audi,TT,1.8,Petrol,2012,44.1,165,1
+audi,TT,1.8,Petrol,2013,43.5,205,1
+audi,TT,1.8,Petrol,2014,44.1,165,3
+audi,TT,1.8,Petrol,2015,47.1,145,1
+audi,TT,1.8,Petrol,2016,47.1,145,25
+audi,TT,1.8,Petrol,2017,47.1,150,16
+audi,TT,1.8,Petrol,2018,47.1,150,2
+audi,TT,2.0,Diesel,2009,53.3,145,1
+audi,TT,2.0,Diesel,2010,53.3,148,2
+audi,TT,2.0,Diesel,2012,51.4,165,1
+audi,TT,2.0,Diesel,2013,53.3,148,4
+audi,TT,2.0,Diesel,2014,51.4,165,1
+audi,TT,2.0,Diesel,2015,67.3,20,14
+audi,TT,2.0,Diesel,2016,62.8,30,24
+audi,TT,2.0,Diesel,2017,62.8,145,11
+audi,TT,2.0,Diesel,2018,61.4,148,2
+audi,TT,2.0,Petrol,2007,46.4,222,2
+audi,TT,2.0,Petrol,2008,36.7,260,1
+audi,TT,2.0,Petrol,2009,36.2,300,1
+audi,TT,2.0,Petrol,2010,36.7,265,1
+audi,TT,2.0,Petrol,2011,39.8,200,1
+audi,TT,2.0,Petrol,2012,36.7,265,1
+audi,TT,2.0,Petrol,2014,36.2,262,2
+audi,TT,2.0,Petrol,2015,44.1,160,29
+audi,TT,2.0,Petrol,2016,43.5,165,17
+audi,TT,2.0,Petrol,2017,42.8,150,20
+audi,TT,2.0,Petrol,2018,42.2,148,2
+audi,TT,2.0,Petrol,2019,37.2,145,49
+audi,TT,2.0,Petrol,2020,40.6,145,14
+audi,TT,2.5,Petrol,2016,34.0,300,4
+audi,TT,2.5,Petrol,2017,34.5,145,1
+audi,TT,2.5,Petrol,2018,34.5,145,2
+audi,TT,2.5,Petrol,2019,30.7,145,8
+audi,TT,2.5,Petrol,2020,30.7,145,2
+audi,TT,3.2,Petrol,2007,28.6,560,2
+bmw,1 Series,1.5,Diesel,2015,72.4,20,42
+bmw,1 Series,1.5,Diesel,2016,78.5,0,135
+bmw,1 Series,1.5,Diesel,2017,72.4,20,64
+bmw,1 Series,1.5,Diesel,2018,53.3,145,13
+bmw,1 Series,1.5,Diesel,2019,70.6,145,59
+bmw,1 Series,1.5,Diesel,2020,57.7,145,1
+bmw,1 Series,1.5,Petrol,2015,53.3,125,11
+bmw,1 Series,1.5,Petrol,2016,53.3,125,61
+bmw,1 Series,1.5,Petrol,2017,53.3,145,59
+bmw,1 Series,1.5,Petrol,2018,37.7,145,55
+bmw,1 Series,1.5,Petrol,2019,44.1,145,149
+bmw,1 Series,1.5,Petrol,2020,42.8,145,16
+bmw,1 Series,1.6,Diesel,2013,74.3,0,8
+bmw,1 Series,1.6,Diesel,2014,74.3,0,5
+bmw,1 Series,1.6,Diesel,2015,74.3,0,1
+bmw,1 Series,1.6,Petrol,2006,37.7,260,1
+bmw,1 Series,1.6,Petrol,2008,48.7,150,1
+bmw,1 Series,1.6,Petrol,2009,44.1,205,1
+bmw,1 Series,1.6,Petrol,2012,49.6,145,2
+bmw,1 Series,1.6,Petrol,2013,49.6,145,17
+bmw,1 Series,1.6,Petrol,2014,50.4,145,18
+bmw,1 Series,1.6,Petrol,2015,50.4,145,18
+bmw,1 Series,1.6,Petrol,2016,47.5,145,2
+bmw,1 Series,2.0,Diesel,2004,49.6,200,1
+bmw,1 Series,2.0,Diesel,2005,42.8,265,1
+bmw,1 Series,2.0,Diesel,2006,49.6,200,1
+bmw,1 Series,2.0,Diesel,2007,57.6,125,1
+bmw,1 Series,2.0,Diesel,2008,58.9,110,3
+bmw,1 Series,2.0,Diesel,2009,62.8,30,1
+bmw,1 Series,2.0,Diesel,2010,60.1,125,9
+bmw,1 Series,2.0,Diesel,2011,55.4,148,2
+bmw,1 Series,2.0,Diesel,2012,62.8,30,25
+bmw,1 Series,2.0,Diesel,2013,64.2,30,46
+bmw,1 Series,2.0,Diesel,2014,64.2,30,47
+bmw,1 Series,2.0,Diesel,2015,65.7,30,67
+bmw,1 Series,2.0,Diesel,2016,65.7,30,97
+bmw,1 Series,2.0,Diesel,2017,65.7,145,109
+bmw,1 Series,2.0,Diesel,2018,50.4,145,29
+bmw,1 Series,2.0,Diesel,2019,65.7,145,113
+bmw,1 Series,2.0,Diesel,2020,48.7,145,20
+bmw,1 Series,2.0,Petrol,2008,43.4,200,2
+bmw,1 Series,2.0,Petrol,2009,44.6,182,2
+bmw,1 Series,2.0,Petrol,2013,42.8,205,3
+bmw,1 Series,2.0,Petrol,2014,44.8,160,1
+bmw,1 Series,2.0,Petrol,2016,47.1,145,4
+bmw,1 Series,2.0,Petrol,2017,47.9,145,16
+bmw,1 Series,2.0,Petrol,2018,47.5,145,6
+bmw,1 Series,2.0,Petrol,2019,34.5,145,42
+bmw,1 Series,2.0,Petrol,2020,34.5,150,3
+bmw,1 Series,3.0,Petrol,2011,36.2,145,1
+bmw,1 Series,3.0,Petrol,2013,37.7,235,6
+bmw,1 Series,3.0,Petrol,2014,37.7,235,17
+bmw,1 Series,3.0,Petrol,2015,37.7,235,13
+bmw,1 Series,3.0,Petrol,2016,37.7,235,36
+bmw,1 Series,3.0,Petrol,2017,39.8,150,85
+bmw,1 Series,3.0,Petrol,2018,38.0,145,16
+bmw,1 Series,3.0,Petrol,2019,39.8,145,16
+bmw,2 Series,1.5,Diesel,2015,74.3,20,7
+bmw,2 Series,1.5,Diesel,2016,72.4,20,30
+bmw,2 Series,1.5,Diesel,2017,74.3,145,15
+bmw,2 Series,1.5,Diesel,2018,56.5,145,4
+bmw,2 Series,1.5,Diesel,2019,54.3,145,1
+bmw,2 Series,1.5,Hybrid,2016,141.2,0,2
+bmw,2 Series,1.5,Hybrid,2017,141.2,0,6
+bmw,2 Series,1.5,Hybrid,2018,124.2,135,4
+bmw,2 Series,1.5,Hybrid,2019,148.7,135,17
+bmw,2 Series,1.5,Hybrid,2020,113.0,140,1
+bmw,2 Series,1.5,Other,2017,141.2,0,3
+bmw,2 Series,1.5,Petrol,2015,53.3,125,11
+bmw,2 Series,1.5,Petrol,2016,52.3,125,40
+bmw,2 Series,1.5,Petrol,2017,52.3,145,45
+bmw,2 Series,1.5,Petrol,2018,50.4,145,31
+bmw,2 Series,1.5,Petrol,2019,42.8,145,102
+bmw,2 Series,1.5,Petrol,2020,43.5,145,40
+bmw,2 Series,2.0,Diesel,2014,60.8,78,10
+bmw,2 Series,2.0,Diesel,2015,65.0,30,40
+bmw,2 Series,2.0,Diesel,2016,64.2,30,64
+bmw,2 Series,2.0,Diesel,2017,64.2,145,54
+bmw,2 Series,2.0,Diesel,2018,60.1,145,27
+bmw,2 Series,2.0,Diesel,2019,52.3,145,156
+bmw,2 Series,2.0,Diesel,2020,51.4,145,25
+bmw,2 Series,2.0,Petrol,2014,44.8,160,5
+bmw,2 Series,2.0,Petrol,2015,47.1,160,11
+bmw,2 Series,2.0,Petrol,2016,44.8,160,15
+bmw,2 Series,2.0,Petrol,2017,48.3,145,8
+bmw,2 Series,2.0,Petrol,2018,47.9,145,16
+bmw,2 Series,2.0,Petrol,2019,47.9,145,63
+bmw,2 Series,2.0,Petrol,2020,47.9,145,20
+bmw,2 Series,3.0,Petrol,2014,37.2,260,4
+bmw,2 Series,3.0,Petrol,2015,37.2,260,9
+bmw,2 Series,3.0,Petrol,2016,37.7,248,14
+bmw,2 Series,3.0,Petrol,2017,39.8,200,15
+bmw,2 Series,3.0,Petrol,2018,39.8,145,11
+bmw,2 Series,3.0,Petrol,2019,39.0,145,14
+bmw,2 Series,3.0,Petrol,2020,39.8,145,1
+bmw,3 Series,1.5,Petrol,2015,52.3,125,3
+bmw,3 Series,1.5,Petrol,2016,52.3,125,7
+bmw,3 Series,1.5,Petrol,2017,52.3,125,13
+bmw,3 Series,1.5,Petrol,2018,52.3,150,5
+bmw,3 Series,1.5,Petrol,2019,51.4,150,6
+bmw,3 Series,1.6,Petrol,2013,47.9,145,7
+bmw,3 Series,2.0,Diesel,2005,46.3,210,2
+bmw,3 Series,2.0,Diesel,2006,50.4,160,1
+bmw,3 Series,2.0,Diesel,2007,42.2,260,3
+bmw,3 Series,2.0,Diesel,2008,51.4,165,1
+bmw,3 Series,2.0,Diesel,2009,58.9,125,7
+bmw,3 Series,2.0,Diesel,2010,56.7,135,2
+bmw,3 Series,2.0,Diesel,2011,60.1,125,11
+bmw,3 Series,2.0,Diesel,2012,61.4,30,27
+bmw,3 Series,2.0,Diesel,2013,61.4,30,72
+bmw,3 Series,2.0,Diesel,2014,60.1,125,74
+bmw,3 Series,2.0,Diesel,2015,62.8,30,126
+bmw,3 Series,2.0,Diesel,2016,64.2,30,162
+bmw,3 Series,2.0,Diesel,2017,64.2,145,122
+bmw,3 Series,2.0,Diesel,2018,64.2,145,93
+bmw,3 Series,2.0,Diesel,2019,52.3,145,316
+bmw,3 Series,2.0,Diesel,2020,50.4,145,60
+bmw,3 Series,2.0,Hybrid,2016,134.5,0,41
+bmw,3 Series,2.0,Hybrid,2017,134.5,0,25
+bmw,3 Series,2.0,Other,2016,134.5,0,6
+bmw,3 Series,2.0,Other,2017,134.5,135,12
+bmw,3 Series,2.0,Petrol,2002,33.6,330,1
+bmw,3 Series,2.0,Petrol,2004,36.2,300,1
+bmw,3 Series,2.0,Petrol,2006,38.7,240,1
+bmw,3 Series,2.0,Petrol,2007,40.4,212,2
+bmw,3 Series,2.0,Petrol,2008,44.2,178,2
+bmw,3 Series,2.0,Petrol,2009,47.9,165,5
+bmw,3 Series,2.0,Petrol,2010,44.8,165,4
+bmw,3 Series,2.0,Petrol,2011,44.8,160,3
+bmw,3 Series,2.0,Petrol,2012,43.5,200,5
+bmw,3 Series,2.0,Petrol,2013,43.5,200,12
+bmw,3 Series,2.0,Petrol,2014,43.5,200,8
+bmw,3 Series,2.0,Petrol,2015,44.4,160,20
+bmw,3 Series,2.0,Petrol,2016,47.9,148,20
+bmw,3 Series,2.0,Petrol,2017,48.7,145,54
+bmw,3 Series,2.0,Petrol,2018,48.7,145,41
+bmw,3 Series,2.0,Petrol,2019,42.2,145,147
+bmw,3 Series,2.0,Petrol,2020,41.5,145,29
+bmw,3 Series,2.2,Petrol,2002,30.1,325,1
+bmw,3 Series,2.2,Petrol,2006,28.8,540,1
+bmw,3 Series,2.5,Petrol,2000,29.7,270,1
+bmw,3 Series,2.5,Petrol,2002,29.4,330,1
+bmw,3 Series,2.5,Petrol,2004,29.4,330,1
+bmw,3 Series,2.5,Petrol,2005,31.4,315,1
+bmw,3 Series,2.8,Petrol,1999,31.0,245,1
+bmw,3 Series,3.0,Diesel,2007,38.2,300,1
+bmw,3 Series,3.0,Diesel,2010,46.8,215,2
+bmw,3 Series,3.0,Diesel,2011,44.1,235,3
+bmw,3 Series,3.0,Diesel,2012,44.1,235,2
+bmw,3 Series,3.0,Diesel,2013,56.5,135,10
+bmw,3 Series,3.0,Diesel,2014,52.3,160,20
+bmw,3 Series,3.0,Diesel,2015,52.3,160,51
+bmw,3 Series,3.0,Diesel,2016,53.3,150,82
+bmw,3 Series,3.0,Diesel,2017,51.4,145,88
+bmw,3 Series,3.0,Diesel,2018,53.3,145,25
+bmw,3 Series,3.0,Diesel,2019,47.9,145,32
+bmw,3 Series,3.0,Diesel,2020,47.9,145,17
+bmw,3 Series,3.0,Hybrid,2014,47.9,135,1
+bmw,3 Series,3.0,Petrol,2001,27.7,325,1
+bmw,3 Series,3.0,Petrol,2007,29.7,565,3
+bmw,3 Series,3.0,Petrol,2008,39.2,235,5
+bmw,3 Series,3.0,Petrol,2009,34.0,302,2
+bmw,3 Series,3.0,Petrol,2010,35.8,260,1
+bmw,3 Series,3.0,Petrol,2015,39.4,232,6
+bmw,3 Series,3.0,Petrol,2016,40.4,205,1
+bmw,3 Series,3.0,Petrol,2017,41.5,145,1
+bmw,3 Series,3.0,Petrol,2018,41.5,145,4
+bmw,3 Series,3.0,Petrol,2019,34.9,145,18
+bmw,3 Series,3.0,Petrol,2020,34.2,145,12
+bmw,4 Series,2.0,Diesel,2014,59.5,125,14
+bmw,4 Series,2.0,Diesel,2015,62.8,30,44
+bmw,4 Series,2.0,Diesel,2016,65.7,30,83
+bmw,4 Series,2.0,Diesel,2017,65.7,145,61
+bmw,4 Series,2.0,Diesel,2018,65.7,145,37
+bmw,4 Series,2.0,Diesel,2019,65.7,145,140
+bmw,4 Series,2.0,Diesel,2020,60.1,145,23
+bmw,4 Series,2.0,Petrol,2013,44.8,160,3
+bmw,4 Series,2.0,Petrol,2014,44.8,165,9
+bmw,4 Series,2.0,Petrol,2015,44.4,162,12
+bmw,4 Series,2.0,Petrol,2016,46.3,160,28
+bmw,4 Series,2.0,Petrol,2017,47.5,145,18
+bmw,4 Series,2.0,Petrol,2018,48.7,145,38
+bmw,4 Series,2.0,Petrol,2019,46.3,145,73
+bmw,4 Series,2.0,Petrol,2020,48.7,145,13
+bmw,4 Series,3.0,Diesel,2013,57.6,125,1
+bmw,4 Series,3.0,Diesel,2014,50.4,160,7
+bmw,4 Series,3.0,Diesel,2015,51.8,160,14
+bmw,4 Series,3.0,Diesel,2016,52.3,160,31
+bmw,4 Series,3.0,Diesel,2017,51.4,145,20
+bmw,4 Series,3.0,Diesel,2018,55.4,145,11
+bmw,4 Series,3.0,Diesel,2019,50.4,145,48
+bmw,4 Series,3.0,Diesel,2020,50.4,145,14
+bmw,4 Series,3.0,Petrol,2015,37.2,260,8
+bmw,4 Series,3.0,Petrol,2016,38.7,235,10
+bmw,4 Series,3.0,Petrol,2017,41.5,145,3
+bmw,4 Series,3.0,Petrol,2018,41.5,148,8
+bmw,4 Series,3.0,Petrol,2019,41.5,145,20
+bmw,4 Series,3.0,Petrol,2020,41.5,145,3
+bmw,5 Series,2.0,Diesel,2007,46.3,205,1
+bmw,5 Series,2.0,Diesel,2009,50.4,160,1
+bmw,5 Series,2.0,Diesel,2010,54.3,145,3
+bmw,5 Series,2.0,Diesel,2011,53.8,145,2
+bmw,5 Series,2.0,Diesel,2012,57.6,125,7
+bmw,5 Series,2.0,Diesel,2013,57.6,125,26
+bmw,5 Series,2.0,Diesel,2014,57.6,125,45
+bmw,5 Series,2.0,Diesel,2015,62.8,30,58
+bmw,5 Series,2.0,Diesel,2016,62.8,30,104
+bmw,5 Series,2.0,Diesel,2017,65.7,145,89
+bmw,5 Series,2.0,Diesel,2018,65.7,145,35
+bmw,5 Series,2.0,Diesel,2019,62.8,145,101
+bmw,5 Series,2.0,Diesel,2020,61.4,145,6
+bmw,5 Series,2.0,Hybrid,2017,156.9,135,5
+bmw,5 Series,2.0,Hybrid,2018,156.9,138,8
+bmw,5 Series,2.0,Hybrid,2019,156.9,135,30
+bmw,5 Series,2.0,Hybrid,2020,49.6,145,28
+bmw,5 Series,2.0,Other,2018,156.9,135,1
+bmw,5 Series,2.0,Petrol,2000,29.4,265,1
+bmw,5 Series,2.0,Petrol,2013,43.5,200,1
+bmw,5 Series,2.0,Petrol,2015,44.9,180,2
+bmw,5 Series,2.0,Petrol,2016,46.0,152,4
+bmw,5 Series,2.0,Petrol,2017,48.7,145,3
+bmw,5 Series,2.0,Petrol,2018,44.0,145,4
+bmw,5 Series,2.0,Petrol,2019,50.4,145,75
+bmw,5 Series,2.0,Petrol,2020,50.4,145,10
+bmw,5 Series,2.2,Petrol,2002,28.5,325,1
+bmw,5 Series,2.5,Diesel,2007,35.8,330,1
+bmw,5 Series,2.5,Petrol,2008,37.7,260,1
+bmw,5 Series,3.0,Diesel,2010,44.9,220,4
+bmw,5 Series,3.0,Diesel,2011,50.4,165,1
+bmw,5 Series,3.0,Diesel,2012,50.4,160,5
+bmw,5 Series,3.0,Diesel,2013,55.4,145,1
+bmw,5 Series,3.0,Diesel,2014,51.4,160,12
+bmw,5 Series,3.0,Diesel,2015,51.4,160,21
+bmw,5 Series,3.0,Diesel,2016,51.4,160,20
+bmw,5 Series,3.0,Diesel,2017,53.3,145,24
+bmw,5 Series,3.0,Diesel,2018,56.5,145,15
+bmw,5 Series,3.0,Diesel,2019,53.3,145,44
+bmw,5 Series,3.0,Diesel,2020,60.1,145,7
+bmw,5 Series,3.0,Petrol,2003,26.4,325,1
+bmw,5 Series,3.0,Petrol,2016,37.7,235,1
+bmw,5 Series,3.0,Petrol,2017,39.2,145,4
+bmw,5 Series,3.0,Petrol,2018,39.2,145,5
+bmw,5 Series,3.0,Petrol,2019,39.2,145,9
+bmw,5 Series,3.0,Petrol,2020,39.2,145,2
+bmw,5 Series,3.5,Petrol,2002,23.7,325,1
+bmw,5 Series,4.4,Petrol,2010,27.2,555,1
+bmw,5 Series,4.4,Petrol,2016,28.5,555,2
+bmw,6 Series,2.0,Diesel,2019,42.2,145,5
+bmw,6 Series,2.0,Diesel,2020,43.2,145,2
+bmw,6 Series,2.0,Petrol,2019,42.8,148,2
+bmw,6 Series,2.0,Petrol,2020,42.8,145,4
+bmw,6 Series,3.0,Diesel,2008,40.9,265,3
+bmw,6 Series,3.0,Diesel,2012,51.4,160,1
+bmw,6 Series,3.0,Diesel,2013,49.6,160,7
+bmw,6 Series,3.0,Diesel,2014,49.6,160,7
+bmw,6 Series,3.0,Diesel,2015,49.6,160,8
+bmw,6 Series,3.0,Diesel,2016,49.6,200,17
+bmw,6 Series,3.0,Diesel,2017,50.5,160,10
+bmw,6 Series,3.0,Diesel,2018,49.6,148,2
+bmw,6 Series,3.0,Diesel,2019,47.9,145,3
+bmw,6 Series,3.0,Diesel,2020,53.3,145,1
+bmw,6 Series,3.0,Petrol,2006,29.7,555,1
+bmw,6 Series,3.0,Petrol,2015,36.2,260,1
+bmw,6 Series,3.0,Petrol,2016,36.2,260,4
+bmw,6 Series,3.0,Petrol,2017,36.7,260,1
+bmw,6 Series,4.4,Petrol,2005,24.6,305,1
+bmw,6 Series,4.4,Petrol,2015,28.5,555,1
+bmw,6 Series,4.4,Petrol,2016,32.1,325,1
+bmw,6 Series,4.4,Petrol,2017,31.6,145,2
+bmw,7 Series,2.0,Hybrid,2017,128.4,0,1
+bmw,7 Series,2.0,Hybrid,2019,113.0,135,1
+bmw,7 Series,2.5,Diesel,2007,34.4,325,1
+bmw,7 Series,3.0,Diesel,2006,34.4,325,1
+bmw,7 Series,3.0,Diesel,2008,35.3,325,1
+bmw,7 Series,3.0,Diesel,2012,46.0,210,2
+bmw,7 Series,3.0,Diesel,2013,50.4,160,1
+bmw,7 Series,3.0,Diesel,2014,50.4,160,5
+bmw,7 Series,3.0,Diesel,2015,54.3,145,3
+bmw,7 Series,3.0,Diesel,2016,54.3,145,6
+bmw,7 Series,3.0,Diesel,2017,57.0,145,12
+bmw,7 Series,3.0,Diesel,2018,54.3,145,1
+bmw,7 Series,3.0,Diesel,2019,42.2,145,25
+bmw,7 Series,3.0,Diesel,2020,42.2,145,5
+bmw,7 Series,3.0,Petrol,2016,41.0,202,2
+bmw,7 Series,3.0,Petrol,2017,40.4,205,1
+bmw,7 Series,3.0,Petrol,2018,41.5,145,1
+bmw,7 Series,3.0,Petrol,2019,34.0,145,6
+bmw,7 Series,4.4,Petrol,2014,32.8,300,1
+bmw,7 Series,4.4,Petrol,2016,35.3,300,2
+bmw,7 Series,4.4,Petrol,2017,35.3,150,3
+bmw,7 Series,4.4,Petrol,2018,35.3,145,1
+bmw,7 Series,6.6,Petrol,2017,22.1,148,2
+bmw,8 Series,3.0,Diesel,2019,39.8,145,11
+bmw,8 Series,3.0,Diesel,2020,26.7,145,5
+bmw,8 Series,3.0,Petrol,2019,33.2,145,8
+bmw,8 Series,3.0,Petrol,2020,33.2,145,5
+bmw,8 Series,4.4,Petrol,2018,26.9,145,1
+bmw,8 Series,4.4,Petrol,2019,26.7,145,5
+bmw,M2,3.0,Petrol,2016,35.8,260,1
+bmw,M2,3.0,Petrol,2018,34.4,148,2
+bmw,M2,3.0,Petrol,2019,29.1,145,11
+bmw,M2,3.0,Petrol,2020,29.1,145,3
+bmw,M3,3.0,Petrol,2015,34.0,302,4
+bmw,M3,3.0,Petrol,2016,34.0,300,1
+bmw,M3,3.0,Petrol,2017,34.0,225,4
+bmw,M3,3.0,Petrol,2018,34.0,150,3
+bmw,M3,3.0,Petrol,2019,33.2,145,1
+bmw,M3,3.2,Petrol,2004,23.3,325,4
+bmw,M3,3.2,Petrol,2005,20.8,315,1
+bmw,M3,4.0,Petrol,2009,21.9,580,1
+bmw,M3,4.0,Petrol,2010,22.8,570,2
+bmw,M3,4.0,Petrol,2013,25.2,570,1
+bmw,M4,3.0,Petrol,2015,34.0,300,7
+bmw,M4,3.0,Petrol,2016,34.0,300,11
+bmw,M4,3.0,Petrol,2017,34.0,150,13
+bmw,M4,3.0,Petrol,2018,34.0,145,12
+bmw,M4,3.0,Petrol,2019,34.0,145,43
+bmw,M4,3.0,Petrol,2020,34.0,145,15
+bmw,M5,4.4,Petrol,2015,28.5,555,1
+bmw,M5,4.4,Petrol,2016,28.5,565,1
+bmw,M5,4.4,Petrol,2018,25.5,148,2
+bmw,M5,4.4,Petrol,2019,24.1,145,16
+bmw,M6,4.4,Petrol,2014,28.5,565,2
+bmw,M6,4.4,Petrol,2015,28.5,555,2
+bmw,M6,4.4,Petrol,2016,28.5,555,1
+bmw,M6,4.4,Petrol,2018,28.5,145,1
+bmw,X1,1.5,Petrol,2018,46.3,150,9
+bmw,X1,1.5,Petrol,2019,46.3,145,48
+bmw,X1,1.5,Petrol,2020,48.0,145,4
+bmw,X1,2.0,Diesel,2010,45.6,200,3
+bmw,X1,2.0,Diesel,2011,49.6,160,4
+bmw,X1,2.0,Diesel,2012,51.4,162,6
+bmw,X1,2.0,Diesel,2013,51.4,160,24
+bmw,X1,2.0,Diesel,2014,52.3,160,28
+bmw,X1,2.0,Diesel,2015,52.3,160,17
+bmw,X1,2.0,Diesel,2016,58.9,125,147
+bmw,X1,2.0,Diesel,2017,58.9,145,150
+bmw,X1,2.0,Diesel,2018,60.1,145,22
+bmw,X1,2.0,Diesel,2019,60.1,145,80
+bmw,X1,2.0,Diesel,2020,50.4,145,23
+bmw,X1,2.0,Petrol,2013,40.9,200,2
+bmw,X1,2.0,Petrol,2014,38.7,235,1
+bmw,X1,2.0,Petrol,2016,44.8,160,19
+bmw,X1,2.0,Petrol,2017,44.8,160,17
+bmw,X1,2.0,Petrol,2018,44.8,145,12
+bmw,X1,2.0,Petrol,2019,39.8,145,27
+bmw,X1,2.0,Petrol,2020,43.8,148,2
+bmw,X2,1.5,Petrol,2019,41.5,145,7
+bmw,X2,1.5,Petrol,2020,42.8,145,3
+bmw,X2,2.0,Diesel,2018,58.9,145,22
+bmw,X2,2.0,Diesel,2019,58.9,145,70
+bmw,X2,2.0,Diesel,2020,57.2,145,20
+bmw,X2,2.0,Petrol,2018,38.7,145,3
+bmw,X2,2.0,Petrol,2019,38.7,145,65
+bmw,X2,2.0,Petrol,2020,34.0,145,21
+bmw,X3,2.0,Diesel,2006,39.2,305,1
+bmw,X3,2.0,Diesel,2009,42.2,260,1
+bmw,X3,2.0,Diesel,2011,50.4,165,8
+bmw,X3,2.0,Diesel,2012,50.4,160,5
+bmw,X3,2.0,Diesel,2013,50.4,160,15
+bmw,X3,2.0,Diesel,2014,53.3,152,18
+bmw,X3,2.0,Diesel,2015,54.3,145,37
+bmw,X3,2.0,Diesel,2016,54.3,145,62
+bmw,X3,2.0,Diesel,2017,54.3,145,38
+bmw,X3,2.0,Diesel,2018,54.3,145,7
+bmw,X3,2.0,Diesel,2019,54.3,145,94
+bmw,X3,2.0,Diesel,2020,54.3,145,11
+bmw,X3,2.0,Petrol,2018,30.4,148,2
+bmw,X3,2.0,Petrol,2019,30.4,145,31
+bmw,X3,2.5,Petrol,2004,23.7,330,1
+bmw,X3,3.0,Diesel,2007,32.8,555,1
+bmw,X3,3.0,Diesel,2013,47.1,200,1
+bmw,X3,3.0,Diesel,2014,47.1,200,2
+bmw,X3,3.0,Diesel,2015,47.1,200,11
+bmw,X3,3.0,Diesel,2016,47.9,200,18
+bmw,X3,3.0,Diesel,2017,47.1,150,7
+bmw,X3,3.0,Diesel,2018,48.7,145,5
+bmw,X3,3.0,Diesel,2019,48.7,145,20
+bmw,X3,3.0,Diesel,2020,36.7,148,2
+bmw,X3,3.0,Petrol,2018,34.5,145,4
+bmw,X3,3.0,Petrol,2019,24.8,145,22
+bmw,X3,3.0,Petrol,2020,34.5,145,1
+bmw,X4,2.0,Diesel,2014,53.3,152,2
+bmw,X4,2.0,Diesel,2015,54.3,145,10
+bmw,X4,2.0,Diesel,2016,54.3,145,10
+bmw,X4,2.0,Diesel,2017,54.3,145,11
+bmw,X4,2.0,Diesel,2018,42.8,145,5
+bmw,X4,2.0,Diesel,2019,42.8,145,27
+bmw,X4,2.0,Diesel,2020,42.8,145,2
+bmw,X4,3.0,Diesel,2014,47.9,200,1
+bmw,X4,3.0,Diesel,2015,47.9,200,7
+bmw,X4,3.0,Diesel,2016,47.9,200,7
+bmw,X4,3.0,Diesel,2017,47.9,200,7
+bmw,X4,3.0,Diesel,2018,40.4,145,1
+bmw,X4,3.0,Diesel,2019,40.4,145,26
+bmw,X4,3.0,Diesel,2020,37.2,145,7
+bmw,X4,3.0,Petrol,2019,26.9,145,12
+bmw,X4,3.0,Petrol,2020,26.9,145,6
+bmw,X5,2.0,Diesel,2014,47.9,200,3
+bmw,X5,2.0,Diesel,2015,52.3,160,3
+bmw,X5,2.0,Diesel,2016,50.4,160,6
+bmw,X5,2.0,Diesel,2017,50.4,145,3
+bmw,X5,2.0,Hybrid,2016,85.6,0,12
+bmw,X5,2.0,Hybrid,2018,85.6,138,2
+bmw,X5,2.0,Other,2017,85.6,130,1
+bmw,X5,3.0,Diesel,2008,34.9,325,1
+bmw,X5,3.0,Diesel,2009,34.4,330,1
+bmw,X5,3.0,Diesel,2010,37.7,300,1
+bmw,X5,3.0,Diesel,2011,38.2,305,3
+bmw,X5,3.0,Diesel,2012,37.7,300,6
+bmw,X5,3.0,Diesel,2013,45.6,202,12
+bmw,X5,3.0,Diesel,2014,47.1,200,15
+bmw,X5,3.0,Diesel,2015,47.1,200,19
+bmw,X5,3.0,Diesel,2016,47.1,200,36
+bmw,X5,3.0,Diesel,2017,47.1,148,34
+bmw,X5,3.0,Diesel,2018,47.1,145,8
+bmw,X5,3.0,Diesel,2019,37.7,145,150
+bmw,X5,3.0,Diesel,2020,37.7,145,11
+bmw,X5,3.0,Hybrid,2019,188.3,135,3
+bmw,X5,3.0,Hybrid,2020,188.3,135,1
+bmw,X5,3.0,Petrol,2019,27.2,145,13
+bmw,X5,4.4,Petrol,2014,26.9,555,1
+bmw,X5,4.4,Petrol,2015,25.4,570,1
+bmw,X5,4.4,Petrol,2016,25.4,570,2
+bmw,X5,4.4,Petrol,2017,29.1,148,2
+bmw,X5,4.4,Petrol,2018,27.2,145,6
+bmw,X5,4.4,Petrol,2020,23.2,145,1
+bmw,X6,3.0,Diesel,2011,37.7,300,1
+bmw,X6,3.0,Diesel,2013,37.7,300,6
+bmw,X6,3.0,Diesel,2014,38.2,305,3
+bmw,X6,3.0,Diesel,2015,47.1,200,5
+bmw,X6,3.0,Diesel,2016,47.1,200,12
+bmw,X6,3.0,Diesel,2017,47.1,150,6
+bmw,X6,3.0,Diesel,2018,40.9,145,11
+bmw,X6,3.0,Diesel,2019,34.9,145,18
+bmw,X6,3.0,Diesel,2020,34.9,145,10
+bmw,X6,3.0,Petrol,2019,26.4,145,10
+bmw,X6,3.0,Petrol,2020,26.4,145,1
+bmw,X6,4.4,Petrol,2015,25.4,570,1
+bmw,X6,4.4,Petrol,2016,25.4,570,1
+bmw,X6,4.4,Petrol,2017,27.2,145,2
+bmw,X7,3.0,Diesel,2019,33.6,145,29
+bmw,X7,3.0,Diesel,2020,32.5,145,10
+bmw,X7,3.0,Petrol,2019,24.8,145,4
+bmw,Z3,1.9,Petrol,1997,35.3,270,1
+bmw,Z3,1.9,Petrol,1998,35.3,270,1
+bmw,Z3,1.9,Petrol,1999,35.3,255,3
+bmw,Z3,2.2,Petrol,2001,30.7,325,1
+bmw,Z3,2.2,Petrol,2002,29.4,325,1
+bmw,Z4,2.0,Petrol,2006,37.7,260,1
+bmw,Z4,2.0,Petrol,2012,41.5,200,2
+bmw,Z4,2.0,Petrol,2013,41.5,200,1
+bmw,Z4,2.0,Petrol,2014,41.5,200,6
+bmw,Z4,2.0,Petrol,2015,41.5,200,5
+bmw,Z4,2.0,Petrol,2016,41.5,205,6
+bmw,Z4,2.0,Petrol,2017,41.5,200,1
+bmw,Z4,2.0,Petrol,2019,38.7,145,21
+bmw,Z4,2.0,Petrol,2020,38.7,145,30
+bmw,Z4,2.2,Petrol,2004,32.1,325,1
+bmw,Z4,2.5,Petrol,2010,33.2,305,1
+bmw,Z4,2.5,Petrol,2011,33.2,302,2
+bmw,Z4,3.0,Petrol,2003,29.7,325,1
+bmw,Z4,3.0,Petrol,2004,31.0,330,1
+bmw,Z4,3.0,Petrol,2008,31.7,325,1
+bmw,Z4,3.0,Petrol,2009,30.1,325,1
+bmw,Z4,3.0,Petrol,2019,33.2,145,6
+bmw,Z4,3.0,Petrol,2020,33.2,148,4
+bmw,i3,0.0,Hybrid,2014,470.8,0,3
+bmw,i3,0.0,Hybrid,2015,470.8,0,3
+bmw,i3,0.0,Hybrid,2016,470.8,0,7
+bmw,i3,0.0,Hybrid,2017,470.8,0,16
+bmw,i3,0.6,Other,2015,470.8,0,1
+bmw,i3,0.6,Other,2016,470.8,0,1
+bmw,i3,0.6,Other,2017,470.8,68,4
+bmw,i8,1.5,Hybrid,2014,134.5,0,1
+bmw,i8,1.5,Hybrid,2015,134.5,0,2
+bmw,i8,1.5,Hybrid,2016,134.5,0,1
+bmw,i8,1.5,Hybrid,2017,134.5,68,2
+bmw,i8,1.5,Hybrid,2018,134.5,135,3
+bmw,i8,1.5,Hybrid,2019,141.2,135,3
+bmw,i8,1.5,Other,2015,134.5,0,1
+ford,B-MAX,1.0,Petrol,2012,55.4,30,2
+ford,B-MAX,1.0,Petrol,2013,55.4,30,14
+ford,B-MAX,1.0,Petrol,2014,55.4,30,20
+ford,B-MAX,1.0,Petrol,2015,55.4,30,9
+ford,B-MAX,1.0,Petrol,2016,55.4,30,13
+ford,B-MAX,1.0,Petrol,2017,56.5,145,50
+ford,B-MAX,1.0,Petrol,2018,55.4,145,8
+ford,B-MAX,1.4,Petrol,2012,80.7,0,1
+ford,B-MAX,1.4,Petrol,2013,47.1,145,14
+ford,B-MAX,1.4,Petrol,2014,47.1,145,4
+ford,B-MAX,1.4,Petrol,2015,47.1,145,2
+ford,B-MAX,1.4,Petrol,2016,47.1,145,8
+ford,B-MAX,1.4,Petrol,2017,47.1,145,10
+ford,B-MAX,1.5,Diesel,2013,68.9,20,3
+ford,B-MAX,1.5,Diesel,2014,68.9,20,5
+ford,B-MAX,1.5,Diesel,2015,74.4,0,4
+ford,B-MAX,1.5,Diesel,2016,74.4,0,16
+ford,B-MAX,1.5,Diesel,2017,74.4,0,14
+ford,B-MAX,1.5,Diesel,2018,74.3,145,2
+ford,B-MAX,1.6,Diesel,2012,70.6,20,1
+ford,B-MAX,1.6,Diesel,2013,70.6,20,5
+ford,B-MAX,1.6,Diesel,2014,70.6,20,4
+ford,B-MAX,1.6,Diesel,2015,70.6,20,6
+ford,B-MAX,1.6,Diesel,2016,70.6,20,3
+ford,B-MAX,1.6,Petrol,2012,44.1,160,1
+ford,B-MAX,1.6,Petrol,2013,44.1,160,9
+ford,B-MAX,1.6,Petrol,2014,44.1,160,12
+ford,B-MAX,1.6,Petrol,2015,44.1,165,11
+ford,B-MAX,1.6,Petrol,2016,44.1,160,13
+ford,B-MAX,1.6,Petrol,2017,44.1,160,23
+ford,C-MAX,1.0,Petrol,2013,55.4,30,3
+ford,C-MAX,1.0,Petrol,2014,55.4,30,10
+ford,C-MAX,1.0,Petrol,2015,55.4,30,9
+ford,C-MAX,1.0,Petrol,2016,55.4,30,19
+ford,C-MAX,1.0,Petrol,2017,55.4,30,55
+ford,C-MAX,1.0,Petrol,2018,52.5,145,16
+ford,C-MAX,1.0,Petrol,2019,48.7,148,8
+ford,C-MAX,1.5,Diesel,2015,68.9,20,12
+ford,C-MAX,1.5,Diesel,2016,68.9,20,78
+ford,C-MAX,1.5,Diesel,2017,68.9,20,81
+ford,C-MAX,1.5,Diesel,2018,68.9,145,9
+ford,C-MAX,1.5,Diesel,2019,57.7,145,4
+ford,C-MAX,1.5,Petrol,2019,36.7,145,6
+ford,C-MAX,1.6,Diesel,2010,57.7,30,1
+ford,C-MAX,1.6,Diesel,2011,61.4,30,4
+ford,C-MAX,1.6,Diesel,2013,61.4,30,9
+ford,C-MAX,1.6,Diesel,2014,61.4,30,11
+ford,C-MAX,1.6,Diesel,2015,61.4,30,11
+ford,C-MAX,1.6,Petrol,2006,40.4,235,1
+ford,C-MAX,1.6,Petrol,2008,40.9,200,1
+ford,C-MAX,1.6,Petrol,2009,40.9,200,1
+ford,C-MAX,1.6,Petrol,2010,41.8,200,2
+ford,C-MAX,1.6,Petrol,2011,42.8,200,2
+ford,C-MAX,1.6,Petrol,2012,42.8,160,3
+ford,C-MAX,1.6,Petrol,2013,42.8,160,5
+ford,C-MAX,1.6,Petrol,2014,42.8,162,4
+ford,C-MAX,1.6,Petrol,2015,44.1,160,3
+ford,C-MAX,1.6,Petrol,2016,44.1,160,6
+ford,C-MAX,1.6,Petrol,2017,44.1,160,14
+ford,C-MAX,1.6,Petrol,2018,44.1,145,1
+ford,C-MAX,1.8,Diesel,2010,52.3,160,1
+ford,C-MAX,1.8,Petrol,2007,39.8,235,3
+ford,C-MAX,1.8,Petrol,2008,39.8,235,2
+ford,C-MAX,1.8,Petrol,2009,39.8,235,3
+ford,C-MAX,2.0,Diesel,2011,50.4,160,1
+ford,C-MAX,2.0,Diesel,2013,51.4,165,3
+ford,C-MAX,2.0,Diesel,2014,55.4,125,7
+ford,C-MAX,2.0,Diesel,2015,58.9,125,3
+ford,C-MAX,2.0,Diesel,2016,58.9,125,7
+ford,C-MAX,2.0,Diesel,2017,58.9,125,3
+ford,C-MAX,2.0,Diesel,2018,58.9,145,1
+ford,C-MAX,2.0,Petrol,2008,38.7,240,1
+ford,EcoSport,1.0,Petrol,2014,53.3,125,3
+ford,EcoSport,1.0,Petrol,2015,53.3,125,32
+ford,EcoSport,1.0,Petrol,2016,53.3,125,53
+ford,EcoSport,1.0,Petrol,2017,52.3,145,182
+ford,EcoSport,1.0,Petrol,2018,54.3,145,217
+ford,EcoSport,1.0,Petrol,2019,51.4,145,182
+ford,EcoSport,1.0,Petrol,2020,53.3,145,19
+ford,EcoSport,1.5,Diesel,2014,61.4,30,4
+ford,EcoSport,1.5,Diesel,2015,61.4,30,8
+ford,EcoSport,1.5,Diesel,2016,64.2,30,23
+ford,EcoSport,1.5,Diesel,2017,64.2,145,43
+ford,EcoSport,1.5,Diesel,2018,68.1,145,26
+ford,EcoSport,1.5,Diesel,2019,67.3,145,17
+ford,EcoSport,1.5,Petrol,2014,44.8,160,4
+ford,EcoSport,1.5,Petrol,2015,44.8,160,16
+ford,EcoSport,1.5,Petrol,2016,44.8,160,20
+ford,EcoSport,1.5,Petrol,2017,44.8,160,57
+ford,Edge,2.0,Diesel,2016,48.7,160,33
+ford,Edge,2.0,Diesel,2017,48.7,160,74
+ford,Edge,2.0,Diesel,2018,47.9,145,24
+ford,Edge,2.0,Diesel,2019,37.2,145,28
+ford,Escort,1.8,Petrol,1996,34.4,265,1
+ford,Fiesta,1.0,Petrol,2012,57.2,75,2
+ford,Fiesta,1.0,Petrol,2013,65.7,0,91
+ford,Fiesta,1.0,Petrol,2014,65.7,0,131
+ford,Fiesta,1.0,Petrol,2015,65.7,0,208
+ford,Fiesta,1.0,Petrol,2016,65.7,0,401
+ford,Fiesta,1.0,Petrol,2017,65.7,145,813
+ford,Fiesta,1.0,Petrol,2018,65.7,145,1108
+ford,Fiesta,1.0,Petrol,2019,58.9,145,591
+ford,Fiesta,1.0,Petrol,2020,56.5,145,61
+ford,Fiesta,1.1,Petrol,2017,64.2,145,87
+ford,Fiesta,1.1,Petrol,2018,64.2,145,262
+ford,Fiesta,1.1,Petrol,2019,48.7,145,92
+ford,Fiesta,1.1,Petrol,2020,55.4,145,1
+ford,Fiesta,1.2,Petrol,1998,41.5,160,1
+ford,Fiesta,1.2,Petrol,2004,45.6,160,2
+ford,Fiesta,1.2,Petrol,2006,47.1,160,3
+ford,Fiesta,1.2,Petrol,2007,47.1,145,3
+ford,Fiesta,1.2,Petrol,2008,47.1,145,8
+ford,Fiesta,1.2,Petrol,2009,49.6,145,12
+ford,Fiesta,1.2,Petrol,2010,50.4,125,4
+ford,Fiesta,1.2,Petrol,2011,50.4,125,9
+ford,Fiesta,1.2,Petrol,2012,50.4,125,9
+ford,Fiesta,1.2,Petrol,2013,54.3,30,91
+ford,Fiesta,1.2,Petrol,2014,54.3,30,100
+ford,Fiesta,1.2,Petrol,2015,54.3,125,124
+ford,Fiesta,1.2,Petrol,2016,54.3,125,167
+ford,Fiesta,1.2,Petrol,2017,54.3,125,213
+ford,Fiesta,1.3,Petrol,2000,41.5,160,1
+ford,Fiesta,1.3,Petrol,2017,54.3,138,2
+ford,Fiesta,1.4,Diesel,2006,62.8,30,1
+ford,Fiesta,1.4,Diesel,2009,67.3,20,1
+ford,Fiesta,1.4,Diesel,2010,67.3,20,2
+ford,Fiesta,1.4,Diesel,2011,68.9,20,5
+ford,Fiesta,1.4,Diesel,2012,68.9,20,5
+ford,Fiesta,1.4,Petrol,2004,44.1,200,1
+ford,Fiesta,1.4,Petrol,2007,45.6,160,4
+ford,Fiesta,1.4,Petrol,2008,45.6,160,5
+ford,Fiesta,1.4,Petrol,2009,49.6,150,5
+ford,Fiesta,1.4,Petrol,2010,48.7,145,5
+ford,Fiesta,1.4,Petrol,2011,48.7,145,5
+ford,Fiesta,1.4,Petrol,2012,48.7,145,8
+ford,Fiesta,1.5,Diesel,2013,76.4,0,20
+ford,Fiesta,1.5,Diesel,2014,76.4,0,21
+ford,Fiesta,1.5,Diesel,2015,78.5,0,33
+ford,Fiesta,1.5,Diesel,2016,78.5,0,76
+ford,Fiesta,1.5,Diesel,2017,78.5,0,55
+ford,Fiesta,1.5,Diesel,2018,88.3,145,41
+ford,Fiesta,1.5,Diesel,2019,58.9,145,17
+ford,Fiesta,1.5,Petrol,2018,40.3,145,18
+ford,Fiesta,1.5,Petrol,2019,40.3,145,42
+ford,Fiesta,1.5,Petrol,2020,40.3,145,2
+ford,Fiesta,1.6,Diesel,2008,57.6,85,2
+ford,Fiesta,1.6,Diesel,2009,67.3,20,5
+ford,Fiesta,1.6,Diesel,2010,76.3,0,1
+ford,Fiesta,1.6,Diesel,2012,68.9,0,4
+ford,Fiesta,1.6,Diesel,2013,85.6,0,9
+ford,Fiesta,1.6,Diesel,2014,78.5,0,7
+ford,Fiesta,1.6,Diesel,2015,82.0,0,2
+ford,Fiesta,1.6,Petrol,2009,47.9,150,3
+ford,Fiesta,1.6,Petrol,2010,48.3,150,2
+ford,Fiesta,1.6,Petrol,2011,47.9,148,2
+ford,Fiesta,1.6,Petrol,2012,48.7,145,2
+ford,Fiesta,1.6,Petrol,2013,47.9,145,26
+ford,Fiesta,1.6,Petrol,2014,47.9,145,42
+ford,Fiesta,1.6,Petrol,2015,47.9,145,34
+ford,Fiesta,1.6,Petrol,2016,47.9,145,44
+ford,Fiesta,1.6,Petrol,2017,47.9,145,63
+ford,Focus,1.0,Petrol,2008,51.4,160,1
+ford,Focus,1.0,Petrol,2010,37.7,265,1
+ford,Focus,1.0,Petrol,2012,56.5,30,7
+ford,Focus,1.0,Petrol,2013,56.5,30,41
+ford,Focus,1.0,Petrol,2014,56.5,30,40
+ford,Focus,1.0,Petrol,2015,60.1,20,69
+ford,Focus,1.0,Petrol,2016,60.1,20,125
+ford,Focus,1.0,Petrol,2017,60.1,145,398
+ford,Focus,1.0,Petrol,2018,58.9,145,471
+ford,Focus,1.0,Petrol,2019,60.1,145,545
+ford,Focus,1.0,Petrol,2020,60.1,145,22
+ford,Focus,1.5,Diesel,2014,74.3,0,3
+ford,Focus,1.5,Diesel,2015,74.3,0,120
+ford,Focus,1.5,Diesel,2016,74.3,0,171
+ford,Focus,1.5,Diesel,2017,74.3,145,264
+ford,Focus,1.5,Diesel,2018,74.3,145,126
+ford,Focus,1.5,Diesel,2019,74.3,145,148
+ford,Focus,1.5,Diesel,2020,74.3,145,12
+ford,Focus,1.5,Petrol,2015,51.4,125,8
+ford,Focus,1.5,Petrol,2016,46.3,145,16
+ford,Focus,1.5,Petrol,2017,50.9,145,48
+ford,Focus,1.5,Petrol,2018,51.4,145,20
+ford,Focus,1.5,Petrol,2019,48.8,145,48
+ford,Focus,1.5,Petrol,2020,39.8,145,7
+ford,Focus,1.6,Diesel,2006,58.9,122,2
+ford,Focus,1.6,Diesel,2007,58.9,125,1
+ford,Focus,1.6,Diesel,2008,62.8,30,1
+ford,Focus,1.6,Diesel,2009,60.8,30,2
+ford,Focus,1.6,Diesel,2010,62.8,30,5
+ford,Focus,1.6,Diesel,2011,67.3,20,3
+ford,Focus,1.6,Diesel,2012,67.3,20,9
+ford,Focus,1.6,Diesel,2013,67.3,20,42
+ford,Focus,1.6,Diesel,2014,67.3,20,33
+ford,Focus,1.6,Diesel,2015,67.3,20,31
+ford,Focus,1.6,Petrol,2005,42.1,202,6
+ford,Focus,1.6,Petrol,2006,36.7,260,1
+ford,Focus,1.6,Petrol,2007,38.8,230,2
+ford,Focus,1.6,Petrol,2008,42.2,202,6
+ford,Focus,1.6,Petrol,2009,42.2,200,13
+ford,Focus,1.6,Petrol,2010,42.2,200,4
+ford,Focus,1.6,Petrol,2011,47.9,145,15
+ford,Focus,1.6,Petrol,2012,47.9,145,11
+ford,Focus,1.6,Petrol,2013,47.9,150,15
+ford,Focus,1.6,Petrol,2014,44.8,160,19
+ford,Focus,1.6,Petrol,2015,44.8,160,23
+ford,Focus,1.6,Petrol,2016,44.8,165,3
+ford,Focus,1.6,Petrol,2017,44.8,160,3
+ford,Focus,1.8,Diesel,2008,54.3,148,2
+ford,Focus,1.8,Diesel,2009,54.3,145,3
+ford,Focus,1.8,Petrol,2007,39.8,240,1
+ford,Focus,1.8,Petrol,2009,40.4,235,1
+ford,Focus,1.8,Petrol,2011,40.4,235,1
+ford,Focus,2.0,Diesel,2007,47.9,195,1
+ford,Focus,2.0,Diesel,2009,51.4,160,1
+ford,Focus,2.0,Diesel,2010,49.6,180,2
+ford,Focus,2.0,Diesel,2012,56.5,125,3
+ford,Focus,2.0,Diesel,2013,56.5,125,1
+ford,Focus,2.0,Diesel,2014,56.5,125,6
+ford,Focus,2.0,Diesel,2015,67.3,20,25
+ford,Focus,2.0,Diesel,2016,67.3,20,46
+ford,Focus,2.0,Diesel,2017,67.3,145,83
+ford,Focus,2.0,Diesel,2018,67.3,145,50
+ford,Focus,2.0,Diesel,2019,64.2,145,71
+ford,Focus,2.0,Diesel,2020,64.2,150,1
+ford,Focus,2.0,Petrol,2003,31.0,325,1
+ford,Focus,2.0,Petrol,2005,39.8,235,1
+ford,Focus,2.0,Petrol,2007,34.9,300,1
+ford,Focus,2.0,Petrol,2008,38.8,248,2
+ford,Focus,2.0,Petrol,2012,39.2,235,1
+ford,Focus,2.0,Petrol,2013,39.2,235,7
+ford,Focus,2.0,Petrol,2014,39.2,235,12
+ford,Focus,2.0,Petrol,2015,41.5,200,14
+ford,Focus,2.0,Petrol,2016,41.5,200,30
+ford,Focus,2.0,Petrol,2017,41.5,145,122
+ford,Focus,2.0,Petrol,2018,41.5,145,118
+ford,Focus,2.3,Petrol,2016,36.7,235,6
+ford,Focus,2.3,Petrol,2017,36.7,192,6
+ford,Focus,2.3,Petrol,2018,36.7,148,4
+ford,Focus,2.3,Petrol,2019,34.5,145,33
+ford,Focus,2.3,Petrol,2020,34.5,145,3
+ford,Focus,2.5,Petrol,2007,26.3,328,2
+ford,Focus,2.5,Petrol,2010,30.4,325,1
+ford,Focus,2.5,Petrol,2011,30.4,325,1
+ford,Fusion,1.4,Diesel,2010,62.8,30,2
+ford,Fusion,1.4,Petrol,2004,42.8,200,1
+ford,Fusion,1.4,Petrol,2006,43.5,200,1
+ford,Fusion,1.4,Petrol,2010,43.5,200,1
+ford,Fusion,1.6,Petrol,2008,40.0,230,2
+ford,Fusion,1.6,Petrol,2011,42.8,200,1
+ford,Galaxy,1.5,Petrol,2016,43.5,160,2
+ford,Galaxy,1.5,Petrol,2017,43.5,145,1
+ford,Galaxy,1.6,Diesel,2013,52.3,150,1
+ford,Galaxy,1.6,Diesel,2014,52.3,150,1
+ford,Galaxy,1.6,Petrol,2012,39.2,235,2
+ford,Galaxy,1.8,Diesel,2007,44.8,220,1
+ford,Galaxy,1.8,Diesel,2008,44.8,205,2
+ford,Galaxy,1.8,Diesel,2009,44.8,200,1
+ford,Galaxy,2.0,Diesel,2009,45.6,200,1
+ford,Galaxy,2.0,Diesel,2010,49.6,200,2
+ford,Galaxy,2.0,Diesel,2012,49.6,165,2
+ford,Galaxy,2.0,Diesel,2013,47.1,200,5
+ford,Galaxy,2.0,Diesel,2014,47.1,160,2
+ford,Galaxy,2.0,Diesel,2015,47.1,160,1
+ford,Galaxy,2.0,Diesel,2016,56.5,125,46
+ford,Galaxy,2.0,Diesel,2017,56.5,125,53
+ford,Galaxy,2.0,Diesel,2018,55.4,145,27
+ford,Galaxy,2.0,Diesel,2019,54.3,145,23
+ford,Galaxy,2.0,Petrol,2010,34.9,300,1
+ford,Galaxy,2.0,Petrol,2016,35.8,260,1
+ford,Galaxy,2.2,Diesel,2013,41.5,260,1
+ford,Galaxy,2.3,Petrol,2005,28.0,305,1
+ford,Grand C-MAX,1.0,Petrol,2015,54.3,30,1
+ford,Grand C-MAX,1.0,Petrol,2016,54.3,30,11
+ford,Grand C-MAX,1.0,Petrol,2017,54.3,30,26
+ford,Grand C-MAX,1.0,Petrol,2018,47.9,145,14
+ford,Grand C-MAX,1.0,Petrol,2019,47.9,145,3
+ford,Grand C-MAX,1.5,Diesel,2015,64.2,30,6
+ford,Grand C-MAX,1.5,Diesel,2016,64.2,30,44
+ford,Grand C-MAX,1.5,Diesel,2017,64.2,30,44
+ford,Grand C-MAX,1.5,Diesel,2018,55.2,145,8
+ford,Grand C-MAX,1.5,Diesel,2019,56.5,145,3
+ford,Grand C-MAX,1.6,Diesel,2013,60.1,125,5
+ford,Grand C-MAX,1.6,Diesel,2014,60.1,125,4
+ford,Grand C-MAX,1.6,Diesel,2015,60.1,125,5
+ford,Grand C-MAX,1.6,Petrol,2011,40.9,200,3
+ford,Grand C-MAX,1.6,Petrol,2012,40.9,200,1
+ford,Grand C-MAX,2.0,Diesel,2011,48.7,200,3
+ford,Grand C-MAX,2.0,Diesel,2013,48.7,162,2
+ford,Grand C-MAX,2.0,Diesel,2014,48.7,160,1
+ford,Grand C-MAX,2.0,Diesel,2015,52.6,142,4
+ford,Grand C-MAX,2.0,Diesel,2016,56.5,125,7
+ford,Grand C-MAX,2.0,Diesel,2017,61.4,145,3
+ford,Grand Tourneo Connect,1.5,Diesel,2016,64.2,30,9
+ford,Grand Tourneo Connect,1.5,Diesel,2017,64.2,125,12
+ford,Grand Tourneo Connect,1.5,Diesel,2018,56.6,145,4
+ford,Grand Tourneo Connect,1.5,Diesel,2019,61.4,145,9
+ford,Grand Tourneo Connect,1.5,Diesel,2020,61.4,145,1
+ford,Grand Tourneo Connect,1.6,Diesel,2014,58.9,125,1
+ford,Grand Tourneo Connect,1.6,Diesel,2015,58.9,125,3
+ford,KA,1.2,Diesel,2010,67.3,30,1
+ford,KA,1.2,Diesel,2012,68.9,20,1
+ford,KA,1.2,Petrol,2009,55.4,30,6
+ford,KA,1.2,Petrol,2010,55.4,30,6
+ford,KA,1.2,Petrol,2011,57.7,30,5
+ford,KA,1.2,Petrol,2012,57.7,30,6
+ford,KA,1.2,Petrol,2013,57.7,30,22
+ford,KA,1.2,Petrol,2014,57.7,30,32
+ford,KA,1.2,Petrol,2015,57.7,30,30
+ford,KA,1.2,Petrol,2016,57.7,30,19
+ford,KA,1.2,Petrol,2017,57.7,145,8
+ford,KA,1.2,Petrol,2018,57.7,150,5
+ford,KA,1.2,Petrol,2019,47.9,145,7
+ford,KA,1.3,Petrol,2006,43.5,200,1
+ford,KA,1.3,Petrol,2007,45.6,160,1
+ford,KA,1.3,Petrol,2008,44.6,178,4
+ford,Ka+,1.2,Petrol,2016,57.7,30,11
+ford,Ka+,1.2,Petrol,2017,57.7,145,140
+ford,Ka+,1.2,Petrol,2018,57.7,145,176
+ford,Ka+,1.2,Petrol,2019,47.9,145,105
+ford,Ka+,1.5,Diesel,2018,56.5,145,1
+ford,Kuga,1.5,Diesel,2016,64.2,30,9
+ford,Kuga,1.5,Diesel,2017,64.2,145,140
+ford,Kuga,1.5,Diesel,2018,64.2,145,117
+ford,Kuga,1.5,Diesel,2019,54.3,145,51
+ford,Kuga,1.5,Petrol,2014,38.2,235,2
+ford,Kuga,1.5,Petrol,2015,38.2,235,10
+ford,Kuga,1.5,Petrol,2016,38.2,235,27
+ford,Kuga,1.5,Petrol,2017,38.2,160,101
+ford,Kuga,1.5,Petrol,2018,39.2,145,75
+ford,Kuga,1.5,Petrol,2019,35.3,145,142
+ford,Kuga,1.6,Petrol,2010,47.9,205,1
+ford,Kuga,1.6,Petrol,2013,42.8,200,3
+ford,Kuga,1.6,Petrol,2014,36.7,260,10
+ford,Kuga,2.0,Diesel,2009,44.1,235,4
+ford,Kuga,2.0,Diesel,2011,47.1,202,4
+ford,Kuga,2.0,Diesel,2013,47.9,200,37
+ford,Kuga,2.0,Diesel,2014,53.3,150,64
+ford,Kuga,2.0,Diesel,2015,54.3,145,125
+ford,Kuga,2.0,Diesel,2016,57.2,135,130
+ford,Kuga,2.0,Diesel,2017,60.1,145,377
+ford,Kuga,2.0,Diesel,2018,54.3,145,118
+ford,Kuga,2.0,Diesel,2019,38.7,145,219
+ford,Kuga,2.0,Diesel,2020,38.2,145,3
+ford,Kuga,2.5,Hybrid,2020,201.8,135,5
+ford,Kuga,2.5,Petrol,2011,28.5,555,1
+ford,Kuga,2.5,Petrol,2012,27.4,555,1
+ford,Mondeo,1.5,Diesel,2015,78.5,0,10
+ford,Mondeo,1.5,Diesel,2016,78.5,0,25
+ford,Mondeo,1.5,Diesel,2017,78.5,0,7
+ford,Mondeo,1.5,Petrol,2015,48.7,145,5
+ford,Mondeo,1.5,Petrol,2016,47.9,150,5
+ford,Mondeo,1.5,Petrol,2017,48.7,145,17
+ford,Mondeo,1.5,Petrol,2018,44.8,145,13
+ford,Mondeo,1.6,Diesel,2012,65.7,30,2
+ford,Mondeo,1.6,Diesel,2014,65.7,20,2
+ford,Mondeo,1.6,Diesel,2015,78.5,0,3
+ford,Mondeo,1.6,Petrol,2012,44.1,160,1
+ford,Mondeo,1.6,Petrol,2013,42.2,200,1
+ford,Mondeo,1.6,Petrol,2014,44.1,165,1
+ford,Mondeo,1.8,Diesel,2009,48.7,200,1
+ford,Mondeo,1.8,Diesel,2010,48.7,200,2
+ford,Mondeo,1.8,Petrol,2002,36.2,300,1
+ford,Mondeo,1.8,Petrol,2005,36.2,260,1
+ford,Mondeo,1.8,Petrol,2007,37.2,260,1
+ford,Mondeo,2.0,Diesel,2005,48.7,195,2
+ford,Mondeo,2.0,Diesel,2008,47.9,200,2
+ford,Mondeo,2.0,Diesel,2009,39.8,302,2
+ford,Mondeo,2.0,Diesel,2010,50.4,160,3
+ford,Mondeo,2.0,Diesel,2011,53.3,145,2
+ford,Mondeo,2.0,Diesel,2012,53.3,145,4
+ford,Mondeo,2.0,Diesel,2013,57.7,125,7
+ford,Mondeo,2.0,Diesel,2014,62.8,30,9
+ford,Mondeo,2.0,Diesel,2015,66.5,25,48
+ford,Mondeo,2.0,Diesel,2016,64.2,30,59
+ford,Mondeo,2.0,Diesel,2017,64.2,125,47
+ford,Mondeo,2.0,Diesel,2018,45.6,145,30
+ford,Mondeo,2.0,Diesel,2019,65.7,145,44
+ford,Mondeo,2.0,Diesel,2020,65.7,145,13
+ford,Mondeo,2.0,Hybrid,2015,67.3,0,1
+ford,Mondeo,2.0,Hybrid,2016,67.3,0,5
+ford,Mondeo,2.0,Hybrid,2017,56.5,145,1
+ford,Mondeo,2.0,Hybrid,2019,47.1,135,5
+ford,Mondeo,2.0,Hybrid,2020,47.1,135,1
+ford,Mondeo,2.0,Other,2015,67.3,0,1
+ford,Mondeo,2.0,Petrol,2008,35.8,300,1
+ford,Mondeo,2.0,Petrol,2009,35.8,300,2
+ford,Mondeo,2.0,Petrol,2010,35.8,260,1
+ford,Mondeo,2.0,Petrol,2011,35.8,260,4
+ford,Mondeo,2.0,Petrol,2013,36.7,260,1
+ford,Mondeo,2.0,Petrol,2015,38.2,238,2
+ford,Mondeo,2.0,Petrol,2016,38.2,240,5
+ford,Mondeo,2.0,Petrol,2017,38.2,235,5
+ford,Mondeo,2.0,Petrol,2019,48.4,140,2
+ford,Mondeo,2.2,Diesel,2007,46.3,205,1
+ford,Mondeo,2.2,Diesel,2009,44.8,200,1
+ford,Mondeo,2.2,Diesel,2011,47.1,200,1
+ford,Mondeo,2.2,Diesel,2014,47.1,200,1
+ford,Mondeo,2.3,Petrol,2008,30.4,325,1
+ford,Mondeo,5.0,Petrol,2017,38.2,235,1
+ford,Mustang,2.3,Petrol,2016,31.6,292,2
+ford,Mustang,2.3,Petrol,2018,32.0,145,2
+ford,Mustang,2.3,Petrol,2019,30.7,145,3
+ford,Mustang,2.3,Petrol,2020,31.4,145,1
+ford,Mustang,5.0,Petrol,2016,20.9,570,5
+ford,Mustang,5.0,Petrol,2017,23.5,360,6
+ford,Mustang,5.0,Petrol,2018,20.9,145,9
+ford,Mustang,5.0,Petrol,2019,22.1,145,10
+ford,Mustang,5.0,Petrol,2020,22.1,145,7
+ford,Puma,1.0,Petrol,2019,50.4,145,26
+ford,Puma,1.0,Petrol,2020,50.4,145,29
+ford,Puma,1.6,Petrol,2002,38.7,220,1
+ford,Puma,1.7,Petrol,2002,38.2,230,1
+ford,Ranger,3.2,Diesel,2013,28.3,240,1
+ford,S-MAX,1.5,Diesel,2017,56.5,125,1
+ford,S-MAX,1.5,Petrol,2015,43.5,160,4
+ford,S-MAX,1.5,Petrol,2016,43.5,160,1
+ford,S-MAX,1.5,Petrol,2017,43.5,150,7
+ford,S-MAX,1.5,Petrol,2018,43.5,145,1
+ford,S-MAX,1.5,Petrol,2019,33.6,145,3
+ford,S-MAX,1.6,Diesel,2013,54.3,145,2
+ford,S-MAX,1.6,Diesel,2014,54.3,145,2
+ford,S-MAX,1.6,Diesel,2015,54.3,145,3
+ford,S-MAX,1.8,Diesel,2006,45.6,200,1
+ford,S-MAX,1.8,Diesel,2007,45.6,200,1
+ford,S-MAX,2.0,Diesel,2006,44.1,210,1
+ford,S-MAX,2.0,Diesel,2007,44.1,240,1
+ford,S-MAX,2.0,Diesel,2008,45.6,200,1
+ford,S-MAX,2.0,Diesel,2011,47.1,200,1
+ford,S-MAX,2.0,Diesel,2012,47.1,200,2
+ford,S-MAX,2.0,Diesel,2013,47.1,200,4
+ford,S-MAX,2.0,Diesel,2014,47.1,200,1
+ford,S-MAX,2.0,Diesel,2015,52.3,145,9
+ford,S-MAX,2.0,Diesel,2016,56.5,125,49
+ford,S-MAX,2.0,Diesel,2017,56.5,145,72
+ford,S-MAX,2.0,Diesel,2018,56.5,145,12
+ford,S-MAX,2.0,Diesel,2019,54.3,145,29
+ford,S-MAX,2.0,Diesel,2020,43.5,148,2
+ford,S-MAX,2.0,Petrol,2015,35.8,260,2
+ford,S-MAX,2.0,Petrol,2016,35.8,260,4
+ford,S-MAX,2.0,Petrol,2017,35.8,260,6
+ford,S-MAX,2.2,Diesel,2009,42.8,260,1
+ford,S-MAX,2.2,Diesel,2013,39.8,300,1
+ford,S-MAX,2.2,Diesel,2014,39.8,300,2
+ford,S-MAX,2.3,Petrol,2008,29.1,555,1
+ford,Streetka,1.6,Petrol,2005,35.3,270,1
+ford,Tourneo Connect,1.0,Petrol,2017,50.4,125,1
+ford,Tourneo Connect,1.5,Diesel,2015,64.2,30,1
+ford,Tourneo Connect,1.5,Diesel,2016,62.8,30,10
+ford,Tourneo Connect,1.5,Diesel,2017,62.8,145,6
+ford,Tourneo Connect,1.5,Diesel,2018,64.2,145,1
+ford,Tourneo Connect,1.5,Diesel,2019,61.4,145,7
+ford,Tourneo Connect,1.5,Diesel,2020,44.1,145,1
+ford,Tourneo Connect,1.6,Diesel,2015,57.7,125,2
+ford,Tourneo Custom,2.0,Diesel,2016,44.8,200,8
+ford,Tourneo Custom,2.0,Diesel,2017,44.8,145,11
+ford,Tourneo Custom,2.0,Diesel,2018,32.5,145,10
+ford,Tourneo Custom,2.0,Diesel,2019,32.5,145,19
+ford,Tourneo Custom,2.2,Diesel,2015,43.5,235,1
+ford,Tourneo Custom,2.2,Diesel,2016,42.2,235,1
+hyundai,Amica,1.1,Petrol,2007,46.3,160,1
+hyundai,Getz,1.1,Petrol,2007,51.4,125,3
+hyundai,Getz,1.3,Petrol,2003,37.2,260,1
+hyundai,I10,1.0,Petrol,2014,60.1,20,25
+hyundai,I10,1.0,Petrol,2015,60.1,20,22
+hyundai,I10,1.0,Petrol,2016,60.1,20,47
+hyundai,I10,1.0,Petrol,2017,60.1,145,139
+hyundai,I10,1.0,Petrol,2018,60.1,145,120
+hyundai,I10,1.0,Petrol,2019,60.1,145,78
+hyundai,I10,1.0,Petrol,2020,56.5,145,31
+hyundai,I10,1.1,Petrol,2009,56.5,30,1
+hyundai,I10,1.2,Petrol,2008,56.5,30,1
+hyundai,I10,1.2,Petrol,2009,52.2,85,4
+hyundai,I10,1.2,Petrol,2010,56.5,30,8
+hyundai,I10,1.2,Petrol,2011,61.4,20,3
+hyundai,I10,1.2,Petrol,2012,61.4,20,6
+hyundai,I10,1.2,Petrol,2013,61.4,20,25
+hyundai,I10,1.2,Petrol,2014,57.6,30,24
+hyundai,I10,1.2,Petrol,2015,57.6,30,27
+hyundai,I10,1.2,Petrol,2016,57.6,30,45
+hyundai,I10,1.2,Petrol,2017,57.7,145,117
+hyundai,I10,1.2,Petrol,2018,57.7,145,65
+hyundai,I10,1.2,Petrol,2019,57.6,145,32
+hyundai,I10,1.2,Petrol,2020,51.8,145,8
+hyundai,I20,1.0,Petrol,2016,62.8,20,18
+hyundai,I20,1.0,Petrol,2017,62.8,145,18
+hyundai,I20,1.0,Petrol,2018,49.6,150,11
+hyundai,I20,1.0,Petrol,2019,47.9,145,16
+hyundai,I20,1.0,Petrol,2020,47.9,145,2
+hyundai,I20,1.1,Diesel,2013,74.3,0,1
+hyundai,I20,1.2,Petrol,2010,54.3,125,3
+hyundai,I20,1.2,Petrol,2012,57.6,30,1
+hyundai,I20,1.2,Petrol,2013,57.6,30,8
+hyundai,I20,1.2,Petrol,2014,57.6,30,24
+hyundai,I20,1.2,Petrol,2015,55.4,30,20
+hyundai,I20,1.2,Petrol,2016,55.4,30,52
+hyundai,I20,1.2,Petrol,2017,58.9,145,65
+hyundai,I20,1.2,Petrol,2018,55.4,145,39
+hyundai,I20,1.2,Petrol,2019,46.3,145,60
+hyundai,I20,1.2,Petrol,2020,46.3,145,9
+hyundai,I20,1.4,Diesel,2010,64.2,30,1
+hyundai,I20,1.4,Diesel,2014,68.9,20,1
+hyundai,I20,1.4,Diesel,2015,68.9,20,2
+hyundai,I20,1.4,Diesel,2016,68.9,20,2
+hyundai,I20,1.4,Diesel,2017,70.6,148,2
+hyundai,I20,1.4,Diesel,2018,72.4,150,1
+hyundai,I20,1.4,Petrol,2010,50.4,148,2
+hyundai,I20,1.4,Petrol,2013,49.7,135,4
+hyundai,I20,1.4,Petrol,2014,47.1,145,1
+hyundai,I20,1.4,Petrol,2015,51.4,125,9
+hyundai,I20,1.4,Petrol,2016,43.2,162,4
+hyundai,I20,1.4,Petrol,2017,45.6,160,9
+hyundai,I20,1.4,Petrol,2018,45.6,150,5
+hyundai,I30,1.0,Petrol,2017,56.5,145,11
+hyundai,I30,1.0,Petrol,2018,56.5,145,40
+hyundai,I30,1.0,Petrol,2019,44.8,145,15
+hyundai,I30,1.0,Petrol,2020,45.6,145,5
+hyundai,I30,1.4,Petrol,2009,46.3,160,2
+hyundai,I30,1.4,Petrol,2010,46.3,160,1
+hyundai,I30,1.4,Petrol,2012,47.1,150,2
+hyundai,I30,1.4,Petrol,2013,47.1,150,9
+hyundai,I30,1.4,Petrol,2014,47.1,150,4
+hyundai,I30,1.4,Petrol,2015,48.7,145,20
+hyundai,I30,1.4,Petrol,2016,48.7,145,16
+hyundai,I30,1.4,Petrol,2017,51.4,145,18
+hyundai,I30,1.4,Petrol,2018,52.3,145,18
+hyundai,I30,1.4,Petrol,2019,42.2,145,21
+hyundai,I30,1.4,Petrol,2020,44.1,145,3
+hyundai,I30,1.6,Diesel,2008,57.6,125,1
+hyundai,I30,1.6,Diesel,2009,60.1,30,1
+hyundai,I30,1.6,Diesel,2010,62.8,30,1
+hyundai,I30,1.6,Diesel,2011,49.6,160,1
+hyundai,I30,1.6,Diesel,2012,64.2,30,1
+hyundai,I30,1.6,Diesel,2013,75.3,0,10
+hyundai,I30,1.6,Diesel,2014,76.3,0,9
+hyundai,I30,1.6,Diesel,2015,78.4,0,47
+hyundai,I30,1.6,Diesel,2016,78.4,0,43
+hyundai,I30,1.6,Diesel,2017,74.3,145,40
+hyundai,I30,1.6,Diesel,2018,74.3,145,22
+hyundai,I30,1.6,Diesel,2019,60.1,145,9
+hyundai,I30,1.6,Diesel,2020,60.1,150,1
+hyundai,I30,1.6,Petrol,2007,40.9,200,1
+hyundai,I30,1.6,Petrol,2009,45.6,200,1
+hyundai,I30,1.6,Petrol,2011,43.5,205,1
+hyundai,I30,1.6,Petrol,2012,41.5,205,1
+hyundai,I30,1.6,Petrol,2014,44.1,160,1
+hyundai,I30,1.6,Petrol,2015,41.5,205,5
+hyundai,I30,1.6,Petrol,2016,41.5,200,7
+hyundai,I30,1.6,Petrol,2017,44.8,145,1
+hyundai,I30,2.0,Petrol,2018,39.8,150,3
+hyundai,I30,2.0,Petrol,2019,34.0,145,36
+hyundai,I30,2.0,Petrol,2020,34.0,148,4
+hyundai,I30,2.2,Petrol,2019,48.7,145,1
+hyundai,I40,1.6,Diesel,2019,53.3,145,11
+hyundai,I40,1.6,Petrol,2012,42.8,205,1
+hyundai,I40,1.6,Petrol,2019,38.2,150,1
+hyundai,I40,1.7,Diesel,2012,47.1,200,1
+hyundai,I40,1.7,Diesel,2013,55.0,118,4
+hyundai,I40,1.7,Diesel,2014,62.8,30,9
+hyundai,I40,1.7,Diesel,2015,65.7,30,20
+hyundai,I40,1.7,Diesel,2016,65.7,30,24
+hyundai,I40,1.7,Diesel,2017,65.7,145,17
+hyundai,I40,1.7,Diesel,2018,60.1,145,5
+hyundai,I800,2.5,Diesel,2016,33.6,325,8
+hyundai,I800,2.5,Diesel,2017,33.6,300,7
+hyundai,I800,2.5,Diesel,2018,31.7,145,52
+hyundai,I800,2.5,Diesel,2019,31.7,145,31
+hyundai,IX20,1.4,Petrol,2011,50.4,122,2
+hyundai,IX20,1.4,Petrol,2013,45.6,145,7
+hyundai,IX20,1.4,Petrol,2014,50.4,125,2
+hyundai,IX20,1.4,Petrol,2015,50.4,125,13
+hyundai,IX20,1.4,Petrol,2016,50.4,125,31
+hyundai,IX20,1.4,Petrol,2017,50.4,145,31
+hyundai,IX20,1.4,Petrol,2018,50.4,145,6
+hyundai,IX20,1.6,Diesel,2014,64.2,30,1
+hyundai,IX20,1.6,Diesel,2015,64.2,30,1
+hyundai,IX20,1.6,Diesel,2016,64.2,30,6
+hyundai,IX20,1.6,Diesel,2017,64.2,145,7
+hyundai,IX20,1.6,Diesel,2018,64.2,150,1
+hyundai,IX20,1.6,Petrol,2011,43.6,200,1
+hyundai,IX20,1.6,Petrol,2013,43.6,200,2
+hyundai,IX20,1.6,Petrol,2014,43.6,200,2
+hyundai,IX20,1.6,Petrol,2015,43.6,200,9
+hyundai,IX20,1.6,Petrol,2016,43.5,160,7
+hyundai,IX20,1.6,Petrol,2017,43.5,160,17
+hyundai,IX20,1.6,Petrol,2018,37.2,145,7
+hyundai,IX20,1.6,Petrol,2019,37.2,145,3
+hyundai,IX35,1.6,Petrol,2011,41.5,205,1
+hyundai,IX35,1.6,Petrol,2012,41.5,202,2
+hyundai,IX35,1.6,Petrol,2014,41.5,205,1
+hyundai,IX35,1.6,Petrol,2015,44.1,165,3
+hyundai,IX35,1.7,Diesel,2011,48.7,145,1
+hyundai,IX35,1.7,Diesel,2012,48.7,150,1
+hyundai,IX35,1.7,Diesel,2013,48.7,145,13
+hyundai,IX35,1.7,Diesel,2014,53.3,145,24
+hyundai,IX35,1.7,Diesel,2015,53.3,145,20
+hyundai,IX35,1.7,Diesel,2016,53.3,150,1
+hyundai,IX35,2.0,Diesel,2010,48.3,195,2
+hyundai,IX35,2.0,Diesel,2011,47.9,205,5
+hyundai,IX35,2.0,Diesel,2013,39.2,300,5
+hyundai,IX35,2.0,Diesel,2014,46.4,212,2
+hyundai,IX35,2.0,Diesel,2015,51.4,165,9
+hyundai,Ioniq,1.6,Hybrid,2016,78.5,0,5
+hyundai,Ioniq,1.6,Hybrid,2017,78.5,135,39
+hyundai,Ioniq,1.6,Hybrid,2018,78.5,135,73
+hyundai,Ioniq,1.6,Hybrid,2019,78.5,135,92
+hyundai,Ioniq,1.6,Hybrid,2020,62.8,135,9
+hyundai,Ioniq,1.6,Other,2017,78.5,140,1
+hyundai,Ioniq,1.6,Petrol,2019,78.5,135,1
+hyundai,Kona,1.0,Petrol,2017,52.3,145,4
+hyundai,Kona,1.0,Petrol,2018,52.3,145,126
+hyundai,Kona,1.0,Petrol,2019,44.1,145,96
+hyundai,Kona,1.0,Petrol,2020,44.1,148,6
+hyundai,Kona,1.6,Diesel,2019,52.3,145,1
+hyundai,Kona,1.6,Hybrid,2019,52.3,135,11
+hyundai,Kona,1.6,Hybrid,2020,52.3,135,4
+hyundai,Kona,1.6,Petrol,2018,42.2,145,6
+hyundai,Kona,1.6,Petrol,2019,37.7,145,22
+hyundai,Santa Fe,2.2,Diesel,2009,38.7,305,1
+hyundai,Santa Fe,2.2,Diesel,2010,41.5,260,1
+hyundai,Santa Fe,2.2,Diesel,2011,41.5,265,1
+hyundai,Santa Fe,2.2,Diesel,2013,41.5,260,2
+hyundai,Santa Fe,2.2,Diesel,2014,41.5,260,9
+hyundai,Santa Fe,2.2,Diesel,2015,42.2,260,11
+hyundai,Santa Fe,2.2,Diesel,2016,42.8,235,30
+hyundai,Santa Fe,2.2,Diesel,2017,42.8,200,37
+hyundai,Santa Fe,2.2,Diesel,2018,42.8,145,24
+hyundai,Santa Fe,2.2,Diesel,2019,39.2,145,64
+hyundai,Santa Fe,2.2,Diesel,2020,39.2,145,13
+hyundai,Santa Fe,2.4,Petrol,2002,30.4,325,1
+hyundai,Santa Fe,2.4,Petrol,2006,28.8,555,1
+hyundai,Terracan,2.9,Diesel,2003,32.8,325,1
+hyundai,Terracan,2.9,Diesel,2005,32.8,325,1
+hyundai,Tucson,1.6,Diesel,2018,48.7,145,9
+hyundai,Tucson,1.6,Diesel,2019,47.1,145,25
+hyundai,Tucson,1.6,Diesel,2020,48.7,145,2
+hyundai,Tucson,1.6,Hybrid,2019,50.4,145,27
+hyundai,Tucson,1.6,Hybrid,2020,50.4,145,6
+hyundai,Tucson,1.6,Petrol,2015,44.8,160,1
+hyundai,Tucson,1.6,Petrol,2016,44.8,160,21
+hyundai,Tucson,1.6,Petrol,2017,44.8,148,52
+hyundai,Tucson,1.6,Petrol,2018,39.8,145,119
+hyundai,Tucson,1.6,Petrol,2019,34.9,145,182
+hyundai,Tucson,1.6,Petrol,2020,34.9,145,15
+hyundai,Tucson,1.7,Diesel,2015,61.7,30,16
+hyundai,Tucson,1.7,Diesel,2016,61.7,30,148
+hyundai,Tucson,1.7,Diesel,2017,61.7,125,248
+hyundai,Tucson,1.7,Diesel,2018,61.4,145,36
+hyundai,Tucson,2.0,Diesel,2008,39.8,300,1
+hyundai,Tucson,2.0,Diesel,2015,54.3,145,8
+hyundai,Tucson,2.0,Diesel,2016,54.3,150,50
+hyundai,Tucson,2.0,Diesel,2017,54.3,145,37
+hyundai,Tucson,2.0,Diesel,2018,47.1,145,10
+hyundai,Tucson,2.0,Diesel,2019,40.4,145,2
+hyundai,Tucson,2.0,Hybrid,2019,40.4,148,2
+hyundai,Tucson,2.0,Petrol,2007,35.3,300,1
+hyundai,Veloster,1.6,Petrol,2012,43.5,165,1
+hyundai,Veloster,1.6,Petrol,2013,43.5,160,1
+hyundai,Veloster,1.6,Petrol,2014,43.5,160,1
+mercedes,180,1.5,Diesel,2014,72.4,20,1
+mercedes,200,2.2,Diesel,2018,64.2,145,1
+mercedes,220,2.0,Diesel,2018,61.4,145,1
+mercedes,A Class,1.3,Diesel,2019,65.7,145,1
+mercedes,A Class,1.3,Petrol,2018,53.3,145,63
+mercedes,A Class,1.3,Petrol,2019,53.3,145,217
+mercedes,A Class,1.3,Petrol,2020,47.1,145,77
+mercedes,A Class,1.4,Petrol,2003,40.0,235,1
+mercedes,A Class,1.5,Diesel,2012,74.3,0,1
+mercedes,A Class,1.5,Diesel,2013,72.4,20,19
+mercedes,A Class,1.5,Diesel,2014,70.6,20,37
+mercedes,A Class,1.5,Diesel,2015,70.6,20,49
+mercedes,A Class,1.5,Diesel,2016,72.4,20,154
+mercedes,A Class,1.5,Diesel,2017,72.4,145,149
+mercedes,A Class,1.5,Diesel,2018,67.3,145,103
+mercedes,A Class,1.5,Diesel,2019,65.7,145,238
+mercedes,A Class,1.5,Diesel,2020,62.8,145,23
+mercedes,A Class,1.5,Petrol,2007,44.2,200,2
+mercedes,A Class,1.5,Petrol,2011,41.5,205,1
+mercedes,A Class,1.6,Petrol,2013,50.4,145,14
+mercedes,A Class,1.6,Petrol,2014,50.0,145,12
+mercedes,A Class,1.6,Petrol,2015,51.4,125,6
+mercedes,A Class,1.6,Petrol,2016,52.3,125,38
+mercedes,A Class,1.6,Petrol,2017,52.3,145,103
+mercedes,A Class,1.6,Petrol,2018,51.4,145,45
+mercedes,A Class,1.7,Petrol,2011,42.8,240,1
+mercedes,A Class,1.8,Diesel,2013,64.2,30,21
+mercedes,A Class,1.8,Diesel,2014,64.2,30,12
+mercedes,A Class,2.0,Diesel,2006,52.3,160,1
+mercedes,A Class,2.0,Diesel,2007,53.6,138,2
+mercedes,A Class,2.0,Diesel,2010,54.3,145,1
+mercedes,A Class,2.0,Diesel,2011,53.3,158,2
+mercedes,A Class,2.0,Diesel,2019,56.5,145,77
+mercedes,A Class,2.0,Diesel,2020,56.5,145,15
+mercedes,A Class,2.0,Petrol,2013,44.1,160,4
+mercedes,A Class,2.0,Petrol,2014,42.8,200,7
+mercedes,A Class,2.0,Petrol,2015,42.8,200,9
+mercedes,A Class,2.0,Petrol,2016,42.2,200,24
+mercedes,A Class,2.0,Petrol,2017,40.9,145,23
+mercedes,A Class,2.0,Petrol,2018,40.9,145,10
+mercedes,A Class,2.0,Petrol,2019,35.3,145,36
+mercedes,A Class,2.0,Petrol,2020,34.0,145,16
+mercedes,A Class,2.1,Diesel,2012,64.2,30,1
+mercedes,A Class,2.1,Diesel,2013,64.2,30,6
+mercedes,A Class,2.1,Diesel,2014,64.2,20,35
+mercedes,A Class,2.1,Diesel,2015,64.2,20,44
+mercedes,A Class,2.1,Diesel,2016,67.3,20,111
+mercedes,A Class,2.1,Diesel,2017,68.9,145,87
+mercedes,A Class,2.1,Diesel,2018,68.9,145,29
+mercedes,A Class,4.0,Petrol,2015,30.1,325,1
+mercedes,A Class,4.0,Petrol,2016,30.1,325,1
+mercedes,A Class,4.0,Petrol,2017,24.8,145,3
+mercedes,A Class,4.0,Petrol,2018,24.8,145,6
+mercedes,A Class,4.0,Petrol,2019,22.6,145,15
+mercedes,A Class,4.0,Petrol,2020,22.1,145,1
+mercedes,B Class,1.3,Petrol,2019,45.6,145,108
+mercedes,B Class,1.3,Petrol,2020,45.6,145,6
+mercedes,B Class,1.5,Diesel,2013,61.4,30,3
+mercedes,B Class,1.5,Diesel,2014,64.2,30,14
+mercedes,B Class,1.5,Diesel,2015,67.3,20,5
+mercedes,B Class,1.5,Diesel,2016,68.9,20,21
+mercedes,B Class,1.5,Diesel,2017,68.9,145,35
+mercedes,B Class,1.5,Diesel,2018,68.9,145,9
+mercedes,B Class,1.5,Diesel,2019,60.1,145,12
+mercedes,B Class,1.5,Petrol,2009,40.9,240,1
+mercedes,B Class,1.5,Petrol,2010,40.9,240,1
+mercedes,B Class,1.5,Petrol,2011,40.9,240,1
+mercedes,B Class,1.6,Petrol,2012,46.8,145,2
+mercedes,B Class,1.6,Petrol,2013,47.9,150,3
+mercedes,B Class,1.6,Petrol,2016,49.6,125,5
+mercedes,B Class,1.6,Petrol,2017,51.4,125,4
+mercedes,B Class,1.6,Petrol,2018,50.4,145,9
+mercedes,B Class,1.6,Petrol,2019,49.6,145,5
+mercedes,B Class,1.8,Diesel,2012,61.4,125,3
+mercedes,B Class,1.8,Diesel,2013,64.2,30,12
+mercedes,B Class,1.8,Diesel,2014,60.1,30,5
+mercedes,B Class,1.8,Diesel,2015,60.1,30,1
+mercedes,B Class,2.0,Diesel,2005,47.9,200,1
+mercedes,B Class,2.0,Diesel,2007,47.5,202,2
+mercedes,B Class,2.0,Diesel,2009,52.3,145,1
+mercedes,B Class,2.0,Diesel,2010,50.4,145,1
+mercedes,B Class,2.0,Diesel,2011,47.1,200,1
+mercedes,B Class,2.0,Diesel,2019,55.4,145,89
+mercedes,B Class,2.0,Diesel,2020,55.4,145,25
+mercedes,B Class,2.0,Petrol,2019,37.7,145,5
+mercedes,B Class,2.1,Diesel,2013,61.4,30,1
+mercedes,B Class,2.1,Diesel,2015,68.1,20,10
+mercedes,B Class,2.1,Diesel,2016,68.9,20,10
+mercedes,B Class,2.1,Diesel,2017,68.9,145,28
+mercedes,B Class,2.1,Diesel,2018,68.9,145,15
+mercedes,B Class,2.1,Diesel,2019,68.9,145,3
+mercedes,B Class,2.2,Diesel,2017,67.3,145,1
+mercedes,C Class,1.5,Diesel,2019,50.4,145,1
+mercedes,C Class,1.5,Petrol,2018,46.3,145,37
+mercedes,C Class,1.5,Petrol,2019,46.3,145,398
+mercedes,C Class,1.5,Petrol,2020,46.3,145,9
+mercedes,C Class,1.6,Diesel,2015,65.7,30,10
+mercedes,C Class,1.6,Diesel,2016,65.7,30,45
+mercedes,C Class,1.6,Diesel,2017,65.7,30,26
+mercedes,C Class,1.6,Diesel,2018,60.1,145,9
+mercedes,C Class,1.6,Diesel,2019,60.1,145,56
+mercedes,C Class,1.6,Diesel,2020,54.3,145,3
+mercedes,C Class,1.6,Petrol,2009,37.7,248,2
+mercedes,C Class,1.6,Petrol,2010,42.8,205,1
+mercedes,C Class,1.6,Petrol,2012,44.8,160,3
+mercedes,C Class,1.6,Petrol,2013,44.8,160,14
+mercedes,C Class,1.6,Petrol,2014,45.6,162,4
+mercedes,C Class,1.6,Petrol,2015,44.8,160,3
+mercedes,C Class,1.6,Petrol,2019,44.1,145,26
+mercedes,C Class,1.6,Petrol,2020,47.1,145,1
+mercedes,C Class,1.8,Petrol,2004,34.5,300,1
+mercedes,C Class,1.8,Petrol,2005,32.1,325,1
+mercedes,C Class,1.8,Petrol,2006,33.6,300,1
+mercedes,C Class,1.8,Petrol,2007,33.6,300,3
+mercedes,C Class,1.8,Petrol,2008,34.7,282,2
+mercedes,C Class,1.8,Petrol,2011,38.2,235,1
+mercedes,C Class,1.8,Petrol,2012,42.2,200,4
+mercedes,C Class,2.0,Diesel,2018,57.7,145,59
+mercedes,C Class,2.0,Diesel,2019,61.4,145,504
+mercedes,C Class,2.0,Diesel,2020,61.4,145,53
+mercedes,C Class,2.0,Hybrid,2015,134.5,0,8
+mercedes,C Class,2.0,Hybrid,2016,134.5,0,43
+mercedes,C Class,2.0,Hybrid,2017,134.5,0,20
+mercedes,C Class,2.0,Hybrid,2018,134.5,135,1
+mercedes,C Class,2.0,Hybrid,2019,217.3,135,1
+mercedes,C Class,2.0,Other,2015,134.5,0,1
+mercedes,C Class,2.0,Other,2016,134.5,0,1
+mercedes,C Class,2.0,Other,2017,134.5,0,2
+mercedes,C Class,2.0,Other,2020,217.3,135,1
+mercedes,C Class,2.0,Petrol,2002,31.4,325,1
+mercedes,C Class,2.0,Petrol,2014,52.3,125,13
+mercedes,C Class,2.0,Petrol,2015,52.3,125,23
+mercedes,C Class,2.0,Petrol,2016,51.4,125,47
+mercedes,C Class,2.0,Petrol,2017,48.7,145,94
+mercedes,C Class,2.0,Petrol,2018,47.5,145,42
+mercedes,C Class,2.0,Petrol,2019,44.1,145,102
+mercedes,C Class,2.0,Petrol,2020,43.5,145,7
+mercedes,C Class,2.1,Diesel,2007,42.2,260,1
+mercedes,C Class,2.1,Diesel,2008,42.2,245,4
+mercedes,C Class,2.1,Diesel,2009,43.9,220,4
+mercedes,C Class,2.1,Diesel,2010,46.3,200,3
+mercedes,C Class,2.1,Diesel,2011,56.5,145,3
+mercedes,C Class,2.1,Diesel,2012,55.4,145,11
+mercedes,C Class,2.1,Diesel,2013,54.3,145,32
+mercedes,C Class,2.1,Diesel,2014,64.2,30,90
+mercedes,C Class,2.1,Diesel,2015,64.2,30,169
+mercedes,C Class,2.1,Diesel,2016,64.2,30,243
+mercedes,C Class,2.1,Diesel,2017,64.2,145,305
+mercedes,C Class,2.1,Diesel,2018,61.4,145,111
+mercedes,C Class,2.1,Diesel,2019,61.4,145,9
+mercedes,C Class,2.1,Hybrid,2015,76.4,0,15
+mercedes,C Class,2.1,Hybrid,2016,75.4,0,10
+mercedes,C Class,2.1,Hybrid,2017,76.4,135,7
+mercedes,C Class,2.2,Diesel,2006,41.5,265,1
+mercedes,C Class,2.2,Diesel,2012,55.4,145,1
+mercedes,C Class,2.2,Hybrid,2015,76.4,0,1
+mercedes,C Class,2.5,Petrol,2007,28.8,555,1
+mercedes,C Class,2.7,Diesel,2002,39.8,305,1
+mercedes,C Class,3.0,Diesel,2009,37.7,300,1
+mercedes,C Class,3.0,Diesel,2010,42.8,265,1
+mercedes,C Class,3.0,Petrol,2016,35.3,260,13
+mercedes,C Class,3.0,Petrol,2017,35.3,145,23
+mercedes,C Class,3.0,Petrol,2018,34.6,145,14
+mercedes,C Class,3.0,Petrol,2019,29.7,145,75
+mercedes,C Class,3.0,Petrol,2020,29.1,145,8
+mercedes,C Class,3.5,Petrol,2006,28.2,565,1
+mercedes,C Class,4.0,Petrol,2015,34.5,300,6
+mercedes,C Class,4.0,Petrol,2016,34.5,300,6
+mercedes,C Class,4.0,Petrol,2017,32.8,150,15
+mercedes,C Class,4.0,Petrol,2018,32.8,145,8
+mercedes,C Class,4.0,Petrol,2019,28.0,145,28
+mercedes,C Class,4.0,Petrol,2020,28.0,145,3
+mercedes,C Class,6.2,Petrol,2013,23.5,570,5
+mercedes,C Class,6.2,Petrol,2014,23.5,570,3
+mercedes,CL Class,1.3,Diesel,2019,50.4,145,1
+mercedes,CL Class,1.3,Petrol,2019,44.8,145,17
+mercedes,CL Class,1.3,Petrol,2020,44.8,145,14
+mercedes,CL Class,1.6,Petrol,2013,50.4,125,5
+mercedes,CL Class,1.6,Petrol,2014,50.4,125,3
+mercedes,CL Class,1.6,Petrol,2015,50.4,125,16
+mercedes,CL Class,1.6,Petrol,2016,51.4,125,9
+mercedes,CL Class,1.6,Petrol,2017,53.3,145,14
+mercedes,CL Class,1.6,Petrol,2018,51.4,145,12
+mercedes,CL Class,1.6,Petrol,2019,44.1,145,8
+mercedes,CL Class,1.8,Diesel,2014,64.2,30,5
+mercedes,CL Class,2.0,Diesel,2019,55.4,145,2
+mercedes,CL Class,2.0,Diesel,2020,55.4,145,4
+mercedes,CL Class,2.0,Petrol,2014,39.8,200,6
+mercedes,CL Class,2.0,Petrol,2015,42.5,200,4
+mercedes,CL Class,2.0,Petrol,2016,42.8,200,9
+mercedes,CL Class,2.0,Petrol,2017,40.9,148,10
+mercedes,CL Class,2.0,Petrol,2018,40.9,145,3
+mercedes,CL Class,2.0,Petrol,2019,38.2,145,33
+mercedes,CL Class,2.0,Petrol,2020,38.2,148,2
+mercedes,CL Class,2.1,Diesel,2013,62.8,30,1
+mercedes,CL Class,2.1,Diesel,2014,62.8,30,13
+mercedes,CL Class,2.1,Diesel,2015,64.2,20,37
+mercedes,CL Class,2.1,Diesel,2016,67.3,20,62
+mercedes,CL Class,2.1,Diesel,2017,67.3,145,58
+mercedes,CL Class,2.1,Diesel,2018,67.3,145,16
+mercedes,CL Class,2.1,Diesel,2019,63.1,145,2
+mercedes,CL Class,2.2,Diesel,2018,52.3,145,1
+mercedes,CL Class,2.2,Diesel,2019,51.4,145,44
+mercedes,CL Class,4.7,Petrol,2014,29.4,555,1
+mercedes,CL Class,5.4,Petrol,2002,21.1,325,1
+mercedes,CL Class,6.2,Petrol,2008,19.0,570,1
+mercedes,CLA Class,1.3,Petrol,2019,44.1,145,1
+mercedes,CLA Class,1.3,Petrol,2020,44.8,145,7
+mercedes,CLA Class,1.6,Petrol,2015,51.4,125,1
+mercedes,CLA Class,1.6,Petrol,2016,51.4,125,1
+mercedes,CLA Class,1.6,Petrol,2017,52.4,150,4
+mercedes,CLA Class,1.6,Petrol,2018,52.3,145,3
+mercedes,CLA Class,1.6,Petrol,2019,42.8,145,1
+mercedes,CLA Class,1.8,Diesel,2014,64.2,30,1
+mercedes,CLA Class,2.0,Diesel,2019,55.4,145,2
+mercedes,CLA Class,2.0,Petrol,2014,39.8,205,1
+mercedes,CLA Class,2.0,Petrol,2015,39.8,200,1
+mercedes,CLA Class,2.0,Petrol,2016,42.2,200,4
+mercedes,CLA Class,2.0,Petrol,2017,40.9,145,3
+mercedes,CLA Class,2.0,Petrol,2019,40.9,145,2
+mercedes,CLA Class,2.0,Petrol,2020,33.2,145,1
+mercedes,CLA Class,2.1,Diesel,2013,62.8,30,3
+mercedes,CLA Class,2.1,Diesel,2014,62.8,30,2
+mercedes,CLA Class,2.1,Diesel,2015,65.7,20,3
+mercedes,CLA Class,2.1,Diesel,2016,67.3,20,11
+mercedes,CLA Class,2.1,Diesel,2017,67.3,145,10
+mercedes,CLA Class,2.1,Diesel,2019,51.4,145,5
+mercedes,CLC Class,1.6,Petrol,2010,35.8,302,2
+mercedes,CLK,1.8,Petrol,2004,31.7,325,1
+mercedes,CLK,2.1,Diesel,2005,43.5,260,1
+mercedes,CLK,2.7,Diesel,2003,39.2,230,1
+mercedes,CLK,2.7,Diesel,2004,39.2,280,2
+mercedes,CLK,4.3,Petrol,2003,17.8,330,1
+mercedes,CLK,5.0,Petrol,2002,24.6,325,1
+mercedes,CLS Class,2.0,Diesel,2019,45.6,145,7
+mercedes,CLS Class,2.0,Diesel,2020,45.6,145,1
+mercedes,CLS Class,2.0,Petrol,2019,31.4,145,2
+mercedes,CLS Class,2.1,Diesel,2013,54.3,145,7
+mercedes,CLS Class,2.1,Diesel,2014,54.3,145,3
+mercedes,CLS Class,2.1,Diesel,2015,57.7,125,13
+mercedes,CLS Class,2.1,Diesel,2016,57.7,125,17
+mercedes,CLS Class,2.1,Diesel,2017,57.7,145,12
+mercedes,CLS Class,2.1,Diesel,2018,57.7,145,2
+mercedes,CLS Class,2.9,Diesel,2018,48.7,145,14
+mercedes,CLS Class,2.9,Diesel,2019,47.9,145,43
+mercedes,CLS Class,3.0,Diesel,2007,27.7,300,1
+mercedes,CLS Class,3.0,Diesel,2011,46.3,200,3
+mercedes,CLS Class,3.0,Diesel,2012,46.3,200,3
+mercedes,CLS Class,3.0,Diesel,2013,46.3,200,8
+mercedes,CLS Class,3.0,Diesel,2014,46.3,200,3
+mercedes,CLS Class,3.0,Diesel,2015,51.4,160,5
+mercedes,CLS Class,3.0,Diesel,2016,51.4,160,29
+mercedes,CLS Class,3.0,Diesel,2017,51.4,160,10
+mercedes,CLS Class,3.0,Diesel,2018,51.4,145,1
+mercedes,CLS Class,3.0,Petrol,2018,36.2,145,3
+mercedes,CLS Class,3.0,Petrol,2019,31.7,145,1
+mercedes,CLS Class,3.5,Petrol,2016,39.2,235,1
+mercedes,CLS Class,3.5,Petrol,2017,39.2,150,1
+mercedes,CLS Class,5.5,Petrol,2012,28.5,555,1
+mercedes,E Class,1.8,Petrol,2005,32.5,325,2
+mercedes,E Class,1.8,Petrol,2010,35.3,300,1
+mercedes,E Class,1.8,Petrol,2013,41.5,205,1
+mercedes,E Class,2.0,Diesel,2016,65.7,30,83
+mercedes,E Class,2.0,Diesel,2017,65.7,145,292
+mercedes,E Class,2.0,Diesel,2018,65.7,145,126
+mercedes,E Class,2.0,Diesel,2019,70.6,145,346
+mercedes,E Class,2.0,Diesel,2020,57.7,145,29
+mercedes,E Class,2.0,Hybrid,2019,188.3,135,23
+mercedes,E Class,2.0,Petrol,2001,29.4,325,1
+mercedes,E Class,2.0,Petrol,2014,47.9,145,1
+mercedes,E Class,2.0,Petrol,2015,46.3,160,1
+mercedes,E Class,2.0,Petrol,2016,44.9,160,4
+mercedes,E Class,2.0,Petrol,2017,40.4,145,7
+mercedes,E Class,2.0,Petrol,2018,40.4,145,6
+mercedes,E Class,2.0,Petrol,2019,39.8,145,24
+mercedes,E Class,2.0,Petrol,2020,33.3,145,6
+mercedes,E Class,2.1,Diesel,2009,44.1,235,1
+mercedes,E Class,2.1,Diesel,2010,46.4,192,4
+mercedes,E Class,2.1,Diesel,2011,52.3,160,3
+mercedes,E Class,2.1,Diesel,2012,55.4,145,6
+mercedes,E Class,2.1,Diesel,2013,57.7,145,41
+mercedes,E Class,2.1,Diesel,2014,57.7,125,41
+mercedes,E Class,2.1,Diesel,2015,58.9,125,69
+mercedes,E Class,2.1,Diesel,2016,58.9,125,62
+mercedes,E Class,2.1,Diesel,2017,58.9,125,5
+mercedes,E Class,2.1,Hybrid,2014,65.8,15,2
+mercedes,E Class,2.2,Diesel,2013,57.2,88,2
+mercedes,E Class,2.2,Diesel,2015,57.7,125,2
+mercedes,E Class,2.9,Diesel,2019,41.5,150,3
+mercedes,E Class,2.9,Diesel,2020,47.1,145,4
+mercedes,E Class,3.0,Diesel,2006,34.9,325,1
+mercedes,E Class,3.0,Diesel,2007,37.2,315,1
+mercedes,E Class,3.0,Diesel,2009,31.3,318,2
+mercedes,E Class,3.0,Diesel,2010,44.1,220,3
+mercedes,E Class,3.0,Diesel,2011,44.8,218,4
+mercedes,E Class,3.0,Diesel,2013,47.1,200,12
+mercedes,E Class,3.0,Diesel,2014,47.1,200,9
+mercedes,E Class,3.0,Diesel,2015,53.3,145,35
+mercedes,E Class,3.0,Diesel,2016,52.3,160,56
+mercedes,E Class,3.0,Diesel,2017,52.3,160,26
+mercedes,E Class,3.0,Diesel,2018,51.4,145,19
+mercedes,E Class,3.0,Diesel,2019,48.7,145,91
+mercedes,E Class,3.0,Diesel,2020,42.8,145,7
+mercedes,E Class,3.0,Petrol,2013,37.2,260,1
+mercedes,E Class,3.0,Petrol,2014,35.8,260,1
+mercedes,E Class,3.0,Petrol,2017,33.6,145,8
+mercedes,E Class,3.0,Petrol,2018,33.6,145,5
+mercedes,E Class,3.0,Petrol,2019,32.1,145,55
+mercedes,E Class,3.0,Petrol,2020,31.7,145,5
+mercedes,E Class,3.5,Petrol,2015,37.7,235,1
+mercedes,E Class,3.5,Petrol,2016,37.7,235,1
+mercedes,E Class,4.0,Petrol,2017,31.0,150,1
+mercedes,E Class,4.0,Petrol,2018,30.1,145,5
+mercedes,E Class,4.0,Petrol,2019,30.1,145,8
+mercedes,E Class,5.5,Petrol,2015,28.8,555,3
+mercedes,E Class,6.2,Petrol,2008,19.8,570,1
+mercedes,G Class,3.0,Diesel,2012,25.2,570,1
+mercedes,G Class,3.0,Diesel,2013,25.2,580,1
+mercedes,G Class,3.0,Diesel,2015,25.2,570,1
+mercedes,G Class,3.0,Diesel,2018,28.5,145,1
+mercedes,G Class,3.0,Diesel,2019,11.0,150,1
+mercedes,G Class,4.0,Petrol,2016,30.2,325,2
+mercedes,G Class,4.0,Petrol,2018,21.4,145,3
+mercedes,G Class,4.0,Petrol,2019,21.4,145,1
+mercedes,G Class,4.0,Petrol,2020,21.4,148,2
+mercedes,G Class,5.5,Petrol,2015,20.5,570,1
+mercedes,G Class,5.5,Petrol,2017,20.5,145,1
+mercedes,GL Class,1.6,Petrol,2016,49.6,145,2
+mercedes,GL Class,1.6,Petrol,2018,49.6,145,8
+mercedes,GL Class,2.0,Petrol,2014,42.8,200,2
+mercedes,GL Class,2.0,Petrol,2015,37.7,235,1
+mercedes,GL Class,2.1,Diesel,2014,55.4,145,5
+mercedes,GL Class,2.1,Diesel,2015,55.4,125,15
+mercedes,GL Class,2.1,Diesel,2016,60.4,78,22
+mercedes,GL Class,2.1,Diesel,2017,56.5,145,13
+mercedes,GL Class,2.1,Diesel,2018,56.5,145,5
+mercedes,GL Class,3.0,Diesel,2007,28.8,570,2
+mercedes,GL Class,3.0,Diesel,2013,35.3,325,1
+mercedes,GL Class,3.0,Diesel,2014,35.3,325,2
+mercedes,GL Class,3.0,Diesel,2015,36.2,330,5
+mercedes,GL Class,3.0,Diesel,2016,36.2,325,10
+mercedes,GL Class,3.0,Diesel,2017,45.6,145,1
+mercedes,GLA Class,1.6,Petrol,2016,48.7,145,1
+mercedes,GLA Class,1.6,Petrol,2017,48.7,145,17
+mercedes,GLA Class,1.6,Petrol,2018,48.7,145,13
+mercedes,GLA Class,1.6,Petrol,2019,40.9,145,61
+mercedes,GLA Class,1.6,Petrol,2020,37.2,145,37
+mercedes,GLA Class,2.0,Diesel,2020,49.6,145,1
+mercedes,GLA Class,2.0,Petrol,2014,42.8,200,4
+mercedes,GLA Class,2.0,Petrol,2015,37.7,235,3
+mercedes,GLA Class,2.0,Petrol,2016,43.5,200,12
+mercedes,GLA Class,2.0,Petrol,2017,40.5,148,10
+mercedes,GLA Class,2.0,Petrol,2018,40.5,145,6
+mercedes,GLA Class,2.0,Petrol,2019,42.8,145,1
+mercedes,GLA Class,2.1,Diesel,2014,55.4,145,33
+mercedes,GLA Class,2.1,Diesel,2015,56.5,125,84
+mercedes,GLA Class,2.1,Diesel,2016,56.5,125,118
+mercedes,GLA Class,2.1,Diesel,2017,56.5,145,109
+mercedes,GLA Class,2.1,Diesel,2018,56.5,145,56
+mercedes,GLA Class,2.1,Diesel,2019,67.3,145,90
+mercedes,GLA Class,2.2,Diesel,2017,56.5,145,1
+mercedes,GLA Class,2.2,Diesel,2018,56.5,145,1
+mercedes,GLB Class,2.0,Diesel,2020,46.3,145,15
+mercedes,GLC Class,2.0,Diesel,2019,40.9,145,145
+mercedes,GLC Class,2.0,Diesel,2020,40.9,145,33
+mercedes,GLC Class,2.0,Petrol,2018,43.5,145,7
+mercedes,GLC Class,2.0,Petrol,2019,34.0,145,25
+mercedes,GLC Class,2.0,Petrol,2020,32.1,145,21
+mercedes,GLC Class,2.1,Diesel,2015,56.5,125,9
+mercedes,GLC Class,2.1,Diesel,2016,56.5,125,110
+mercedes,GLC Class,2.1,Diesel,2017,56.5,145,129
+mercedes,GLC Class,2.1,Diesel,2018,56.5,145,79
+mercedes,GLC Class,2.1,Diesel,2019,56.5,145,99
+mercedes,GLC Class,3.0,Diesel,2017,47.9,200,9
+mercedes,GLC Class,3.0,Diesel,2018,46.8,145,4
+mercedes,GLC Class,3.0,Diesel,2019,45.6,145,1
+mercedes,GLC Class,3.0,Petrol,2016,34.0,300,4
+mercedes,GLC Class,3.0,Petrol,2017,34.0,148,14
+mercedes,GLC Class,3.0,Petrol,2018,34.0,145,3
+mercedes,GLC Class,3.0,Petrol,2019,34.0,145,16
+mercedes,GLC Class,3.0,Petrol,2020,27.4,145,8
+mercedes,GLC Class,4.0,Petrol,2018,27.4,145,5
+mercedes,GLC Class,4.0,Petrol,2019,26.4,145,20
+mercedes,GLC Class,4.0,Petrol,2020,22.2,145,4
+mercedes,GLE Class,2.0,Diesel,2019,36.7,145,42
+mercedes,GLE Class,2.0,Diesel,2020,36.7,145,4
+mercedes,GLE Class,2.1,Diesel,2015,47.9,200,4
+mercedes,GLE Class,2.1,Diesel,2016,47.9,200,31
+mercedes,GLE Class,2.1,Diesel,2017,47.9,150,36
+mercedes,GLE Class,2.1,Diesel,2018,47.9,145,14
+mercedes,GLE Class,2.9,Diesel,2019,32.8,145,7
+mercedes,GLE Class,2.9,Diesel,2020,32.5,145,13
+mercedes,GLE Class,3.0,Diesel,2015,39.2,300,5
+mercedes,GLE Class,3.0,Diesel,2016,42.8,260,35
+mercedes,GLE Class,3.0,Diesel,2017,42.8,145,46
+mercedes,GLE Class,3.0,Diesel,2018,37.2,145,24
+mercedes,GLE Class,3.0,Diesel,2019,32.8,145,51
+mercedes,GLE Class,3.0,Diesel,2020,32.6,145,4
+mercedes,GLE Class,3.0,Hybrid,2016,76.4,0,1
+mercedes,GLE Class,3.0,Hybrid,2017,76.4,135,2
+mercedes,GLE Class,3.0,Other,2016,76.4,0,1
+mercedes,GLE Class,3.0,Petrol,2015,31.7,325,1
+mercedes,GLE Class,3.0,Petrol,2016,32.2,312,2
+mercedes,GLE Class,3.0,Petrol,2017,32.8,145,5
+mercedes,GLE Class,3.0,Petrol,2018,31.7,145,4
+mercedes,GLE Class,3.0,Petrol,2019,29.5,145,15
+mercedes,GLE Class,3.0,Petrol,2020,29.5,145,5
+mercedes,GLE Class,5.5,Petrol,2015,23.8,570,2
+mercedes,GLE Class,5.5,Petrol,2016,23.9,570,1
+mercedes,GLE Class,5.5,Petrol,2017,23.9,145,2
+mercedes,GLE Class,5.5,Petrol,2018,23.8,145,2
+mercedes,GLE Class,5.5,Petrol,2019,23.7,145,3
+mercedes,GLS Class,2.9,Diesel,2020,30.4,150,1
+mercedes,GLS Class,3.0,Diesel,2016,37.2,305,7
+mercedes,GLS Class,3.0,Diesel,2017,37.2,150,16
+mercedes,GLS Class,3.0,Diesel,2018,37.2,145,11
+mercedes,GLS Class,3.0,Diesel,2019,37.2,145,17
+mercedes,GLS Class,3.0,Diesel,2020,30.4,145,4
+mercedes,GLS Class,5.5,Petrol,2017,23.0,150,1
+mercedes,GLS Class,5.5,Petrol,2018,23.0,148,2
+mercedes,M Class,2.1,Diesel,2012,44.8,200,1
+mercedes,M Class,2.1,Diesel,2013,44.8,200,8
+mercedes,M Class,2.1,Diesel,2014,44.8,200,9
+mercedes,M Class,2.1,Diesel,2015,39.2,200,11
+mercedes,M Class,2.7,Diesel,2004,29.7,325,1
+mercedes,M Class,3.0,Diesel,2007,28.8,555,1
+mercedes,M Class,3.0,Diesel,2009,30.4,555,2
+mercedes,M Class,3.0,Diesel,2010,31.0,555,3
+mercedes,M Class,3.0,Diesel,2011,31.0,555,3
+mercedes,M Class,3.0,Diesel,2012,39.2,300,2
+mercedes,M Class,3.0,Diesel,2013,39.2,300,4
+mercedes,M Class,3.0,Diesel,2014,39.2,300,6
+mercedes,M Class,3.0,Diesel,2015,39.2,300,9
+mercedes,M Class,3.7,Petrol,2004,20.0,330,1
+mercedes,M Class,5.5,Petrol,2014,23.9,580,1
+mercedes,M Class,5.5,Petrol,2015,23.9,570,1
+mercedes,R Class,3.0,Diesel,2007,30.4,565,1
+mercedes,R Class,3.0,Diesel,2011,33.2,325,1
+mercedes,S Class,2.1,Hybrid,2015,64.2,20,1
+mercedes,S Class,2.1,Hybrid,2017,61.4,20,1
+mercedes,S Class,2.9,Diesel,2017,52.3,145,1
+mercedes,S Class,2.9,Diesel,2018,52.3,148,4
+mercedes,S Class,2.9,Diesel,2019,52.3,145,4
+mercedes,S Class,3.0,Diesel,2009,35.4,325,2
+mercedes,S Class,3.0,Diesel,2010,37.2,300,1
+mercedes,S Class,3.0,Diesel,2011,41.5,262,2
+mercedes,S Class,3.0,Diesel,2012,41.5,235,1
+mercedes,S Class,3.0,Diesel,2014,48.7,200,4
+mercedes,S Class,3.0,Diesel,2015,48.7,200,15
+mercedes,S Class,3.0,Diesel,2016,47.9,200,13
+mercedes,S Class,3.0,Diesel,2017,50.4,150,12
+mercedes,S Class,3.0,Diesel,2018,52.3,145,10
+mercedes,S Class,3.0,Diesel,2019,52.3,145,35
+mercedes,S Class,3.0,Hybrid,2017,100.9,135,1
+mercedes,S Class,3.0,Hybrid,2019,100.9,135,3
+mercedes,S Class,3.0,Petrol,2017,40.9,148,2
+mercedes,S Class,3.0,Petrol,2018,40.9,145,4
+mercedes,S Class,3.0,Petrol,2019,40.9,145,3
+mercedes,S Class,3.2,Diesel,2001,31.7,325,1
+mercedes,S Class,3.2,Diesel,2005,36.7,322,2
+mercedes,S Class,3.2,Petrol,1999,24.6,145,1
+mercedes,S Class,3.5,Hybrid,2013,44.8,190,1
+mercedes,S Class,3.5,Hybrid,2016,42.4,190,1
+mercedes,S Class,3.5,Petrol,2012,36.7,265,1
+mercedes,S Class,4.0,Petrol,2018,34.0,145,5
+mercedes,S Class,4.0,Petrol,2019,34.0,145,12
+mercedes,S Class,4.7,Petrol,2015,31.7,325,4
+mercedes,S Class,4.7,Petrol,2016,33.6,300,1
+mercedes,S Class,4.7,Petrol,2017,32.3,145,2
+mercedes,S Class,5.5,Petrol,2014,28.0,555,1
+mercedes,S Class,5.5,Petrol,2016,28.0,555,1
+mercedes,S Class,5.5,Petrol,2017,28.0,145,1
+mercedes,S Class,6.0,Petrol,1998,23.3,265,1
+mercedes,S Class,6.2,Petrol,2010,19.5,570,1
+mercedes,SL CLASS,1.6,Petrol,2017,48.7,145,4
+mercedes,SL CLASS,1.6,Petrol,2018,48.7,145,2
+mercedes,SL CLASS,1.6,Petrol,2019,48.7,150,1
+mercedes,SL CLASS,2.0,Petrol,2016,47.9,145,5
+mercedes,SL CLASS,2.0,Petrol,2017,47.9,145,14
+mercedes,SL CLASS,2.0,Petrol,2018,47.1,145,8
+mercedes,SL CLASS,2.0,Petrol,2019,47.1,145,36
+mercedes,SL CLASS,2.0,Petrol,2020,36.7,145,3
+mercedes,SL CLASS,2.1,Diesel,2016,70.6,30,29
+mercedes,SL CLASS,2.1,Diesel,2017,70.6,145,31
+mercedes,SL CLASS,2.1,Diesel,2018,70.6,150,1
+mercedes,SL CLASS,3.0,Petrol,2015,36.7,260,1
+mercedes,SL CLASS,3.0,Petrol,2016,36.7,235,10
+mercedes,SL CLASS,3.0,Petrol,2017,36.7,145,7
+mercedes,SL CLASS,3.0,Petrol,2018,36.4,145,2
+mercedes,SL CLASS,3.0,Petrol,2019,36.7,145,22
+mercedes,SL CLASS,3.2,Petrol,1997,28.2,255,1
+mercedes,SL CLASS,3.2,Petrol,1998,28.2,255,1
+mercedes,SL CLASS,3.5,Petrol,2010,29.1,555,4
+mercedes,SL CLASS,3.5,Petrol,2014,37.7,240,1
+mercedes,SL CLASS,3.7,Petrol,2005,24.1,325,1
+mercedes,SL CLASS,4.7,Petrol,2015,31.0,325,1
+mercedes,SL CLASS,4.7,Petrol,2016,31.0,330,1
+mercedes,SL CLASS,4.7,Petrol,2017,31.4,145,1
+mercedes,SL CLASS,4.7,Petrol,2018,31.4,145,2
+mercedes,SL CLASS,4.7,Petrol,2019,31.4,145,8
+mercedes,SL CLASS,5.0,Petrol,2001,22.3,305,1
+mercedes,SL CLASS,5.0,Petrol,2002,22.2,325,1
+mercedes,SL CLASS,5.0,Petrol,2003,22.2,325,1
+mercedes,SL CLASS,5.0,Petrol,2007,23.3,570,1
+mercedes,SL CLASS,5.5,Petrol,2014,28.5,565,1
+mercedes,SL CLASS,5.5,Petrol,2016,28.0,555,3
+mercedes,SL CLASS,5.5,Petrol,2017,28.0,145,1
+mercedes,SL CLASS,5.5,Petrol,2019,28.0,145,8
+mercedes,SL CLASS,6.2,Petrol,2011,21.4,570,1
+mercedes,SLK,1.8,Petrol,2005,32.1,325,1
+mercedes,SLK,1.8,Petrol,2007,32.1,325,2
+mercedes,SLK,1.8,Petrol,2008,34.4,290,2
+mercedes,SLK,1.8,Petrol,2010,36.2,300,1
+mercedes,SLK,1.8,Petrol,2011,43.5,200,1
+mercedes,SLK,1.8,Petrol,2012,43.5,200,3
+mercedes,SLK,1.8,Petrol,2014,43.5,205,1
+mercedes,SLK,1.8,Petrol,2015,41.5,205,1
+mercedes,SLK,2.0,Diesel,2013,56.5,145,4
+mercedes,SLK,2.0,Diesel,2014,56.5,145,6
+mercedes,SLK,2.0,Diesel,2015,56.5,145,7
+mercedes,SLK,2.0,Diesel,2016,70.6,30,7
+mercedes,SLK,2.0,Petrol,2002,30.7,330,1
+mercedes,SLK,2.0,Petrol,2004,30.7,325,2
+mercedes,SLK,2.0,Petrol,2013,43.5,200,1
+mercedes,SLK,2.0,Petrol,2014,43.5,200,1
+mercedes,SLK,2.0,Petrol,2015,45.7,175,4
+mercedes,SLK,2.1,Diesel,2012,56.5,145,2
+mercedes,SLK,2.1,Diesel,2013,56.5,145,3
+mercedes,SLK,2.1,Diesel,2014,56.5,145,2
+mercedes,SLK,2.1,Diesel,2015,70.6,145,7
+mercedes,SLK,2.1,Diesel,2016,70.6,30,2
+mercedes,SLK,2.3,Petrol,1998,32.1,265,2
+mercedes,SLK,2.3,Petrol,2001,30.0,325,2
+mercedes,SLK,2.3,Petrol,2002,30.0,325,2
+mercedes,SLK,2.3,Petrol,2003,30.0,325,1
+mercedes,SLK,2.3,Petrol,2004,30.0,325,1
+mercedes,SLK,3.0,Diesel,2014,56.5,150,1
+mercedes,SLK,3.0,Petrol,2006,28.5,565,1
+mercedes,SLK,3.0,Petrol,2008,29.7,330,1
+mercedes,SLK,3.2,Petrol,2000,27.2,268,2
+mercedes,SLK,3.2,Petrol,2001,26.4,325,2
+mercedes,SLK,3.2,Petrol,2003,27.2,330,1
+mercedes,SLK,3.5,Petrol,2004,28.0,328,2
+mercedes,SLK,3.5,Petrol,2006,28.0,560,2
+mercedes,V Class,2.0,Diesel,2019,36.7,145,36
+mercedes,V Class,2.0,Diesel,2020,36.2,145,5
+mercedes,V Class,2.1,Diesel,2013,38.7,302,2
+mercedes,V Class,2.1,Diesel,2015,45.2,218,2
+mercedes,V Class,2.1,Diesel,2016,44.8,235,3
+mercedes,V Class,2.1,Diesel,2017,44.8,148,6
+mercedes,V Class,2.1,Diesel,2018,46.3,145,44
+mercedes,V Class,2.1,Diesel,2019,46.3,145,23
+mercedes,V Class,2.1,Diesel,2020,39.8,150,1
+mercedes,V Class,2.2,Diesel,2015,45.6,200,1
+mercedes,V Class,2.2,Diesel,2016,44.8,235,3
+mercedes,V Class,2.2,Diesel,2017,45.6,175,4
+mercedes,V Class,2.2,Diesel,2018,44.8,145,8
+mercedes,V Class,2.2,Diesel,2019,45.6,145,17
+mercedes,X-CLASS,2.3,Diesel,2017,35.8,260,4
+mercedes,X-CLASS,2.3,Diesel,2018,35.8,260,13
+mercedes,X-CLASS,2.3,Diesel,2019,35.8,260,24
+mercedes,X-CLASS,2.3,Diesel,2020,35.8,265,1
+mercedes,X-CLASS,3.0,Diesel,2018,31.4,260,6
+mercedes,X-CLASS,3.0,Diesel,2019,31.4,260,8
+skoda,Citigo,1.0,Petrol,2012,67.3,0,3
+skoda,Citigo,1.0,Petrol,2013,62.8,20,17
+skoda,Citigo,1.0,Petrol,2014,62.8,20,25
+skoda,Citigo,1.0,Petrol,2015,62.8,20,23
+skoda,Citigo,1.0,Petrol,2016,62.8,20,86
+skoda,Citigo,1.0,Petrol,2017,64.2,145,132
+skoda,Citigo,1.0,Petrol,2018,64.2,145,68
+skoda,Citigo,1.0,Petrol,2019,67.3,145,23
+skoda,Fabia,1.0,Other,2019,64.2,145,1
+skoda,Fabia,1.0,Petrol,2015,58.8,20,10
+skoda,Fabia,1.0,Petrol,2016,60.1,20,28
+skoda,Fabia,1.0,Petrol,2017,64.2,145,167
+skoda,Fabia,1.0,Petrol,2018,61.4,145,206
+skoda,Fabia,1.0,Petrol,2019,57.7,145,367
+skoda,Fabia,1.0,Petrol,2020,51.4,145,26
+skoda,Fabia,1.2,Diesel,2014,83.1,0,1
+skoda,Fabia,1.2,Other,2017,60.1,82,2
+skoda,Fabia,1.2,Petrol,2004,47.1,165,1
+skoda,Fabia,1.2,Petrol,2006,47.1,162,2
+skoda,Fabia,1.2,Petrol,2008,47.9,150,1
+skoda,Fabia,1.2,Petrol,2009,47.9,150,3
+skoda,Fabia,1.2,Petrol,2011,54.3,125,1
+skoda,Fabia,1.2,Petrol,2012,49.6,125,4
+skoda,Fabia,1.2,Petrol,2013,53.3,125,10
+skoda,Fabia,1.2,Petrol,2014,53.3,125,15
+skoda,Fabia,1.2,Petrol,2015,60.1,20,48
+skoda,Fabia,1.2,Petrol,2016,60.1,20,122
+skoda,Fabia,1.2,Petrol,2017,60.1,20,185
+skoda,Fabia,1.4,Diesel,2006,60.1,125,1
+skoda,Fabia,1.4,Diesel,2010,55.4,30,1
+skoda,Fabia,1.4,Diesel,2015,78.6,0,15
+skoda,Fabia,1.4,Diesel,2016,78.5,0,13
+skoda,Fabia,1.4,Diesel,2017,70.6,20,8
+skoda,Fabia,1.4,Diesel,2018,70.6,145,3
+skoda,Fabia,1.4,Petrol,2005,43.5,200,1
+skoda,Fabia,1.4,Petrol,2007,42.2,200,1
+skoda,Fabia,1.6,Diesel,2010,67.3,20,2
+skoda,Fabia,1.6,Diesel,2011,67.3,20,1
+skoda,Fabia,1.6,Diesel,2013,67.3,20,4
+skoda,Fabia,1.6,Diesel,2014,67.3,20,2
+skoda,Fabia,1.9,Diesel,2010,61.4,30,1
+skoda,Kamiq,1.0,Other,2019,45.6,145,2
+skoda,Kamiq,1.0,Petrol,2019,47.9,145,39
+skoda,Kamiq,1.0,Petrol,2020,47.9,145,9
+skoda,Kamiq,1.5,Other,2019,43.5,145,1
+skoda,Kamiq,1.5,Petrol,2019,44.1,145,32
+skoda,Kamiq,1.5,Petrol,2020,44.1,145,15
+skoda,Kamiq,1.6,Diesel,2019,52.3,145,3
+skoda,Kamiq,1.6,Diesel,2020,52.3,145,3
+skoda,Karoq,1.0,Petrol,2018,53.3,145,35
+skoda,Karoq,1.0,Petrol,2019,43.5,145,21
+skoda,Karoq,1.0,Petrol,2020,43.5,145,3
+skoda,Karoq,1.5,Petrol,2017,51.4,138,2
+skoda,Karoq,1.5,Petrol,2018,51.4,145,47
+skoda,Karoq,1.5,Petrol,2019,42.8,145,48
+skoda,Karoq,1.5,Petrol,2020,40.9,150,8
+skoda,Karoq,1.6,Diesel,2017,64.2,150,1
+skoda,Karoq,1.6,Diesel,2018,62.8,145,23
+skoda,Karoq,1.6,Diesel,2019,62.8,145,37
+skoda,Karoq,1.6,Diesel,2020,62.8,148,2
+skoda,Karoq,2.0,Diesel,2018,54.3,145,8
+skoda,Karoq,2.0,Diesel,2019,42.8,145,50
+skoda,Karoq,2.0,Diesel,2020,42.8,145,6
+skoda,Karoq,2.0,Petrol,2018,43.5,145,1
+skoda,Karoq,2.0,Petrol,2019,33.2,145,4
+skoda,Karoq,2.0,Petrol,2020,33.2,145,1
+skoda,Kodiaq,1.4,Petrol,2017,44.8,145,47
+skoda,Kodiaq,1.4,Petrol,2018,44.8,145,27
+skoda,Kodiaq,1.5,Petrol,2019,34.0,145,56
+skoda,Kodiaq,1.5,Petrol,2020,34.0,150,1
+skoda,Kodiaq,2.0,Diesel,2017,51.4,145,25
+skoda,Kodiaq,2.0,Diesel,2018,49.6,145,32
+skoda,Kodiaq,2.0,Diesel,2019,42.2,145,113
+skoda,Kodiaq,2.0,Diesel,2020,39.2,145,31
+skoda,Kodiaq,2.0,Petrol,2017,38.2,145,12
+skoda,Kodiaq,2.0,Petrol,2018,38.2,145,4
+skoda,Kodiaq,2.0,Petrol,2019,31.4,145,31
+skoda,Kodiaq,2.0,Petrol,2020,31.7,150,1
+skoda,Octavia,1.0,Petrol,2016,62.8,20,4
+skoda,Octavia,1.0,Petrol,2017,58.9,145,21
+skoda,Octavia,1.0,Petrol,2018,58.9,145,16
+skoda,Octavia,1.0,Petrol,2019,60.1,145,74
+skoda,Octavia,1.0,Petrol,2020,52.3,145,1
+skoda,Octavia,1.2,Petrol,2011,49.6,145,1
+skoda,Octavia,1.2,Petrol,2013,57.7,30,1
+skoda,Octavia,1.2,Petrol,2014,57.7,30,1
+skoda,Octavia,1.2,Petrol,2015,57.7,30,1
+skoda,Octavia,1.2,Petrol,2016,57.7,30,2
+skoda,Octavia,1.4,Petrol,2008,39.8,235,1
+skoda,Octavia,1.4,Petrol,2010,44.8,165,1
+skoda,Octavia,1.4,Petrol,2011,44.8,160,1
+skoda,Octavia,1.4,Petrol,2012,44.8,160,1
+skoda,Octavia,1.4,Petrol,2013,53.3,125,4
+skoda,Octavia,1.4,Petrol,2014,53.3,30,9
+skoda,Octavia,1.4,Petrol,2015,55.4,30,9
+skoda,Octavia,1.4,Petrol,2016,55.4,30,36
+skoda,Octavia,1.4,Petrol,2017,55.4,145,70
+skoda,Octavia,1.4,Petrol,2018,57.7,145,11
+skoda,Octavia,1.5,Petrol,2017,57.1,145,10
+skoda,Octavia,1.5,Petrol,2018,57.1,145,46
+skoda,Octavia,1.5,Petrol,2019,52.3,145,101
+skoda,Octavia,1.5,Petrol,2020,46.3,150,13
+skoda,Octavia,1.6,Diesel,2010,62.8,30,1
+skoda,Octavia,1.6,Diesel,2011,61.4,78,2
+skoda,Octavia,1.6,Diesel,2013,74.3,0,2
+skoda,Octavia,1.6,Diesel,2014,74.3,0,14
+skoda,Octavia,1.6,Diesel,2015,74.3,0,12
+skoda,Octavia,1.6,Diesel,2016,74.3,0,46
+skoda,Octavia,1.6,Diesel,2017,72.4,20,43
+skoda,Octavia,1.6,Diesel,2018,68.9,145,50
+skoda,Octavia,1.6,Diesel,2019,68.9,145,147
+skoda,Octavia,1.6,Diesel,2020,67.3,145,6
+skoda,Octavia,1.8,Petrol,2016,50.4,125,1
+skoda,Octavia,1.9,Diesel,2008,54.3,145,1
+skoda,Octavia,1.9,Diesel,2009,50.6,155,2
+skoda,Octavia,1.9,Diesel,2010,57.6,125,1
+skoda,Octavia,2.0,Diesel,2005,47.9,160,1
+skoda,Octavia,2.0,Diesel,2007,47.9,165,1
+skoda,Octavia,2.0,Diesel,2008,49.6,165,1
+skoda,Octavia,2.0,Diesel,2011,49.6,165,1
+skoda,Octavia,2.0,Diesel,2012,57.7,125,1
+skoda,Octavia,2.0,Diesel,2013,62.8,30,6
+skoda,Octavia,2.0,Diesel,2014,62.1,30,12
+skoda,Octavia,2.0,Diesel,2015,61.4,30,37
+skoda,Octavia,2.0,Diesel,2016,64.2,30,69
+skoda,Octavia,2.0,Diesel,2017,62.8,145,80
+skoda,Octavia,2.0,Diesel,2018,62.8,145,20
+skoda,Octavia,2.0,Diesel,2019,55.4,145,91
+skoda,Octavia,2.0,Diesel,2020,54.3,145,5
+skoda,Octavia,2.0,Petrol,2014,44.8,162,2
+skoda,Octavia,2.0,Petrol,2015,45.6,165,1
+skoda,Octavia,2.0,Petrol,2016,44.1,160,4
+skoda,Octavia,2.0,Petrol,2017,43.5,148,10
+skoda,Octavia,2.0,Petrol,2018,42.8,145,15
+skoda,Octavia,2.0,Petrol,2019,37.7,145,49
+skoda,Octavia,2.0,Petrol,2020,38.0,145,4
+skoda,Rapid,1.0,Petrol,2017,61.4,145,12
+skoda,Rapid,1.0,Petrol,2018,61.4,145,18
+skoda,Rapid,1.0,Petrol,2019,58.9,145,2
+skoda,Rapid,1.2,Petrol,2013,53.8,78,6
+skoda,Rapid,1.2,Petrol,2014,52.3,125,6
+skoda,Rapid,1.2,Petrol,2015,57.7,20,5
+skoda,Rapid,1.2,Petrol,2016,57.7,20,10
+skoda,Rapid,1.2,Petrol,2017,57.7,30,19
+skoda,Rapid,1.4,Diesel,2016,78.5,0,4
+skoda,Rapid,1.4,Diesel,2017,74.3,82,4
+skoda,Rapid,1.4,Petrol,2013,35.3,145,1
+skoda,Rapid,1.4,Petrol,2014,42.0,145,2
+skoda,Rapid,1.4,Petrol,2015,50.5,138,2
+skoda,Rapid,1.4,Petrol,2016,58.9,30,1
+skoda,Rapid,1.6,Diesel,2013,68.3,25,2
+skoda,Rapid,1.6,Diesel,2014,64.2,30,5
+skoda,Rapid,1.6,Diesel,2015,67.3,20,7
+skoda,Rapid,1.6,Diesel,2016,67.3,0,5
+skoda,Rapid,1.6,Diesel,2017,74.3,145,7
+skoda,Roomster,1.2,Petrol,2011,49.6,145,1
+skoda,Roomster,1.2,Petrol,2012,49.6,145,1
+skoda,Roomster,1.2,Petrol,2013,49.6,145,3
+skoda,Roomster,1.2,Petrol,2014,49.6,148,2
+skoda,Roomster,1.2,Petrol,2015,49.6,148,2
+skoda,Roomster,1.6,Diesel,2013,60.1,125,1
+skoda,Roomster,1.6,Diesel,2014,60.1,125,2
+skoda,Roomster,1.6,Diesel,2015,60.1,125,1
+skoda,Roomster,1.6,Petrol,2007,39.8,230,1
+skoda,Scala,1.0,Petrol,2019,49.6,145,62
+skoda,Scala,1.0,Petrol,2020,49.6,145,28
+skoda,Scala,1.5,Petrol,2019,45.6,145,29
+skoda,Scala,1.5,Petrol,2020,45.6,145,9
+skoda,Scala,1.6,Diesel,2019,56.0,145,24
+skoda,Scala,1.6,Diesel,2020,57.7,145,7
+skoda,Superb,1.4,Hybrid,2020,188.3,135,15
+skoda,Superb,1.4,Petrol,2014,47.9,145,1
+skoda,Superb,1.4,Petrol,2015,57.7,30,1
+skoda,Superb,1.4,Petrol,2016,55.4,30,18
+skoda,Superb,1.4,Petrol,2017,54.3,145,12
+skoda,Superb,1.4,Petrol,2018,53.3,145,14
+skoda,Superb,1.5,Petrol,2018,40.9,145,7
+skoda,Superb,1.5,Petrol,2019,36.7,145,77
+skoda,Superb,1.5,Petrol,2020,39.8,150,3
+skoda,Superb,1.6,Diesel,2012,64.2,30,1
+skoda,Superb,1.6,Diesel,2014,67.3,20,2
+skoda,Superb,1.6,Diesel,2015,67.3,20,3
+skoda,Superb,1.6,Diesel,2016,68.9,20,15
+skoda,Superb,1.6,Diesel,2017,67.3,145,13
+skoda,Superb,1.6,Diesel,2018,67.3,145,5
+skoda,Superb,1.6,Diesel,2019,48.8,145,10
+skoda,Superb,1.6,Diesel,2020,47.9,145,1
+skoda,Superb,1.8,Petrol,2012,38.7,240,1
+skoda,Superb,2.0,Diesel,2013,52.3,160,7
+skoda,Superb,2.0,Diesel,2014,55.4,145,5
+skoda,Superb,2.0,Diesel,2015,62.8,30,15
+skoda,Superb,2.0,Diesel,2016,67.3,20,63
+skoda,Superb,2.0,Diesel,2017,62.8,145,88
+skoda,Superb,2.0,Diesel,2018,64.2,145,31
+skoda,Superb,2.0,Diesel,2019,61.4,145,117
+skoda,Superb,2.0,Diesel,2020,47.1,145,8
+skoda,Superb,2.0,Petrol,2015,39.8,200,1
+skoda,Superb,2.0,Petrol,2016,42.7,180,4
+skoda,Superb,2.0,Petrol,2017,43.5,145,18
+skoda,Superb,2.0,Petrol,2018,43.5,145,10
+skoda,Superb,2.0,Petrol,2019,38.2,145,74
+skoda,Superb,2.0,Petrol,2020,38.2,145,5
+skoda,Superb,2.5,Diesel,2007,35.8,325,1
+skoda,Yeti,1.2,Other,2017,51.4,145,1
+skoda,Yeti,1.2,Petrol,2010,44.1,160,1
+skoda,Yeti,1.2,Petrol,2013,44.1,162,2
+skoda,Yeti,1.2,Petrol,2014,44.8,160,7
+skoda,Yeti,1.2,Petrol,2015,51.4,125,3
+skoda,Yeti,1.2,Petrol,2016,51.4,125,41
+skoda,Yeti,1.2,Petrol,2017,51.4,125,15
+skoda,Yeti,1.4,Petrol,2011,41.5,205,1
+skoda,Yeti,1.6,Diesel,2013,61.4,30,1
+skoda,Yeti,1.6,Diesel,2014,61.4,30,3
+skoda,Yeti,2.0,Diesel,2011,46.3,205,3
+skoda,Yeti,2.0,Diesel,2012,46.3,200,1
+skoda,Yeti,2.0,Diesel,2013,47.1,200,7
+skoda,Yeti,2.0,Diesel,2014,55.4,150,7
+skoda,Yeti,2.0,Diesel,2015,51.4,165,7
+skoda,Yeti,2.0,Diesel,2016,62.8,30,6
+skoda,Yeti,2.0,Diesel,2017,62.8,88,2
+skoda,Yeti Outdoor,1.2,Petrol,2014,44.8,165,1
+skoda,Yeti Outdoor,1.2,Petrol,2015,51.4,125,9
+skoda,Yeti Outdoor,1.2,Petrol,2016,51.4,125,48
+skoda,Yeti Outdoor,1.2,Petrol,2017,51.4,125,176
+skoda,Yeti Outdoor,1.4,Petrol,2016,44.8,160,2
+skoda,Yeti Outdoor,1.4,Petrol,2017,44.8,160,2
+skoda,Yeti Outdoor,2.0,Diesel,2014,47.9,200,16
+skoda,Yeti Outdoor,2.0,Diesel,2015,51.4,160,16
+skoda,Yeti Outdoor,2.0,Diesel,2016,55.4,145,32
+skoda,Yeti Outdoor,2.0,Diesel,2017,62.8,145,42
+toyota,Auris,1.2,Petrol,2015,58.9,30,7
+toyota,Auris,1.2,Petrol,2016,58.9,30,23
+toyota,Auris,1.2,Petrol,2017,58.9,125,49
+toyota,Auris,1.2,Petrol,2018,52.3,145,14
+toyota,Auris,1.3,Petrol,2009,48.7,150,1
+toyota,Auris,1.3,Petrol,2012,47.9,145,1
+toyota,Auris,1.3,Petrol,2013,51.4,125,2
+toyota,Auris,1.3,Petrol,2014,51.4,125,3
+toyota,Auris,1.3,Petrol,2015,51.4,125,1
+toyota,Auris,1.3,Petrol,2017,51.4,145,1
+toyota,Auris,1.4,Diesel,2010,60.1,125,1
+toyota,Auris,1.4,Diesel,2013,72.4,20,4
+toyota,Auris,1.4,Diesel,2014,74.3,0,4
+toyota,Auris,1.4,Diesel,2015,74.3,0,3
+toyota,Auris,1.4,Diesel,2016,80.7,0,3
+toyota,Auris,1.6,Diesel,2015,67.3,20,5
+toyota,Auris,1.6,Diesel,2016,67.3,20,12
+toyota,Auris,1.6,Diesel,2017,67.3,20,3
+toyota,Auris,1.6,Petrol,2007,39.8,235,3
+toyota,Auris,1.6,Petrol,2008,39.8,235,1
+toyota,Auris,1.6,Petrol,2009,43.5,195,2
+toyota,Auris,1.6,Petrol,2012,42.8,200,1
+toyota,Auris,1.6,Petrol,2013,47.9,145,9
+toyota,Auris,1.6,Petrol,2014,47.9,145,12
+toyota,Auris,1.6,Petrol,2015,46.3,150,4
+toyota,Auris,1.8,Hybrid,2011,70.6,0,3
+toyota,Auris,1.8,Hybrid,2012,70.6,0,3
+toyota,Auris,1.8,Hybrid,2013,72.4,0,25
+toyota,Auris,1.8,Hybrid,2014,72.4,0,61
+toyota,Auris,1.8,Hybrid,2015,72.4,0,81
+toyota,Auris,1.8,Hybrid,2016,78.5,0,88
+toyota,Auris,1.8,Hybrid,2017,78.5,0,118
+toyota,Auris,1.8,Hybrid,2018,65.6,135,33
+toyota,Auris,1.8,Hybrid,2019,67.2,135,2
+toyota,Auris,1.8,Other,2016,76.4,0,1
+toyota,Auris,1.8,Petrol,2011,70.6,0,2
+toyota,Auris,1.8,Petrol,2013,72.4,0,1
+toyota,Auris,1.8,Petrol,2014,72.4,0,1
+toyota,Auris,1.8,Petrol,2016,72.4,0,1
+toyota,Auris,1.8,Petrol,2017,78.5,0,1
+toyota,Avensis,1.6,Diesel,2015,67.3,20,3
+toyota,Avensis,1.6,Diesel,2016,67.3,20,14
+toyota,Avensis,1.6,Diesel,2017,67.3,145,8
+toyota,Avensis,1.6,Diesel,2018,67.3,145,6
+toyota,Avensis,1.8,Petrol,2006,39.2,240,1
+toyota,Avensis,1.8,Petrol,2007,36.7,300,1
+toyota,Avensis,1.8,Petrol,2009,42.2,200,1
+toyota,Avensis,1.8,Petrol,2010,42.2,200,1
+toyota,Avensis,1.8,Petrol,2011,42.5,202,2
+toyota,Avensis,1.8,Petrol,2012,42.2,202,2
+toyota,Avensis,1.8,Petrol,2014,42.8,205,1
+toyota,Avensis,1.8,Petrol,2016,46.7,152,4
+toyota,Avensis,1.8,Petrol,2017,47.1,145,19
+toyota,Avensis,1.8,Petrol,2018,44.1,145,1
+toyota,Avensis,2.0,Diesel,2003,48.7,205,1
+toyota,Avensis,2.0,Diesel,2006,49.6,165,1
+toyota,Avensis,2.0,Diesel,2009,54.8,145,2
+toyota,Avensis,2.0,Diesel,2013,62.8,30,4
+toyota,Avensis,2.0,Diesel,2014,62.8,30,6
+toyota,Avensis,2.0,Diesel,2015,61.4,30,7
+toyota,Avensis,2.0,Diesel,2016,62.8,30,4
+toyota,Avensis,2.0,Diesel,2017,58.9,145,1
+toyota,Avensis,2.0,Diesel,2018,61.4,145,1
+toyota,Avensis,2.0,Petrol,2004,30.7,325,1
+toyota,Avensis,2.2,Diesel,2009,51.4,200,1
+toyota,Avensis,2.2,Diesel,2010,42.2,260,1
+toyota,Avensis,2.2,Diesel,2011,42.8,235,1
+toyota,Avensis,2.2,Diesel,2015,44.1,240,1
+toyota,Aygo,1.0,Other,2014,65.9,10,2
+toyota,Aygo,1.0,Other,2015,67.0,0,1
+toyota,Aygo,1.0,Other,2016,67.0,0,6
+toyota,Aygo,1.0,Other,2017,67.3,145,27
+toyota,Aygo,1.0,Other,2018,67.0,145,5
+toyota,Aygo,1.0,Other,2019,55.4,145,5
+toyota,Aygo,1.0,Petrol,2005,61.4,20,1
+toyota,Aygo,1.0,Petrol,2007,61.4,20,3
+toyota,Aygo,1.0,Petrol,2008,61.4,20,2
+toyota,Aygo,1.0,Petrol,2009,62.1,20,4
+toyota,Aygo,1.0,Petrol,2010,62.8,20,3
+toyota,Aygo,1.0,Petrol,2011,61.4,20,8
+toyota,Aygo,1.0,Petrol,2012,65.7,0,5
+toyota,Aygo,1.0,Petrol,2013,65.7,0,19
+toyota,Aygo,1.0,Petrol,2014,69.0,0,65
+toyota,Aygo,1.0,Petrol,2015,69.0,0,114
+toyota,Aygo,1.0,Petrol,2016,69.0,0,189
+toyota,Aygo,1.0,Petrol,2017,68.9,145,477
+toyota,Aygo,1.0,Petrol,2018,68.9,145,304
+toyota,Aygo,1.0,Petrol,2019,56.5,145,274
+toyota,Aygo,1.0,Petrol,2020,56.5,145,26
+toyota,C-HR,1.2,Petrol,2016,47.1,145,2
+toyota,C-HR,1.2,Petrol,2017,47.1,145,56
+toyota,C-HR,1.2,Petrol,2018,47.1,145,23
+toyota,C-HR,1.2,Petrol,2019,41.5,145,13
+toyota,C-HR,1.2,Petrol,2020,34.5,145,1
+toyota,C-HR,1.8,Hybrid,2016,74.3,0,5
+toyota,C-HR,1.8,Hybrid,2017,74.3,0,121
+toyota,C-HR,1.8,Hybrid,2018,74.3,135,92
+toyota,C-HR,1.8,Hybrid,2019,74.3,135,64
+toyota,C-HR,1.8,Hybrid,2020,58.3,138,2
+toyota,C-HR,1.8,Other,2019,57.7,135,1
+toyota,C-HR,1.8,Other,2020,57.7,135,4
+toyota,C-HR,1.8,Petrol,2017,74.3,0,1
+toyota,C-HR,2.0,Hybrid,2019,54.3,135,8
+toyota,C-HR,2.0,Hybrid,2020,54.3,138,4
+toyota,C-HR,2.0,Other,2019,54.3,135,1
+toyota,Camry,2.5,Hybrid,2019,52.3,135,9
+toyota,Camry,2.5,Hybrid,2020,52.3,135,1
+toyota,Corolla,1.2,Petrol,2019,39.2,145,53
+toyota,Corolla,1.2,Petrol,2020,39.2,148,2
+toyota,Corolla,1.6,Petrol,2001,35.3,300,1
+toyota,Corolla,1.6,Petrol,2003,39.2,235,1
+toyota,Corolla,1.8,Hybrid,2019,78.5,135,77
+toyota,Corolla,1.8,Hybrid,2020,57.7,135,7
+toyota,Corolla,1.8,Petrol,2003,34.5,300,1
+toyota,Corolla,1.8,Petrol,2004,37.0,260,2
+toyota,Corolla,1.8,Petrol,2005,36.7,260,1
+toyota,Corolla,1.8,Petrol,2007,36.7,260,1
+toyota,Corolla,1.8,Petrol,2008,36.7,260,1
+toyota,Corolla,2.0,Hybrid,2019,72.4,135,38
+toyota,Corolla,2.0,Hybrid,2020,53.3,135,11
+toyota,Corolla,2.0,Other,2020,53.3,135,1
+toyota,GT86,2.0,Petrol,2012,38.0,225,2
+toyota,GT86,2.0,Petrol,2013,36.2,265,3
+toyota,GT86,2.0,Petrol,2014,36.2,262,4
+toyota,GT86,2.0,Petrol,2015,36.2,265,4
+toyota,GT86,2.0,Petrol,2016,36.2,262,2
+toyota,GT86,2.0,Petrol,2017,36.2,145,16
+toyota,GT86,2.0,Petrol,2018,36.2,148,4
+toyota,GT86,2.0,Petrol,2019,33.2,145,15
+toyota,GT86,2.0,Petrol,2020,33.2,145,7
+toyota,Hilux,2.4,Diesel,2016,40.4,260,4
+toyota,Hilux,2.4,Diesel,2017,40.1,260,14
+toyota,Hilux,2.4,Diesel,2018,36.2,262,24
+toyota,Hilux,2.4,Diesel,2019,40.4,260,13
+toyota,Hilux,2.5,Diesel,2012,38.7,265,1
+toyota,Hilux,2.5,Diesel,2014,38.7,260,2
+toyota,Hilux,2.5,Diesel,2015,38.7,260,1
+toyota,Hilux,2.5,Diesel,2016,38.7,260,2
+toyota,Hilux,3.0,Diesel,2013,34.8,262,2
+toyota,Hilux,3.0,Diesel,2014,32.8,260,1
+toyota,Hilux,3.0,Diesel,2015,32.8,260,3
+toyota,Hilux,3.0,Diesel,2016,32.8,260,3
+toyota,IQ,1.0,Petrol,2009,65.7,0,3
+toyota,IQ,1.0,Petrol,2011,58.9,20,2
+toyota,IQ,1.0,Petrol,2012,64.2,0,1
+toyota,IQ,1.0,Petrol,2013,64.2,0,1
+toyota,IQ,1.3,Petrol,2013,54.3,30,1
+toyota,Land Cruiser,2.8,Diesel,2015,38.2,300,2
+toyota,Land Cruiser,2.8,Diesel,2016,38.2,302,2
+toyota,Land Cruiser,2.8,Diesel,2017,38.2,148,6
+toyota,Land Cruiser,2.8,Diesel,2018,38.2,150,1
+toyota,Land Cruiser,2.8,Diesel,2019,30.1,145,11
+toyota,Land Cruiser,2.8,Diesel,2020,30.1,145,5
+toyota,Land Cruiser,3.0,Diesel,2004,29.3,325,2
+toyota,Land Cruiser,3.0,Diesel,2005,31.0,325,1
+toyota,Land Cruiser,3.0,Diesel,2006,31.4,555,1
+toyota,Land Cruiser,3.0,Diesel,2008,31.4,565,1
+toyota,Land Cruiser,3.0,Diesel,2013,34.9,325,1
+toyota,Land Cruiser,3.0,Diesel,2014,34.9,325,2
+toyota,Land Cruiser,3.0,Diesel,2015,34.9,325,3
+toyota,Land Cruiser,4.5,Diesel,2014,29.7,540,1
+toyota,PROACE VERSO,2.0,Diesel,2019,38.7,145,11
+toyota,PROACE VERSO,2.0,Diesel,2020,38.7,145,1
+toyota,Prius,1.5,Hybrid,2005,65.7,10,1
+toyota,Prius,1.5,Hybrid,2008,65.7,10,1
+toyota,Prius,1.5,Hybrid,2009,65.7,10,1
+toyota,Prius,1.8,Hybrid,2009,70.6,0,1
+toyota,Prius,1.8,Hybrid,2010,70.6,0,4
+toyota,Prius,1.8,Hybrid,2012,134.5,0,1
+toyota,Prius,1.8,Hybrid,2013,68.9,0,11
+toyota,Prius,1.8,Hybrid,2014,70.6,0,7
+toyota,Prius,1.8,Hybrid,2015,68.9,0,9
+toyota,Prius,1.8,Hybrid,2016,85.6,0,49
+toyota,Prius,1.8,Hybrid,2017,94.1,0,58
+toyota,Prius,1.8,Hybrid,2018,94.1,135,13
+toyota,Prius,1.8,Hybrid,2019,64.2,135,21
+toyota,Prius,1.8,Hybrid,2020,63.5,135,4
+toyota,Prius,1.8,Other,2011,70.6,0,1
+toyota,Prius,1.8,Other,2013,64.2,10,1
+toyota,Prius,1.8,Other,2014,134.5,0,1
+toyota,Prius,1.8,Other,2015,64.2,10,4
+toyota,Prius,1.8,Other,2016,64.2,10,1
+toyota,Prius,1.8,Other,2017,68.9,138,2
+toyota,Prius,1.8,Other,2018,235.0,135,1
+toyota,Prius,1.8,Other,2019,139.4,135,4
+toyota,RAV4,1.8,Petrol,2003,38.2,235,1
+toyota,RAV4,2.0,Diesel,2005,39.8,300,2
+toyota,RAV4,2.0,Diesel,2006,39.8,300,1
+toyota,RAV4,2.0,Diesel,2013,57.6,125,3
+toyota,RAV4,2.0,Diesel,2014,53.0,145,14
+toyota,RAV4,2.0,Diesel,2015,57.6,125,17
+toyota,RAV4,2.0,Diesel,2016,60.1,125,26
+toyota,RAV4,2.0,Diesel,2017,60.1,125,36
+toyota,RAV4,2.0,Diesel,2018,60.1,145,1
+toyota,RAV4,2.0,Other,2016,43.5,200,2
+toyota,RAV4,2.0,Other,2017,43.5,202,2
+toyota,RAV4,2.0,Petrol,2002,32.1,325,1
+toyota,RAV4,2.0,Petrol,2004,30.4,330,1
+toyota,RAV4,2.0,Petrol,2005,32.1,325,1
+toyota,RAV4,2.0,Petrol,2008,31.4,330,2
+toyota,RAV4,2.0,Petrol,2009,38.2,235,1
+toyota,RAV4,2.0,Petrol,2013,39.2,235,1
+toyota,RAV4,2.0,Petrol,2014,39.2,235,2
+toyota,RAV4,2.0,Petrol,2015,39.2,235,3
+toyota,RAV4,2.0,Petrol,2016,43.5,200,8
+toyota,RAV4,2.0,Petrol,2017,43.5,200,20
+toyota,RAV4,2.0,Petrol,2018,43.5,145,3
+toyota,RAV4,2.2,Diesel,2007,42.8,235,3
+toyota,RAV4,2.2,Diesel,2008,42.8,240,2
+toyota,RAV4,2.2,Diesel,2010,48.7,200,1
+toyota,RAV4,2.2,Diesel,2011,39.8,300,2
+toyota,RAV4,2.2,Diesel,2012,47.1,200,6
+toyota,RAV4,2.2,Diesel,2013,49.6,165,15
+toyota,RAV4,2.2,Diesel,2014,42.2,260,5
+toyota,RAV4,2.2,Diesel,2015,42.2,262,10
+toyota,RAV4,2.5,Hybrid,2016,57.6,20,79
+toyota,RAV4,2.5,Hybrid,2017,57.6,20,66
+toyota,RAV4,2.5,Hybrid,2018,55.4,135,3
+toyota,RAV4,2.5,Hybrid,2019,49.6,135,36
+toyota,RAV4,2.5,Hybrid,2020,49.6,135,3
+toyota,RAV4,2.5,Other,2019,51.1,140,1
+toyota,RAV4,2.5,Petrol,2017,57.6,20,1
+toyota,Supra,3.0,Other,2019,34.5,150,1
+toyota,Supra,3.0,Petrol,2019,34.5,145,7
+toyota,Urban Cruiser,1.3,Petrol,2011,50.4,125,2
+toyota,Urban Cruiser,1.4,Diesel,2012,57.6,125,1
+toyota,Verso,1.6,Diesel,2014,62.8,30,1
+toyota,Verso,1.6,Diesel,2015,62.8,30,3
+toyota,Verso,1.6,Diesel,2016,62.8,30,4
+toyota,Verso,1.6,Diesel,2017,62.8,30,8
+toyota,Verso,1.6,Diesel,2018,62.8,145,1
+toyota,Verso,1.6,Petrol,2011,41.5,200,2
+toyota,Verso,1.6,Petrol,2013,42.8,205,1
+toyota,Verso,1.6,Petrol,2014,42.8,200,1
+toyota,Verso,1.6,Petrol,2015,42.8,200,1
+toyota,Verso,1.6,Petrol,2016,41.5,200,12
+toyota,Verso,1.6,Petrol,2017,41.5,200,11
+toyota,Verso,1.6,Petrol,2018,41.5,145,1
+toyota,Verso,1.8,Other,2017,43.5,165,1
+toyota,Verso,1.8,Petrol,2003,34.5,300,1
+toyota,Verso,1.8,Petrol,2008,36.7,260,1
+toyota,Verso,1.8,Petrol,2015,43.5,165,6
+toyota,Verso,1.8,Petrol,2016,43.5,165,6
+toyota,Verso,1.8,Petrol,2017,42.8,165,23
+toyota,Verso,1.8,Petrol,2018,42.8,145,1
+toyota,Verso,2.0,Diesel,2011,53.3,145,3
+toyota,Verso,2.0,Diesel,2013,57.6,125,1
+toyota,Verso-S,1.3,Petrol,2011,51.4,125,1
+toyota,Verso-S,1.3,Petrol,2012,54.3,30,1
+toyota,Verso-S,1.3,Petrol,2013,51.4,125,1
+toyota,Yaris,1.0,Petrol,2003,50.4,145,1
+toyota,Yaris,1.0,Petrol,2005,50.4,145,1
+toyota,Yaris,1.0,Petrol,2007,52.3,120,1
+toyota,Yaris,1.0,Petrol,2008,52.3,115,1
+toyota,Yaris,1.0,Petrol,2010,56.0,30,2
+toyota,Yaris,1.0,Petrol,2012,58.9,30,1
+toyota,Yaris,1.0,Petrol,2013,58.9,30,9
+toyota,Yaris,1.0,Petrol,2014,58.9,30,5
+toyota,Yaris,1.0,Petrol,2015,66.0,0,11
+toyota,Yaris,1.0,Petrol,2016,66.0,0,15
+toyota,Yaris,1.0,Petrol,2017,65.7,145,15
+toyota,Yaris,1.0,Petrol,2018,65.7,145,9
+toyota,Yaris,1.0,Petrol,2019,49.6,145,5
+toyota,Yaris,1.0,Petrol,2020,49.6,150,1
+toyota,Yaris,1.3,Other,2008,48.7,145,1
+toyota,Yaris,1.3,Other,2011,54.3,30,1
+toyota,Yaris,1.3,Petrol,1999,42.9,160,1
+toyota,Yaris,1.3,Petrol,2002,42.2,165,1
+toyota,Yaris,1.3,Petrol,2004,44.8,160,1
+toyota,Yaris,1.3,Petrol,2005,50.4,145,2
+toyota,Yaris,1.3,Petrol,2006,47.1,158,4
+toyota,Yaris,1.3,Petrol,2007,48.7,150,5
+toyota,Yaris,1.3,Petrol,2008,47.1,160,4
+toyota,Yaris,1.3,Petrol,2009,55.4,30,5
+toyota,Yaris,1.3,Petrol,2010,55.4,30,2
+toyota,Yaris,1.3,Petrol,2011,54.3,30,6
+toyota,Yaris,1.3,Petrol,2012,53.3,125,5
+toyota,Yaris,1.3,Petrol,2013,51.8,125,36
+toyota,Yaris,1.3,Petrol,2014,52.3,125,49
+toyota,Yaris,1.3,Petrol,2015,58.0,30,69
+toyota,Yaris,1.3,Petrol,2016,58.0,30,122
+toyota,Yaris,1.3,Petrol,2017,58.0,30,159
+toyota,Yaris,1.4,Diesel,2006,62.8,30,1
+toyota,Yaris,1.4,Diesel,2013,72.4,20,2
+toyota,Yaris,1.4,Diesel,2014,72.4,0,5
+toyota,Yaris,1.4,Diesel,2015,80.7,0,1
+toyota,Yaris,1.4,Diesel,2016,80.7,0,4
+toyota,Yaris,1.4,Diesel,2017,80.7,0,6
+toyota,Yaris,1.5,Hybrid,2012,80.7,0,1
+toyota,Yaris,1.5,Hybrid,2013,78.5,0,20
+toyota,Yaris,1.5,Hybrid,2014,79.4,0,34
+toyota,Yaris,1.5,Hybrid,2015,78.0,0,57
+toyota,Yaris,1.5,Hybrid,2016,78.5,0,97
+toyota,Yaris,1.5,Hybrid,2017,78.0,0,125
+toyota,Yaris,1.5,Hybrid,2018,76.3,135,62
+toyota,Yaris,1.5,Hybrid,2019,76.3,135,30
+toyota,Yaris,1.5,Hybrid,2020,76.3,135,1
+toyota,Yaris,1.5,Other,2016,78.0,0,6
+toyota,Yaris,1.5,Other,2019,76.3,135,1
+toyota,Yaris,1.5,Petrol,2016,86.0,0,1
+toyota,Yaris,1.5,Petrol,2017,58.9,145,164
+toyota,Yaris,1.5,Petrol,2018,58.9,145,223
+toyota,Yaris,1.5,Petrol,2019,47.9,145,275
+toyota,Yaris,1.5,Petrol,2020,47.9,145,18
+toyota,Yaris,1.8,Petrol,2007,39.2,238,2
+toyota,Yaris,1.8,Petrol,2018,37.7,145,1
+vauxhall,Adam,1.0,Petrol,2015,57.6,30,5
+vauxhall,Adam,1.0,Petrol,2016,56.5,30,3
+vauxhall,Adam,1.0,Petrol,2017,56.5,90,2
+vauxhall,Adam,1.0,Petrol,2018,57.7,145,1
+vauxhall,Adam,1.2,Petrol,2013,53.3,125,3
+vauxhall,Adam,1.2,Petrol,2014,53.3,125,14
+vauxhall,Adam,1.2,Petrol,2015,53.3,125,24
+vauxhall,Adam,1.2,Petrol,2016,53.3,125,44
+vauxhall,Adam,1.2,Petrol,2017,53.3,145,76
+vauxhall,Adam,1.2,Petrol,2018,53.3,145,55
+vauxhall,Adam,1.2,Petrol,2019,44.8,145,50
+vauxhall,Adam,1.4,Petrol,2013,51.4,125,7
+vauxhall,Adam,1.4,Petrol,2014,51.4,125,21
+vauxhall,Adam,1.4,Petrol,2015,52.3,125,17
+vauxhall,Adam,1.4,Petrol,2016,52.3,125,28
+vauxhall,Adam,1.4,Petrol,2017,52.3,145,14
+vauxhall,Adam,1.4,Petrol,2018,48.2,145,4
+vauxhall,Agila,1.0,Petrol,2014,60.1,20,1
+vauxhall,Agila,1.0,Petrol,2015,60.1,20,1
+vauxhall,Agila,1.2,Petrol,2003,43.5,205,1
+vauxhall,Agila,1.2,Petrol,2005,47.1,165,1
+vauxhall,Agila,1.2,Petrol,2008,51.4,148,2
+vauxhall,Agila,1.2,Petrol,2009,51.4,125,1
+vauxhall,Agila,1.2,Petrol,2011,55.4,30,3
+vauxhall,Agila,1.2,Petrol,2012,49.6,145,1
+vauxhall,Agila,1.2,Petrol,2013,52.5,88,2
+vauxhall,Agila,1.2,Petrol,2014,55.4,30,5
+vauxhall,Agila,1.2,Petrol,2015,55.4,30,1
+vauxhall,Ampera,1.4,Hybrid,2015,235.4,0,1
+vauxhall,Antara,2.0,Diesel,2007,35.2,432,2
+vauxhall,Antara,2.0,Diesel,2008,37.7,300,1
+vauxhall,Antara,2.0,Diesel,2009,37.7,305,1
+vauxhall,Antara,2.2,Diesel,2012,42.8,235,7
+vauxhall,Antara,2.2,Diesel,2013,44.1,235,7
+vauxhall,Antara,2.2,Diesel,2014,44.1,240,3
+vauxhall,Antara,2.2,Diesel,2015,44.1,240,3
+vauxhall,Astra,1.0,Petrol,2015,64.2,20,5
+vauxhall,Astra,1.0,Petrol,2016,64.2,20,54
+vauxhall,Astra,1.0,Petrol,2017,62.8,145,40
+vauxhall,Astra,1.0,Petrol,2018,62.8,145,52
+vauxhall,Astra,1.0,Petrol,2019,61.4,145,45
+vauxhall,Astra,1.2,Diesel,2009,55.4,125,1
+vauxhall,Astra,1.2,Diesel,2011,68.9,20,1
+vauxhall,Astra,1.2,Diesel,2014,72.4,20,1
+vauxhall,Astra,1.2,Petrol,2019,54.3,145,4
+vauxhall,Astra,1.2,Petrol,2020,54.3,145,78
+vauxhall,Astra,1.4,Petrol,2006,43.5,195,1
+vauxhall,Astra,1.4,Petrol,2007,46.3,160,1
+vauxhall,Astra,1.4,Petrol,2008,44.8,160,1
+vauxhall,Astra,1.4,Petrol,2009,46.3,160,1
+vauxhall,Astra,1.4,Petrol,2010,47.9,145,3
+vauxhall,Astra,1.4,Petrol,2012,51.4,125,6
+vauxhall,Astra,1.4,Petrol,2013,51.4,125,13
+vauxhall,Astra,1.4,Petrol,2014,51.4,125,34
+vauxhall,Astra,1.4,Petrol,2015,48.7,145,24
+vauxhall,Astra,1.4,Petrol,2016,51.4,125,229
+vauxhall,Astra,1.4,Petrol,2017,51.4,145,370
+vauxhall,Astra,1.4,Petrol,2018,51.4,145,145
+vauxhall,Astra,1.4,Petrol,2019,51.4,145,194
+vauxhall,Astra,1.5,Diesel,2020,65.0,145,2
+vauxhall,Astra,1.6,Diesel,2014,76.3,0,4
+vauxhall,Astra,1.6,Diesel,2015,76.3,0,15
+vauxhall,Astra,1.6,Diesel,2016,76.3,0,197
+vauxhall,Astra,1.6,Diesel,2017,72.4,145,177
+vauxhall,Astra,1.6,Diesel,2018,72.4,145,34
+vauxhall,Astra,1.6,Diesel,2019,62.8,145,77
+vauxhall,Astra,1.6,Petrol,1997,35.8,265,1
+vauxhall,Astra,1.6,Petrol,2001,40.4,235,1
+vauxhall,Astra,1.6,Petrol,2004,42.8,200,1
+vauxhall,Astra,1.6,Petrol,2007,43.2,200,4
+vauxhall,Astra,1.6,Petrol,2008,43.5,205,1
+vauxhall,Astra,1.6,Petrol,2009,43.5,200,3
+vauxhall,Astra,1.6,Petrol,2010,43.5,200,9
+vauxhall,Astra,1.6,Petrol,2011,44.8,160,3
+vauxhall,Astra,1.6,Petrol,2012,44.1,160,5
+vauxhall,Astra,1.6,Petrol,2013,44.8,165,25
+vauxhall,Astra,1.6,Petrol,2014,44.8,165,25
+vauxhall,Astra,1.6,Petrol,2015,43.5,200,31
+vauxhall,Astra,1.6,Petrol,2016,43.5,202,14
+vauxhall,Astra,1.6,Petrol,2017,46.0,162,4
+vauxhall,Astra,1.6,Petrol,2018,45.6,145,37
+vauxhall,Astra,1.6,Petrol,2019,45.6,145,9
+vauxhall,Astra,1.7,Diesel,2005,57.7,150,1
+vauxhall,Astra,1.7,Diesel,2006,54.3,145,1
+vauxhall,Astra,1.7,Diesel,2012,63.5,30,4
+vauxhall,Astra,1.7,Diesel,2013,62.8,30,5
+vauxhall,Astra,1.7,Diesel,2014,64.2,30,6
+vauxhall,Astra,1.8,Petrol,2003,36.7,230,1
+vauxhall,Astra,1.8,Petrol,2005,36.7,300,1
+vauxhall,Astra,1.8,Petrol,2006,34.4,305,1
+vauxhall,Astra,1.8,Petrol,2007,36.2,298,4
+vauxhall,Astra,1.8,Petrol,2008,36.7,260,3
+vauxhall,Astra,1.8,Petrol,2009,37.0,268,2
+vauxhall,Astra,1.8,Petrol,2010,38.4,238,4
+vauxhall,Astra,2.0,Diesel,2010,57.6,125,1
+vauxhall,Astra,2.0,Diesel,2011,58.9,125,6
+vauxhall,Astra,2.0,Diesel,2012,55.0,162,2
+vauxhall,Astra,2.0,Diesel,2013,62.8,30,15
+vauxhall,Astra,2.0,Diesel,2014,58.9,125,18
+vauxhall,Astra,2.0,Diesel,2015,62.8,78,18
+vauxhall,Astra,2.0,Diesel,2016,49.6,160,1
+vauxhall,Astra,2.0,Petrol,2010,30.7,325,2
+vauxhall,Astra,2.0,Petrol,2012,34.9,300,1
+vauxhall,Astra,2.0,Petrol,2013,34.9,300,4
+vauxhall,Astra,2.0,Petrol,2015,34.9,300,2
+vauxhall,Astra,2.0,Petrol,2017,36.2,145,1
+vauxhall,Cascada,1.6,Petrol,2014,39.2,235,1
+vauxhall,Cascada,2.0,Diesel,2013,54.3,130,1
+vauxhall,Cascada,2.0,Diesel,2015,57.6,125,1
+vauxhall,Combo Life,1.2,Petrol,2019,42.2,145,27
+vauxhall,Combo Life,1.2,Petrol,2020,42.2,145,3
+vauxhall,Combo Life,1.5,Diesel,2018,53.3,145,28
+vauxhall,Combo Life,1.5,Diesel,2019,53.3,145,64
+vauxhall,Combo Life,1.5,Diesel,2020,50.4,145,1
+vauxhall,Corsa,1.0,Petrol,2002,50.4,145,1
+vauxhall,Corsa,1.0,Petrol,2004,53.3,125,1
+vauxhall,Corsa,1.0,Petrol,2011,55.4,30,1
+vauxhall,Corsa,1.0,Petrol,2012,55.4,30,1
+vauxhall,Corsa,1.0,Petrol,2013,55.4,30,7
+vauxhall,Corsa,1.0,Petrol,2014,55.4,30,8
+vauxhall,Corsa,1.0,Petrol,2015,57.6,30,26
+vauxhall,Corsa,1.0,Petrol,2016,57.6,30,12
+vauxhall,Corsa,1.0,Petrol,2017,57.7,30,8
+vauxhall,Corsa,1.0,Petrol,2018,61.4,145,1
+vauxhall,Corsa,1.0,Petrol,2019,56.5,145,1
+vauxhall,Corsa,1.1,Petrol,2004,47.1,160,1
+vauxhall,Corsa,1.2,Diesel,2008,60.8,78,2
+vauxhall,Corsa,1.2,Diesel,2009,62.8,30,2
+vauxhall,Corsa,1.2,Diesel,2010,76.3,0,1
+vauxhall,Corsa,1.2,Diesel,2011,64.2,30,1
+vauxhall,Corsa,1.2,Diesel,2012,67.3,20,3
+vauxhall,Corsa,1.2,Diesel,2013,67.3,30,4
+vauxhall,Corsa,1.2,Diesel,2014,76.4,15,2
+vauxhall,Corsa,1.2,Diesel,2015,78.7,0,2
+vauxhall,Corsa,1.2,Diesel,2016,84.4,0,8
+vauxhall,Corsa,1.2,Diesel,2017,79.6,72,4
+vauxhall,Corsa,1.2,Diesel,2018,80.7,145,1
+vauxhall,Corsa,1.2,Petrol,2001,45.6,160,1
+vauxhall,Corsa,1.2,Petrol,2002,44.8,200,2
+vauxhall,Corsa,1.2,Petrol,2004,44.8,160,1
+vauxhall,Corsa,1.2,Petrol,2006,48.7,145,2
+vauxhall,Corsa,1.2,Petrol,2008,48.7,148,4
+vauxhall,Corsa,1.2,Petrol,2009,48.7,145,5
+vauxhall,Corsa,1.2,Petrol,2010,53.3,125,11
+vauxhall,Corsa,1.2,Petrol,2011,53.3,125,9
+vauxhall,Corsa,1.2,Petrol,2012,51.4,125,17
+vauxhall,Corsa,1.2,Petrol,2013,51.4,125,57
+vauxhall,Corsa,1.2,Petrol,2014,51.4,125,53
+vauxhall,Corsa,1.2,Petrol,2015,53.3,125,78
+vauxhall,Corsa,1.2,Petrol,2016,53.3,125,13
+vauxhall,Corsa,1.2,Petrol,2019,53.3,145,4
+vauxhall,Corsa,1.2,Petrol,2020,52.3,150,27
+vauxhall,Corsa,1.3,Diesel,2013,64.2,30,1
+vauxhall,Corsa,1.3,Diesel,2014,67.3,30,4
+vauxhall,Corsa,1.3,Diesel,2015,83.1,0,9
+vauxhall,Corsa,1.3,Diesel,2016,85.6,0,14
+vauxhall,Corsa,1.3,Diesel,2017,72.4,20,1
+vauxhall,Corsa,1.3,Diesel,2018,72.4,145,2
+vauxhall,Corsa,1.4,Petrol,2005,38.2,260,1
+vauxhall,Corsa,1.4,Petrol,2006,38.2,260,2
+vauxhall,Corsa,1.4,Petrol,2007,45.6,162,4
+vauxhall,Corsa,1.4,Petrol,2008,45.6,165,1
+vauxhall,Corsa,1.4,Petrol,2009,46.3,165,5
+vauxhall,Corsa,1.4,Petrol,2010,51.4,125,7
+vauxhall,Corsa,1.4,Petrol,2011,46.3,160,5
+vauxhall,Corsa,1.4,Petrol,2012,51.4,125,8
+vauxhall,Corsa,1.4,Petrol,2013,51.4,125,23
+vauxhall,Corsa,1.4,Petrol,2014,51.4,125,28
+vauxhall,Corsa,1.4,Petrol,2015,55.4,30,193
+vauxhall,Corsa,1.4,Petrol,2016,55.4,30,443
+vauxhall,Corsa,1.4,Petrol,2017,55.4,145,495
+vauxhall,Corsa,1.4,Petrol,2018,49.6,145,363
+vauxhall,Corsa,1.4,Petrol,2019,43.5,145,567
+vauxhall,Corsa,1.4,Petrol,2020,43.5,145,5
+vauxhall,Corsa,1.5,Diesel,2020,70.6,150,4
+vauxhall,Corsa,1.6,Petrol,2012,38.7,235,1
+vauxhall,Corsa,1.6,Petrol,2013,37.2,260,1
+vauxhall,Corsa,1.6,Petrol,2014,38.7,238,6
+vauxhall,Corsa,1.6,Petrol,2015,37.7,235,4
+vauxhall,Corsa,1.6,Petrol,2016,37.7,235,5
+vauxhall,Corsa,1.6,Petrol,2017,37.7,240,7
+vauxhall,Corsa,1.7,Diesel,2011,61.4,30,1
+vauxhall,Crossland X,1.2,Petrol,2017,57.7,145,41
+vauxhall,Crossland X,1.2,Petrol,2018,53.3,145,82
+vauxhall,Crossland X,1.2,Petrol,2019,44.8,145,286
+vauxhall,Crossland X,1.2,Petrol,2020,47.1,145,34
+vauxhall,Crossland X,1.5,Diesel,2018,62.8,145,5
+vauxhall,Crossland X,1.5,Diesel,2019,60.1,145,63
+vauxhall,Crossland X,1.5,Diesel,2020,58.4,145,6
+vauxhall,Crossland X,1.6,Diesel,2017,78.5,145,7
+vauxhall,Crossland X,1.6,Diesel,2018,78.5,145,15
+vauxhall,Crossland X,1.6,Diesel,2019,78.5,145,6
+vauxhall,GTC,1.4,Petrol,2015,47.1,160,7
+vauxhall,GTC,1.4,Petrol,2016,47.1,160,21
+vauxhall,GTC,1.4,Petrol,2017,47.1,165,13
+vauxhall,GTC,1.4,Petrol,2018,47.1,145,2
+vauxhall,GTC,1.6,Diesel,2015,65.7,30,3
+vauxhall,GTC,1.6,Diesel,2016,65.7,30,5
+vauxhall,GTC,1.6,Diesel,2017,65.7,145,3
+vauxhall,GTC,1.6,Diesel,2018,65.7,145,1
+vauxhall,GTC,1.6,Petrol,2015,44.8,160,5
+vauxhall,GTC,1.6,Petrol,2016,44.8,165,1
+vauxhall,GTC,2.0,Diesel,2014,60.1,125,2
+vauxhall,GTC,2.0,Diesel,2015,60.1,125,6
+vauxhall,GTC,2.0,Diesel,2016,60.1,125,1
+vauxhall,GTC,2.0,Petrol,2015,36.2,260,1
+vauxhall,GTC,2.0,Petrol,2016,36.2,260,3
+vauxhall,GTC,2.0,Petrol,2017,36.2,145,4
+vauxhall,GTC,2.0,Petrol,2018,36.2,145,4
+vauxhall,Grandland X,1.2,Petrol,2018,55.4,145,55
+vauxhall,Grandland X,1.2,Petrol,2019,44.1,145,176
+vauxhall,Grandland X,1.2,Petrol,2020,45.6,145,8
+vauxhall,Grandland X,1.5,Diesel,2018,56.5,145,32
+vauxhall,Grandland X,1.5,Diesel,2019,56.5,145,100
+vauxhall,Grandland X,1.5,Diesel,2020,54.4,148,4
+vauxhall,Grandland X,1.5,Petrol,2018,55.4,145,1
+vauxhall,Grandland X,1.6,Diesel,2017,70.6,145,1
+vauxhall,Grandland X,1.6,Diesel,2018,70.6,145,56
+vauxhall,Grandland X,1.6,Diesel,2019,70.6,145,3
+vauxhall,Grandland X,2.0,Diesel,2019,46.7,145,6
+vauxhall,Grandland X,2.0,Diesel,2020,46.3,145,1
+vauxhall,Insignia,1.4,Petrol,2014,54.3,125,1
+vauxhall,Insignia,1.4,Petrol,2015,50.4,125,1
+vauxhall,Insignia,1.4,Petrol,2016,50.4,125,21
+vauxhall,Insignia,1.4,Petrol,2017,50.4,125,2
+vauxhall,Insignia,1.5,Petrol,2017,47.1,145,30
+vauxhall,Insignia,1.5,Petrol,2018,47.1,145,83
+vauxhall,Insignia,1.5,Petrol,2019,50.4,145,49
+vauxhall,Insignia,1.5,Petrol,2020,49.6,145,4
+vauxhall,Insignia,1.6,Diesel,2015,72.4,20,19
+vauxhall,Insignia,1.6,Diesel,2016,72.4,20,120
+vauxhall,Insignia,1.6,Diesel,2017,65.7,145,46
+vauxhall,Insignia,1.6,Diesel,2018,65.7,145,58
+vauxhall,Insignia,1.6,Diesel,2019,61.4,145,9
+vauxhall,Insignia,1.6,Petrol,2017,68.9,20,1
+vauxhall,Insignia,1.6,Petrol,2018,40.8,145,2
+vauxhall,Insignia,1.6,Petrol,2019,44.8,145,1
+vauxhall,Insignia,1.8,Petrol,2010,37.2,262,2
+vauxhall,Insignia,1.8,Petrol,2011,37.2,262,2
+vauxhall,Insignia,1.8,Petrol,2013,39.8,218,4
+vauxhall,Insignia,1.8,Petrol,2014,40.4,200,10
+vauxhall,Insignia,1.8,Petrol,2015,40.4,200,1
+vauxhall,Insignia,1.8,Petrol,2016,38.6,235,4
+vauxhall,Insignia,1.8,Petrol,2017,38.6,235,1
+vauxhall,Insignia,2.0,Diesel,2009,47.9,200,4
+vauxhall,Insignia,2.0,Diesel,2010,52.3,165,3
+vauxhall,Insignia,2.0,Diesel,2011,52.3,160,9
+vauxhall,Insignia,2.0,Diesel,2012,65.7,30,3
+vauxhall,Insignia,2.0,Diesel,2013,62.9,75,10
+vauxhall,Insignia,2.0,Diesel,2014,65.7,30,29
+vauxhall,Insignia,2.0,Diesel,2015,76.3,0,55
+vauxhall,Insignia,2.0,Diesel,2016,62.8,30,32
+vauxhall,Insignia,2.0,Diesel,2017,54.3,145,62
+vauxhall,Insignia,2.0,Diesel,2018,53.3,145,72
+vauxhall,Insignia,2.0,Diesel,2019,49.6,145,59
+vauxhall,Insignia,2.0,Diesel,2020,36.7,150,1
+vauxhall,Insignia,2.8,Petrol,2011,26.6,555,1
+vauxhall,Insignia,2.8,Petrol,2012,25.9,555,1
+vauxhall,Insignia,2.8,Petrol,2017,26.6,555,1
+vauxhall,Kadjar,1.3,Petrol,2019,42.2,145,1
+vauxhall,Meriva,1.2,Diesel,2008,56.5,145,1
+vauxhall,Meriva,1.2,Diesel,2011,60.2,78,2
+vauxhall,Meriva,1.4,Petrol,2008,44.1,200,1
+vauxhall,Meriva,1.4,Petrol,2009,44.1,160,1
+vauxhall,Meriva,1.4,Petrol,2010,46.3,160,4
+vauxhall,Meriva,1.4,Petrol,2011,46.3,160,8
+vauxhall,Meriva,1.4,Petrol,2012,46.3,160,4
+vauxhall,Meriva,1.4,Petrol,2013,47.1,150,5
+vauxhall,Meriva,1.4,Petrol,2014,47.1,145,17
+vauxhall,Meriva,1.4,Petrol,2015,47.1,145,30
+vauxhall,Meriva,1.4,Petrol,2016,47.1,145,50
+vauxhall,Meriva,1.4,Petrol,2017,47.1,145,46
+vauxhall,Meriva,1.6,Diesel,2014,64.2,30,1
+vauxhall,Meriva,1.6,Diesel,2016,64.2,30,7
+vauxhall,Meriva,1.6,Diesel,2017,64.2,30,6
+vauxhall,Meriva,1.6,Petrol,2003,37.7,265,1
+vauxhall,Meriva,1.6,Petrol,2004,36.2,300,1
+vauxhall,Meriva,1.6,Petrol,2009,42.2,200,1
+vauxhall,Meriva,1.7,Diesel,2007,37.7,145,1
+vauxhall,Meriva,1.7,Diesel,2009,53.3,145,1
+vauxhall,Meriva,1.7,Diesel,2010,44.1,235,1
+vauxhall,Meriva,1.7,Diesel,2011,44.1,235,3
+vauxhall,Meriva,1.7,Diesel,2012,46.3,200,1
+vauxhall,Meriva,1.7,Diesel,2015,46.3,205,1
+vauxhall,Mokka,1.4,Petrol,2013,44.1,160,2
+vauxhall,Mokka,1.4,Petrol,2014,45.6,155,22
+vauxhall,Mokka,1.4,Petrol,2015,44.8,160,70
+vauxhall,Mokka,1.4,Petrol,2016,44.8,160,100
+vauxhall,Mokka,1.4,Petrol,2017,47.1,145,26
+vauxhall,Mokka,1.4,Petrol,2018,39.2,145,18
+vauxhall,Mokka,1.4,Petrol,2019,39.2,145,4
+vauxhall,Mokka,1.6,Diesel,2015,65.7,30,49
+vauxhall,Mokka,1.6,Diesel,2016,68.9,20,87
+vauxhall,Mokka,1.6,Diesel,2017,68.9,145,7
+vauxhall,Mokka,1.6,Petrol,2013,43.5,200,13
+vauxhall,Mokka,1.6,Petrol,2014,43.5,200,38
+vauxhall,Mokka,1.6,Petrol,2015,40.9,200,44
+vauxhall,Mokka,1.6,Petrol,2016,40.9,200,63
+vauxhall,Mokka,1.6,Petrol,2017,42.2,200,6
+vauxhall,Mokka,1.7,Diesel,2012,62.8,30,1
+vauxhall,Mokka,1.7,Diesel,2013,58.8,78,18
+vauxhall,Mokka,1.7,Diesel,2014,62.8,30,44
+vauxhall,Mokka,1.7,Diesel,2015,60.1,30,21
+vauxhall,Mokka X,1.4,Petrol,2016,47.1,150,51
+vauxhall,Mokka X,1.4,Petrol,2017,47.1,145,398
+vauxhall,Mokka X,1.4,Petrol,2018,43.5,145,319
+vauxhall,Mokka X,1.4,Petrol,2019,39.2,145,530
+vauxhall,Mokka X,1.6,Diesel,2016,65.7,30,18
+vauxhall,Mokka X,1.6,Diesel,2017,68.9,145,89
+vauxhall,Mokka X,1.6,Diesel,2018,58.3,145,22
+vauxhall,Mokka X,1.6,Diesel,2019,50.4,145,28
+vauxhall,Mokka X,1.6,Petrol,2016,42.2,200,41
+vauxhall,Mokka X,1.6,Petrol,2017,42.2,200,157
+vauxhall,Mokka X,1.6,Petrol,2018,42.2,145,6
+vauxhall,Tigra,1.4,Petrol,2007,46.3,165,1
+vauxhall,Tigra,1.4,Petrol,2009,46.3,160,1
+vauxhall,Tigra,1.8,Petrol,2006,36.7,265,1
+vauxhall,Vectra,1.8,Petrol,2005,38.7,235,1
+vauxhall,Vectra,1.9,Diesel,2008,39.8,200,1
+vauxhall,Viva,1.0,Other,2016,65.7,0,1
+vauxhall,Viva,1.0,Petrol,2015,62.8,20,22
+vauxhall,Viva,1.0,Petrol,2016,62.8,20,102
+vauxhall,Viva,1.0,Petrol,2017,62.8,20,97
+vauxhall,Viva,1.0,Petrol,2018,53.2,145,52
+vauxhall,Viva,1.0,Petrol,2019,46.3,145,88
+vauxhall,Vivaro,1.6,Diesel,2015,42.8,235,2
+vauxhall,Vivaro,1.6,Diesel,2016,50.0,160,4
+vauxhall,Vivaro,1.6,Diesel,2017,50.4,145,3
+vauxhall,Vivaro,1.6,Diesel,2018,40.9,145,7
+vauxhall,Zafira,1.4,Petrol,2012,42.2,200,1
+vauxhall,Zafira,1.4,Petrol,2013,40.4,200,1
+vauxhall,Zafira,1.4,Petrol,2014,42.9,202,4
+vauxhall,Zafira,1.4,Petrol,2015,42.2,205,13
+vauxhall,Zafira,1.4,Petrol,2016,42.2,200,131
+vauxhall,Zafira,1.4,Petrol,2017,41.5,200,184
+vauxhall,Zafira,1.4,Petrol,2018,41.5,145,13
+vauxhall,Zafira,1.6,Diesel,2015,68.9,20,1
+vauxhall,Zafira,1.6,Diesel,2016,62.8,30,10
+vauxhall,Zafira,1.6,Diesel,2017,62.8,145,7
+vauxhall,Zafira,1.6,Petrol,2002,35.8,300,1
+vauxhall,Zafira,1.6,Petrol,2003,35.8,260,1
+vauxhall,Zafira,1.6,Petrol,2005,35.8,265,1
+vauxhall,Zafira,1.6,Petrol,2006,38.7,240,1
+vauxhall,Zafira,1.6,Petrol,2007,38.7,235,3
+vauxhall,Zafira,1.6,Petrol,2008,38.7,238,2
+vauxhall,Zafira,1.6,Petrol,2009,42.2,200,1
+vauxhall,Zafira,1.6,Petrol,2010,42.2,200,3
+vauxhall,Zafira,1.6,Petrol,2012,42.2,202,2
+vauxhall,Zafira,1.6,Petrol,2013,42.2,205,9
+vauxhall,Zafira,1.7,Diesel,2011,55.4,145,2
+vauxhall,Zafira,1.7,Diesel,2012,55.4,145,4
+vauxhall,Zafira,1.7,Diesel,2013,55.4,150,2
+vauxhall,Zafira,1.7,Diesel,2014,55.4,148,2
+vauxhall,Zafira,1.8,Petrol,2007,36.2,300,1
+vauxhall,Zafira,1.8,Petrol,2008,36.2,260,1
+vauxhall,Zafira,1.8,Petrol,2010,36.2,260,2
+vauxhall,Zafira,1.8,Petrol,2011,39.2,240,1
+vauxhall,Zafira,1.8,Petrol,2013,39.2,240,1
+vauxhall,Zafira,1.8,Petrol,2014,39.2,238,6
+vauxhall,Zafira,1.9,Diesel,2006,45.6,235,1
+vauxhall,Zafira,1.9,Diesel,2009,46.3,205,1
+vauxhall,Zafira,1.9,Diesel,2010,40.4,305,1
+vauxhall,Zafira,2.0,Diesel,2012,62.8,30,1
+vauxhall,Zafira,2.0,Diesel,2013,54.8,145,10
+vauxhall,Zafira,2.0,Diesel,2014,55.4,145,11
+vauxhall,Zafira,2.0,Diesel,2015,55.4,150,13
+vauxhall,Zafira,2.0,Diesel,2016,54.3,150,11
+vauxhall,Zafira,2.0,Diesel,2017,54.3,148,4
+vauxhall,Zafira,2.0,Diesel,2019,46.3,205,1
+vauxhall,Zafira,2.0,Petrol,2009,29.4,555,1
+vauxhall,Zafira Tourer,1.4,Petrol,2014,42.8,200,2
+vauxhall,Zafira Tourer,1.4,Petrol,2015,42.2,205,1
+vauxhall,Zafira Tourer,1.4,Petrol,2016,42.2,200,11
+vauxhall,Zafira Tourer,1.4,Petrol,2017,41.5,200,23
+vauxhall,Zafira Tourer,1.4,Petrol,2018,43.0,145,1
+vauxhall,Zafira Tourer,1.6,Diesel,2015,65.8,25,2
+vauxhall,Zafira Tourer,1.6,Diesel,2017,62.8,145,1
+vauxhall,Zafira Tourer,1.8,Petrol,2013,39.2,235,1
+vauxhall,Zafira Tourer,2.0,Diesel,2012,54.3,145,1
+vauxhall,Zafira Tourer,2.0,Diesel,2014,55.4,145,3
+vauxhall,Zafira Tourer,2.0,Diesel,2015,53.3,145,1
+vauxhall,Zafira Tourer,2.0,Diesel,2016,46.3,200,1
+vauxhall,Zafira Tourer,2.0,Diesel,2017,54.3,145,1
+volkswagen,Amarok,2.0,Diesel,2013,35.3,260,1
+volkswagen,Amarok,2.0,Diesel,2014,35.3,260,3
+volkswagen,Amarok,2.0,Diesel,2015,35.3,260,11
+volkswagen,Amarok,2.0,Diesel,2016,35.3,260,4
+volkswagen,Amarok,3.0,Diesel,2017,36.2,260,8
+volkswagen,Amarok,3.0,Diesel,2018,36.2,260,17
+volkswagen,Amarok,3.0,Diesel,2019,33.6,260,38
+volkswagen,Amarok,3.0,Diesel,2020,33.6,260,5
+volkswagen,Arteon,1.5,Petrol,2018,44.6,145,2
+volkswagen,Arteon,1.5,Petrol,2019,40.4,145,23
+volkswagen,Arteon,2.0,Diesel,2017,62.8,150,1
+volkswagen,Arteon,2.0,Diesel,2018,55.4,145,15
+volkswagen,Arteon,2.0,Diesel,2019,50.4,145,82
+volkswagen,Arteon,2.0,Diesel,2020,50.4,145,10
+volkswagen,Arteon,2.0,Other,2019,48.8,148,2
+volkswagen,Arteon,2.0,Petrol,2017,47.1,145,8
+volkswagen,Arteon,2.0,Petrol,2018,47.1,145,13
+volkswagen,Arteon,2.0,Petrol,2019,47.1,145,38
+volkswagen,Arteon,2.0,Petrol,2020,47.1,145,5
+volkswagen,Beetle,1.2,Petrol,2013,47.9,150,1
+volkswagen,Beetle,1.2,Petrol,2014,47.9,148,4
+volkswagen,Beetle,1.2,Petrol,2015,51.4,125,5
+volkswagen,Beetle,1.2,Petrol,2016,51.4,125,3
+volkswagen,Beetle,1.2,Petrol,2017,53.3,145,3
+volkswagen,Beetle,1.2,Petrol,2018,51.4,145,1
+volkswagen,Beetle,1.4,Petrol,2013,41.5,205,1
+volkswagen,Beetle,1.4,Petrol,2014,42.8,200,1
+volkswagen,Beetle,1.4,Petrol,2015,42.8,200,3
+volkswagen,Beetle,1.4,Petrol,2016,48.7,148,4
+volkswagen,Beetle,1.4,Petrol,2017,50.4,145,1
+volkswagen,Beetle,1.4,Petrol,2018,50.4,145,1
+volkswagen,Beetle,1.6,Diesel,2014,65.7,30,4
+volkswagen,Beetle,1.6,Diesel,2015,65.7,30,2
+volkswagen,Beetle,1.6,Petrol,2001,49.6,200,1
+volkswagen,Beetle,1.6,Petrol,2003,40.9,260,1
+volkswagen,Beetle,1.6,Petrol,2005,40.9,260,1
+volkswagen,Beetle,1.6,Petrol,2006,36.7,260,1
+volkswagen,Beetle,1.6,Petrol,2007,36.7,262,2
+volkswagen,Beetle,1.6,Petrol,2009,36.2,265,1
+volkswagen,Beetle,1.9,Diesel,2006,50.4,150,1
+volkswagen,Beetle,2.0,Diesel,2013,57.6,125,2
+volkswagen,Beetle,2.0,Diesel,2014,56.5,138,4
+volkswagen,Beetle,2.0,Diesel,2015,60.2,78,4
+volkswagen,Beetle,2.0,Diesel,2016,61.4,30,7
+volkswagen,Beetle,2.0,Diesel,2017,65.0,90,2
+volkswagen,Beetle,2.0,Petrol,2006,32.1,325,1
+volkswagen,Beetle,2.0,Petrol,2013,37.2,235,2
+volkswagen,Beetle,2.0,Petrol,2014,38.0,248,2
+volkswagen,Beetle,2.0,Petrol,2016,43.5,165,3
+volkswagen,CC,1.4,Petrol,2015,50.4,125,1
+volkswagen,CC,1.4,Petrol,2016,47.2,152,2
+volkswagen,CC,1.8,Petrol,2013,39.8,200,1
+volkswagen,CC,1.8,Petrol,2016,39.2,200,3
+volkswagen,CC,2.0,Diesel,2011,53.3,150,1
+volkswagen,CC,2.0,Diesel,2012,60.1,30,3
+volkswagen,CC,2.0,Diesel,2013,60.1,125,11
+volkswagen,CC,2.0,Diesel,2014,58.9,125,11
+volkswagen,CC,2.0,Diesel,2015,58.9,125,16
+volkswagen,CC,2.0,Diesel,2016,58.9,125,18
+volkswagen,CC,2.0,Diesel,2017,58.9,125,2
+volkswagen,Caddy,1.6,Diesel,2012,48.7,200,1
+volkswagen,Caddy,2.0,Diesel,2015,60.1,265,1
+volkswagen,Caddy,2.0,Diesel,2016,57.8,135,2
+volkswagen,Caddy,2.0,Diesel,2017,55.4,145,1
+volkswagen,Caddy Life,1.6,Diesel,2013,49.6,165,1
+volkswagen,Caddy Life,2.0,Diesel,2017,57.8,145,2
+volkswagen,Caddy Life,2.0,Diesel,2020,47.9,145,1
+volkswagen,Caddy Maxi,1.6,Diesel,2012,48.7,200,1
+volkswagen,Caddy Maxi,1.6,Diesel,2015,50.5,180,2
+volkswagen,Caddy Maxi,2.0,Diesel,2017,56.5,145,1
+volkswagen,Caddy Maxi Life,1.4,Petrol,2018,47.1,145,1
+volkswagen,Caddy Maxi Life,1.6,Diesel,2014,48.7,205,1
+volkswagen,Caddy Maxi Life,2.0,Diesel,2016,54.3,145,2
+volkswagen,Caddy Maxi Life,2.0,Diesel,2017,58.9,125,3
+volkswagen,Caddy Maxi Life,2.0,Diesel,2018,56.5,145,7
+volkswagen,Caddy Maxi Life,2.0,Diesel,2019,46.3,145,31
+volkswagen,Caddy Maxi Life,2.0,Diesel,2020,46.3,145,7
+volkswagen,California,2.0,Diesel,2019,33.2,260,12
+volkswagen,California,2.0,Diesel,2020,32.1,260,1
+volkswagen,Caravelle,2.0,Diesel,2011,34.4,325,4
+volkswagen,Caravelle,2.0,Diesel,2012,34.4,325,4
+volkswagen,Caravelle,2.0,Diesel,2013,36.7,325,3
+volkswagen,Caravelle,2.0,Diesel,2014,34.9,325,1
+volkswagen,Caravelle,2.0,Diesel,2015,37.2,300,3
+volkswagen,Caravelle,2.0,Diesel,2016,42.8,235,1
+volkswagen,Caravelle,2.0,Diesel,2018,47.1,145,1
+volkswagen,Caravelle,2.0,Diesel,2019,33.6,145,52
+volkswagen,Caravelle,2.0,Diesel,2020,33.6,145,9
+volkswagen,Caravelle,2.5,Diesel,2005,31.0,325,1
+volkswagen,Caravelle,2.5,Diesel,2006,34.4,325,2
+volkswagen,Eos,1.4,Petrol,2011,41.5,185,1
+volkswagen,Eos,2.0,Diesel,2006,48.0,200,1
+volkswagen,Eos,2.0,Diesel,2008,48.0,195,1
+volkswagen,Eos,2.0,Diesel,2012,58.9,125,1
+volkswagen,Eos,2.0,Diesel,2014,58.9,125,1
+volkswagen,Fox,1.2,Petrol,2006,46.3,150,1
+volkswagen,Fox,1.2,Petrol,2007,46.3,145,1
+volkswagen,Fox,1.4,Petrol,2009,42.0,200,1
+volkswagen,Golf,1.0,Other,2019,45.6,150,3
+volkswagen,Golf,1.0,Petrol,2016,65.7,0,13
+volkswagen,Golf,1.0,Petrol,2017,58.9,145,34
+volkswagen,Golf,1.0,Petrol,2018,58.9,145,30
+volkswagen,Golf,1.0,Petrol,2019,49.6,145,152
+volkswagen,Golf,1.0,Petrol,2020,51.4,150,1
+volkswagen,Golf,1.2,Petrol,2011,49.6,150,1
+volkswagen,Golf,1.2,Petrol,2013,57.6,30,5
+volkswagen,Golf,1.2,Petrol,2014,57.6,30,5
+volkswagen,Golf,1.2,Petrol,2015,57.6,30,4
+volkswagen,Golf,1.2,Petrol,2016,57.6,30,3
+volkswagen,Golf,1.2,Petrol,2017,57.6,30,1
+volkswagen,Golf,1.4,Diesel,2017,68.9,145,5
+volkswagen,Golf,1.4,Diesel,2018,72.4,150,4
+volkswagen,Golf,1.4,Hybrid,2015,188.3,0,1
+volkswagen,Golf,1.4,Hybrid,2016,188.3,0,9
+volkswagen,Golf,1.4,Hybrid,2017,156.9,135,22
+volkswagen,Golf,1.4,Hybrid,2018,156.9,135,11
+volkswagen,Golf,1.4,Hybrid,2020,141.3,135,6
+volkswagen,Golf,1.4,Other,2016,188.3,0,7
+volkswagen,Golf,1.4,Other,2017,166.2,135,1
+volkswagen,Golf,1.4,Petrol,2009,47.1,145,5
+volkswagen,Golf,1.4,Petrol,2010,43.5,150,1
+volkswagen,Golf,1.4,Petrol,2011,45.6,155,2
+volkswagen,Golf,1.4,Petrol,2012,46.4,158,4
+volkswagen,Golf,1.4,Petrol,2013,53.3,125,30
+volkswagen,Golf,1.4,Petrol,2014,53.3,30,42
+volkswagen,Golf,1.4,Petrol,2015,53.3,30,111
+volkswagen,Golf,1.4,Petrol,2016,53.3,30,210
+volkswagen,Golf,1.4,Petrol,2017,54.3,30,176
+volkswagen,Golf,1.4,Petrol,2018,54.3,145,28
+volkswagen,Golf,1.5,Hybrid,2020,44.8,148,16
+volkswagen,Golf,1.5,Other,2019,42.8,145,2
+volkswagen,Golf,1.5,Other,2020,44.8,145,1
+volkswagen,Golf,1.5,Petrol,2017,55.4,150,15
+volkswagen,Golf,1.5,Petrol,2018,55.4,145,60
+volkswagen,Golf,1.5,Petrol,2019,47.1,145,459
+volkswagen,Golf,1.5,Petrol,2020,47.1,145,102
+volkswagen,Golf,1.6,Diesel,2009,68.9,20,1
+volkswagen,Golf,1.6,Diesel,2010,62.8,30,5
+volkswagen,Golf,1.6,Diesel,2011,62.8,30,3
+volkswagen,Golf,1.6,Diesel,2012,64.2,30,3
+volkswagen,Golf,1.6,Diesel,2013,68.9,0,32
+volkswagen,Golf,1.6,Diesel,2014,68.9,0,45
+volkswagen,Golf,1.6,Diesel,2015,69.8,0,54
+volkswagen,Golf,1.6,Diesel,2016,74.3,0,180
+volkswagen,Golf,1.6,Diesel,2017,67.3,20,144
+volkswagen,Golf,1.6,Diesel,2018,61.4,145,64
+volkswagen,Golf,1.6,Diesel,2019,57.7,145,163
+volkswagen,Golf,1.6,Diesel,2020,57.7,145,19
+volkswagen,Golf,1.6,Petrol,2005,41.5,200,2
+volkswagen,Golf,1.6,Petrol,2006,41.0,198,2
+volkswagen,Golf,1.6,Petrol,2007,40.4,200,1
+volkswagen,Golf,1.6,Petrol,2009,39.8,235,2
+volkswagen,Golf,1.6,Petrol,2017,72.4,145,1
+volkswagen,Golf,1.6,Petrol,2018,45.6,145,1
+volkswagen,Golf,1.6,Petrol,2019,45.6,145,2
+volkswagen,Golf,1.9,Diesel,2008,53.3,145,2
+volkswagen,Golf,2.0,Diesel,2004,52.3,165,1
+volkswagen,Golf,2.0,Diesel,2005,49.6,160,1
+volkswagen,Golf,2.0,Diesel,2008,49.6,160,1
+volkswagen,Golf,2.0,Diesel,2009,57.6,125,1
+volkswagen,Golf,2.0,Diesel,2010,57.6,125,6
+volkswagen,Golf,2.0,Diesel,2011,55.4,138,2
+volkswagen,Golf,2.0,Diesel,2012,58.9,125,5
+volkswagen,Golf,2.0,Diesel,2013,62.8,30,25
+volkswagen,Golf,2.0,Diesel,2014,67.3,20,64
+volkswagen,Golf,2.0,Diesel,2015,67.3,20,102
+volkswagen,Golf,2.0,Diesel,2016,67.3,20,230
+volkswagen,Golf,2.0,Diesel,2017,62.8,125,182
+volkswagen,Golf,2.0,Diesel,2018,60.1,145,51
+volkswagen,Golf,2.0,Diesel,2019,52.3,145,164
+volkswagen,Golf,2.0,Diesel,2020,53.3,145,26
+volkswagen,Golf,2.0,Other,2016,62.8,30,1
+volkswagen,Golf,2.0,Other,2017,44.1,145,1
+volkswagen,Golf,2.0,Other,2018,50.0,145,2
+volkswagen,Golf,2.0,Other,2019,52.3,150,3
+volkswagen,Golf,2.0,Other,2020,36.2,145,1
+volkswagen,Golf,2.0,Petrol,2000,35.8,245,1
+volkswagen,Golf,2.0,Petrol,2002,35.8,280,1
+volkswagen,Golf,2.0,Petrol,2009,38.2,240,1
+volkswagen,Golf,2.0,Petrol,2011,35.7,272,2
+volkswagen,Golf,2.0,Petrol,2012,34.9,300,1
+volkswagen,Golf,2.0,Petrol,2013,44.1,160,2
+volkswagen,Golf,2.0,Petrol,2014,39.8,200,15
+volkswagen,Golf,2.0,Petrol,2015,39.8,200,64
+volkswagen,Golf,2.0,Petrol,2016,40.4,200,121
+volkswagen,Golf,2.0,Petrol,2017,39.8,145,98
+volkswagen,Golf,2.0,Petrol,2018,39.8,145,58
+volkswagen,Golf,2.0,Petrol,2019,36.2,145,246
+volkswagen,Golf,2.0,Petrol,2020,32.8,145,35
+volkswagen,Golf,3.2,Petrol,2003,24.6,325,1
+volkswagen,Golf,3.2,Petrol,2008,26.2,570,1
+volkswagen,Golf SV,1.0,Petrol,2018,56.5,150,1
+volkswagen,Golf SV,1.0,Petrol,2019,43.5,145,3
+volkswagen,Golf SV,1.2,Petrol,2016,56.5,30,1
+volkswagen,Golf SV,1.4,Petrol,2014,54.3,125,3
+volkswagen,Golf SV,1.4,Petrol,2015,54.3,115,7
+volkswagen,Golf SV,1.4,Petrol,2016,54.3,30,18
+volkswagen,Golf SV,1.4,Petrol,2017,54.3,145,20
+volkswagen,Golf SV,1.4,Petrol,2018,54.3,145,1
+volkswagen,Golf SV,1.5,Petrol,2018,55.4,145,23
+volkswagen,Golf SV,1.5,Petrol,2019,43.2,145,50
+volkswagen,Golf SV,1.5,Petrol,2020,42.8,145,15
+volkswagen,Golf SV,1.6,Diesel,2014,72.4,0,3
+volkswagen,Golf SV,1.6,Diesel,2015,72.4,0,11
+volkswagen,Golf SV,1.6,Diesel,2016,72.4,0,13
+volkswagen,Golf SV,1.6,Diesel,2017,70.6,20,6
+volkswagen,Golf SV,1.6,Diesel,2018,70.6,145,1
+volkswagen,Golf SV,1.6,Diesel,2019,55.4,145,11
+volkswagen,Golf SV,1.6,Diesel,2020,50.4,150,1
+volkswagen,Golf SV,2.0,Diesel,2014,65.7,125,1
+volkswagen,Golf SV,2.0,Diesel,2015,65.7,30,3
+volkswagen,Golf SV,2.0,Diesel,2016,65.7,30,5
+volkswagen,Golf SV,2.0,Diesel,2017,65.7,30,3
+volkswagen,Golf SV,2.0,Diesel,2019,50.4,145,13
+volkswagen,Jetta,1.6,Diesel,2011,67.3,20,1
+volkswagen,Jetta,1.6,Diesel,2012,67.3,20,1
+volkswagen,Jetta,1.6,Diesel,2013,67.3,20,1
+volkswagen,Jetta,1.6,Diesel,2014,67.3,20,1
+volkswagen,Jetta,2.0,Diesel,2007,45.6,190,1
+volkswagen,Jetta,2.0,Diesel,2008,48.7,155,1
+volkswagen,Jetta,2.0,Diesel,2011,58.9,125,1
+volkswagen,Jetta,2.0,Diesel,2014,53.3,145,1
+volkswagen,Jetta,2.0,Diesel,2015,68.9,20,8
+volkswagen,Jetta,2.0,Diesel,2016,67.3,20,5
+volkswagen,Jetta,2.0,Diesel,2017,67.3,145,3
+volkswagen,Passat,1.4,Hybrid,2016,166.0,0,1
+volkswagen,Passat,1.4,Hybrid,2017,166.0,0,13
+volkswagen,Passat,1.4,Hybrid,2018,166.0,135,4
+volkswagen,Passat,1.4,Hybrid,2019,43.5,135,21
+volkswagen,Passat,1.4,Hybrid,2020,43.2,135,6
+volkswagen,Passat,1.4,Other,2019,41.5,135,1
+volkswagen,Passat,1.4,Petrol,2017,55.4,145,7
+volkswagen,Passat,1.4,Petrol,2018,55.4,145,11
+volkswagen,Passat,1.5,Other,2019,39.8,148,2
+volkswagen,Passat,1.5,Petrol,2018,41.5,145,5
+volkswagen,Passat,1.5,Petrol,2019,42.8,145,78
+volkswagen,Passat,1.5,Petrol,2020,43.2,145,6
+volkswagen,Passat,1.6,Diesel,2012,64.2,30,2
+volkswagen,Passat,1.6,Diesel,2013,65.7,30,1
+volkswagen,Passat,1.6,Diesel,2014,65.0,30,2
+volkswagen,Passat,1.6,Diesel,2015,69.8,20,54
+volkswagen,Passat,1.6,Diesel,2016,70.6,20,32
+volkswagen,Passat,1.6,Diesel,2017,70.6,145,8
+volkswagen,Passat,1.6,Diesel,2018,70.6,145,7
+volkswagen,Passat,1.6,Diesel,2019,49.6,145,9
+volkswagen,Passat,1.6,Diesel,2020,49.6,145,12
+volkswagen,Passat,1.8,Petrol,2018,48.7,145,1
+volkswagen,Passat,2.0,Diesel,2006,46.3,200,1
+volkswagen,Passat,2.0,Diesel,2009,48.8,180,2
+volkswagen,Passat,2.0,Diesel,2010,55.2,142,2
+volkswagen,Passat,2.0,Diesel,2011,60.8,78,4
+volkswagen,Passat,2.0,Diesel,2012,57.8,90,2
+volkswagen,Passat,2.0,Diesel,2013,61.4,30,9
+volkswagen,Passat,2.0,Diesel,2014,61.4,30,9
+volkswagen,Passat,2.0,Diesel,2015,67.3,20,62
+volkswagen,Passat,2.0,Diesel,2016,67.3,20,102
+volkswagen,Passat,2.0,Diesel,2017,67.3,145,71
+volkswagen,Passat,2.0,Diesel,2018,62.8,145,14
+volkswagen,Passat,2.0,Diesel,2019,51.4,145,103
+volkswagen,Passat,2.0,Diesel,2020,52.3,145,23
+volkswagen,Passat,2.0,Other,2019,49.6,150,1
+volkswagen,Passat,2.0,Petrol,2018,44.8,145,3
+volkswagen,Passat,2.0,Petrol,2019,35.8,145,17
+volkswagen,Passat,2.0,Petrol,2020,33.2,145,3
+volkswagen,Polo,1.0,Other,2019,48.7,145,4
+volkswagen,Polo,1.0,Other,2020,45.6,145,1
+volkswagen,Polo,1.0,Petrol,2014,60.1,20,24
+volkswagen,Polo,1.0,Petrol,2015,60.1,20,64
+volkswagen,Polo,1.0,Petrol,2016,60.1,20,190
+volkswagen,Polo,1.0,Petrol,2017,60.1,145,227
+volkswagen,Polo,1.0,Petrol,2018,62.8,145,198
+volkswagen,Polo,1.0,Petrol,2019,48.7,145,380
+volkswagen,Polo,1.0,Petrol,2020,48.7,145,118
+volkswagen,Polo,1.2,Diesel,2010,72.4,20,1
+volkswagen,Polo,1.2,Diesel,2011,72.4,20,2
+volkswagen,Polo,1.2,Diesel,2013,72.4,20,2
+volkswagen,Polo,1.2,Diesel,2014,72.4,20,2
+volkswagen,Polo,1.2,Other,2015,60.1,20,1
+volkswagen,Polo,1.2,Other,2016,60.1,20,1
+volkswagen,Polo,1.2,Other,2017,60.1,145,1
+volkswagen,Polo,1.2,Petrol,2005,47.1,162,2
+volkswagen,Polo,1.2,Petrol,2007,47.1,145,1
+volkswagen,Polo,1.2,Petrol,2008,48.7,135,1
+volkswagen,Polo,1.2,Petrol,2009,48.7,148,2
+volkswagen,Polo,1.2,Petrol,2010,51.4,125,7
+volkswagen,Polo,1.2,Petrol,2011,51.4,125,6
+volkswagen,Polo,1.2,Petrol,2012,51.4,125,7
+volkswagen,Polo,1.2,Petrol,2013,51.4,125,35
+volkswagen,Polo,1.2,Petrol,2014,60.1,20,52
+volkswagen,Polo,1.2,Petrol,2015,60.1,20,75
+volkswagen,Polo,1.2,Petrol,2016,60.1,20,333
+volkswagen,Polo,1.2,Petrol,2017,60.1,145,460
+volkswagen,Polo,1.2,Petrol,2018,60.1,145,3
+volkswagen,Polo,1.4,Diesel,2008,62.8,30,1
+volkswagen,Polo,1.4,Diesel,2009,66.9,15,2
+volkswagen,Polo,1.4,Diesel,2014,71.6,0,4
+volkswagen,Polo,1.4,Diesel,2015,83.1,0,11
+volkswagen,Polo,1.4,Diesel,2016,83.1,0,17
+volkswagen,Polo,1.4,Diesel,2017,74.3,145,23
+volkswagen,Polo,1.4,Petrol,2007,43.5,200,3
+volkswagen,Polo,1.4,Petrol,2008,43.5,165,3
+volkswagen,Polo,1.4,Petrol,2009,47.9,145,1
+volkswagen,Polo,1.4,Petrol,2010,47.9,145,3
+volkswagen,Polo,1.4,Petrol,2011,47.9,145,3
+volkswagen,Polo,1.4,Petrol,2012,47.9,145,7
+volkswagen,Polo,1.4,Petrol,2013,47.9,145,13
+volkswagen,Polo,1.4,Petrol,2014,47.9,145,16
+volkswagen,Polo,1.4,Petrol,2015,61.4,20,12
+volkswagen,Polo,1.4,Petrol,2016,61.4,20,36
+volkswagen,Polo,1.4,Petrol,2017,61.4,20,33
+volkswagen,Polo,1.6,Diesel,2010,67.3,20,1
+volkswagen,Polo,1.6,Diesel,2018,55.4,145,3
+volkswagen,Polo,1.6,Diesel,2019,57.7,145,28
+volkswagen,Polo,1.6,Diesel,2020,57.7,145,3
+volkswagen,Polo,1.8,Petrol,2006,35.8,305,1
+volkswagen,Polo,1.8,Petrol,2015,47.0,150,3
+volkswagen,Polo,1.8,Petrol,2016,47.0,145,27
+volkswagen,Polo,1.8,Petrol,2017,50.4,145,23
+volkswagen,Polo,1.8,Petrol,2018,47.0,150,1
+volkswagen,Polo,2.0,Other,2019,39.8,145,1
+volkswagen,Polo,2.0,Petrol,2018,47.9,145,8
+volkswagen,Polo,2.0,Petrol,2019,39.8,145,68
+volkswagen,Polo,2.0,Petrol,2020,39.8,145,3
+volkswagen,Scirocco,1.4,Petrol,2012,44.1,160,1
+volkswagen,Scirocco,1.4,Petrol,2013,44.1,160,2
+volkswagen,Scirocco,1.4,Petrol,2014,44.1,125,3
+volkswagen,Scirocco,1.4,Petrol,2015,52.3,125,3
+volkswagen,Scirocco,1.4,Petrol,2016,52.3,125,9
+volkswagen,Scirocco,1.4,Petrol,2017,52.3,150,6
+volkswagen,Scirocco,2.0,Diesel,2010,50.4,145,1
+volkswagen,Scirocco,2.0,Diesel,2011,60.2,78,2
+volkswagen,Scirocco,2.0,Diesel,2012,53.3,145,1
+volkswagen,Scirocco,2.0,Diesel,2013,62.8,30,1
+volkswagen,Scirocco,2.0,Diesel,2014,57.6,30,15
+volkswagen,Scirocco,2.0,Diesel,2015,55.4,30,35
+volkswagen,Scirocco,2.0,Diesel,2016,55.4,20,38
+volkswagen,Scirocco,2.0,Diesel,2017,57.6,145,31
+volkswagen,Scirocco,2.0,Diesel,2018,55.4,145,3
+volkswagen,Scirocco,2.0,Petrol,2008,37.2,260,1
+volkswagen,Scirocco,2.0,Petrol,2009,37.2,260,3
+volkswagen,Scirocco,2.0,Petrol,2011,37.2,235,2
+volkswagen,Scirocco,2.0,Petrol,2012,37.2,235,1
+volkswagen,Scirocco,2.0,Petrol,2015,37.2,160,3
+volkswagen,Scirocco,2.0,Petrol,2016,47.1,148,10
+volkswagen,Scirocco,2.0,Petrol,2017,44.1,145,16
+volkswagen,Scirocco,2.0,Petrol,2018,44.1,145,5
+volkswagen,Sharan,1.4,Other,2019,32.5,145,1
+volkswagen,Sharan,1.4,Petrol,2017,44.1,155,2
+volkswagen,Sharan,1.4,Petrol,2018,35.3,145,5
+volkswagen,Sharan,1.4,Petrol,2019,32.5,145,24
+volkswagen,Sharan,1.4,Petrol,2020,32.5,145,1
+volkswagen,Sharan,2.0,Diesel,2011,50.4,158,2
+volkswagen,Sharan,2.0,Diesel,2013,49.6,165,4
+volkswagen,Sharan,2.0,Diesel,2014,49.6,165,3
+volkswagen,Sharan,2.0,Diesel,2015,49.6,160,6
+volkswagen,Sharan,2.0,Diesel,2016,56.5,125,27
+volkswagen,Sharan,2.0,Diesel,2017,54.3,145,23
+volkswagen,Sharan,2.0,Diesel,2018,54.3,145,11
+volkswagen,Sharan,2.0,Diesel,2019,41.5,145,97
+volkswagen,Sharan,2.0,Diesel,2020,41.5,145,7
+volkswagen,Sharan,2.0,Other,2019,41.5,150,1
+volkswagen,Sharan,2.0,Petrol,2001,30.1,330,1
+volkswagen,Sharan,2.0,Petrol,2006,29.1,555,1
+volkswagen,Shuttle,2.0,Diesel,2014,40.4,260,1
+volkswagen,Shuttle,2.0,Diesel,2015,35.3,325,1
+volkswagen,Shuttle,2.0,Diesel,2016,47.1,200,1
+volkswagen,Shuttle,2.0,Diesel,2017,47.1,200,4
+volkswagen,Shuttle,2.0,Diesel,2018,47.1,145,20
+volkswagen,Shuttle,2.0,Diesel,2019,32.8,145,20
+volkswagen,Shuttle,2.0,Diesel,2020,37.4,148,2
+volkswagen,T-Cross,1.0,Petrol,2019,47.9,145,121
+volkswagen,T-Cross,1.0,Petrol,2020,47.9,145,46
+volkswagen,T-Cross,1.2,Diesel,2019,52.3,145,2
+volkswagen,T-Cross,1.6,Diesel,2019,52.3,145,46
+volkswagen,T-Cross,1.6,Diesel,2020,53.3,145,24
+volkswagen,T-Roc,1.0,Other,2020,44.1,145,1
+volkswagen,T-Roc,1.0,Petrol,2017,62.9,75,2
+volkswagen,T-Roc,1.0,Petrol,2018,55.4,145,55
+volkswagen,T-Roc,1.0,Petrol,2019,44.1,148,12
+volkswagen,T-Roc,1.0,Petrol,2020,44.1,145,7
+volkswagen,T-Roc,1.5,Other,2019,42.2,145,1
+volkswagen,T-Roc,1.5,Other,2020,42.2,145,1
+volkswagen,T-Roc,1.5,Petrol,2017,58.9,150,1
+volkswagen,T-Roc,1.5,Petrol,2018,53.3,145,79
+volkswagen,T-Roc,1.5,Petrol,2019,39.8,145,71
+volkswagen,T-Roc,1.5,Petrol,2020,42.2,145,51
+volkswagen,T-Roc,1.6,Diesel,2018,50.4,150,9
+volkswagen,T-Roc,1.6,Diesel,2019,50.4,145,78
+volkswagen,T-Roc,1.6,Diesel,2020,50.4,145,6
+volkswagen,T-Roc,1.6,Other,2019,50.4,145,1
+volkswagen,T-Roc,2.0,Diesel,2018,56.5,148,8
+volkswagen,T-Roc,2.0,Diesel,2019,50.4,145,96
+volkswagen,T-Roc,2.0,Diesel,2020,50.4,145,15
+volkswagen,T-Roc,2.0,Other,2019,49.6,145,3
+volkswagen,T-Roc,2.0,Petrol,2018,41.5,145,13
+volkswagen,T-Roc,2.0,Petrol,2019,32.5,145,39
+volkswagen,T-Roc,2.0,Petrol,2020,32.5,145,17
+volkswagen,Tiguan,1.4,Petrol,2011,42.2,205,1
+volkswagen,Tiguan,1.4,Petrol,2013,37.2,260,1
+volkswagen,Tiguan,1.4,Petrol,2014,42.2,200,2
+volkswagen,Tiguan,1.4,Petrol,2015,42.2,202,2
+volkswagen,Tiguan,1.4,Petrol,2016,48.7,150,7
+volkswagen,Tiguan,1.4,Petrol,2017,48.7,145,46
+volkswagen,Tiguan,1.4,Petrol,2018,46.3,145,71
+volkswagen,Tiguan,1.4,Petrol,2019,46.3,145,3
+volkswagen,Tiguan,1.5,Diesel,2019,37.2,145,4
+volkswagen,Tiguan,1.5,Diesel,2020,37.2,145,2
+volkswagen,Tiguan,1.5,Other,2019,37.7,145,1
+volkswagen,Tiguan,1.5,Petrol,2019,38.2,145,65
+volkswagen,Tiguan,1.5,Petrol,2020,38.2,145,11
+volkswagen,Tiguan,2.0,Diesel,2008,39.2,282,2
+volkswagen,Tiguan,2.0,Diesel,2009,41.7,250,2
+volkswagen,Tiguan,2.0,Diesel,2010,44.1,228,4
+volkswagen,Tiguan,2.0,Diesel,2012,48.2,180,4
+volkswagen,Tiguan,2.0,Diesel,2013,47.7,200,18
+volkswagen,Tiguan,2.0,Diesel,2014,47.7,200,33
+volkswagen,Tiguan,2.0,Diesel,2015,49.6,160,73
+volkswagen,Tiguan,2.0,Diesel,2016,53.3,150,149
+volkswagen,Tiguan,2.0,Diesel,2017,50.4,145,268
+volkswagen,Tiguan,2.0,Diesel,2018,50.4,145,113
+volkswagen,Tiguan,2.0,Diesel,2019,42.8,145,319
+volkswagen,Tiguan,2.0,Diesel,2020,45.6,145,64
+volkswagen,Tiguan,2.0,Other,2015,53.3,145,1
+volkswagen,Tiguan,2.0,Other,2016,49.6,165,1
+volkswagen,Tiguan,2.0,Other,2017,43.9,192,4
+volkswagen,Tiguan,2.0,Other,2019,31.4,145,7
+volkswagen,Tiguan,2.0,Petrol,2008,31.7,325,1
+volkswagen,Tiguan,2.0,Petrol,2011,33.0,302,2
+volkswagen,Tiguan,2.0,Petrol,2014,32.8,300,1
+volkswagen,Tiguan,2.0,Petrol,2015,32.8,300,2
+volkswagen,Tiguan,2.0,Petrol,2016,38.2,235,7
+volkswagen,Tiguan,2.0,Petrol,2017,38.2,145,34
+volkswagen,Tiguan,2.0,Petrol,2018,38.2,145,14
+volkswagen,Tiguan,2.0,Petrol,2019,31.0,145,32
+volkswagen,Tiguan,2.0,Petrol,2020,31.0,145,13
+volkswagen,Tiguan Allspace,1.4,Petrol,2018,43.5,145,2
+volkswagen,Tiguan Allspace,1.5,Petrol,2019,35.8,145,9
+volkswagen,Tiguan Allspace,1.5,Petrol,2020,35.8,145,1
+volkswagen,Tiguan Allspace,2.0,Diesel,2018,47.9,145,12
+volkswagen,Tiguan Allspace,2.0,Diesel,2019,39.2,145,46
+volkswagen,Tiguan Allspace,2.0,Diesel,2020,38.7,145,6
+volkswagen,Tiguan Allspace,2.0,Petrol,2019,30.7,145,4
+volkswagen,Tiguan Allspace,2.0,Petrol,2020,30.7,145,1
+volkswagen,Touareg,3.0,Diesel,2007,26.9,575,2
+volkswagen,Touareg,3.0,Diesel,2011,38.2,260,1
+volkswagen,Touareg,3.0,Diesel,2013,39.2,300,5
+volkswagen,Touareg,3.0,Diesel,2014,39.2,300,7
+volkswagen,Touareg,3.0,Diesel,2015,42.8,235,23
+volkswagen,Touareg,3.0,Diesel,2016,42.8,235,37
+volkswagen,Touareg,3.0,Diesel,2017,42.8,145,43
+volkswagen,Touareg,3.0,Diesel,2018,34.2,145,22
+volkswagen,Touareg,3.0,Diesel,2019,34.0,145,102
+volkswagen,Touareg,3.0,Diesel,2020,33.6,145,17
+volkswagen,Touareg,3.0,Other,2015,42.8,235,1
+volkswagen,Touareg,3.0,Other,2019,25.5,145,2
+volkswagen,Touareg,3.0,Petrol,2019,25.5,145,4
+volkswagen,Touareg,3.0,Petrol,2020,25.8,150,2
+volkswagen,Touran,1.0,Petrol,2019,40.9,145,8
+volkswagen,Touran,1.2,Petrol,2011,44.1,160,1
+volkswagen,Touran,1.2,Petrol,2016,52.3,125,1
+volkswagen,Touran,1.2,Petrol,2017,52.3,145,6
+volkswagen,Touran,1.2,Petrol,2018,52.3,145,1
+volkswagen,Touran,1.4,Petrol,2007,37.7,265,1
+volkswagen,Touran,1.4,Petrol,2016,49.6,145,3
+volkswagen,Touran,1.4,Petrol,2017,51.4,145,17
+volkswagen,Touran,1.4,Petrol,2018,49.6,145,5
+volkswagen,Touran,1.5,Other,2019,38.7,145,1
+volkswagen,Touran,1.5,Petrol,2018,39.8,145,1
+volkswagen,Touran,1.5,Petrol,2019,38.7,145,28
+volkswagen,Touran,1.5,Petrol,2020,38.7,148,2
+volkswagen,Touran,1.6,Diesel,2012,55.4,150,3
+volkswagen,Touran,1.6,Diesel,2013,58.4,135,6
+volkswagen,Touran,1.6,Diesel,2014,61.4,125,9
+volkswagen,Touran,1.6,Diesel,2015,61.4,78,6
+volkswagen,Touran,1.6,Diesel,2016,64.2,30,51
+volkswagen,Touran,1.6,Diesel,2017,61.4,30,34
+volkswagen,Touran,1.6,Diesel,2018,51.4,145,15
+volkswagen,Touran,1.6,Diesel,2019,51.4,145,15
+volkswagen,Touran,1.6,Petrol,2004,35.8,300,1
+volkswagen,Touran,1.6,Petrol,2008,34.5,305,1
+volkswagen,Touran,1.9,Diesel,2007,47.1,200,1
+volkswagen,Touran,2.0,Diesel,2006,46.3,205,1
+volkswagen,Touran,2.0,Diesel,2008,46.3,200,1
+volkswagen,Touran,2.0,Diesel,2010,46.3,205,3
+volkswagen,Touran,2.0,Diesel,2011,49.6,165,1
+volkswagen,Touran,2.0,Diesel,2013,58.9,125,1
+volkswagen,Touran,2.0,Diesel,2014,58.9,125,1
+volkswagen,Touran,2.0,Diesel,2015,58.9,125,1
+volkswagen,Touran,2.0,Diesel,2016,60.1,125,25
+volkswagen,Touran,2.0,Diesel,2017,60.1,145,12
+volkswagen,Touran,2.0,Diesel,2018,60.1,145,3
+volkswagen,Touran,2.0,Diesel,2019,47.9,145,12
+volkswagen,Touran,2.0,Diesel,2020,46.8,145,6
+volkswagen,Up,1.0,Other,2015,62.8,20,1
+volkswagen,Up,1.0,Other,2020,54.3,145,1
+volkswagen,Up,1.0,Petrol,2012,62.8,20,6
+volkswagen,Up,1.0,Petrol,2013,61.4,20,40
+volkswagen,Up,1.0,Petrol,2014,62.8,20,64
+volkswagen,Up,1.0,Petrol,2015,62.8,20,63
+volkswagen,Up,1.0,Petrol,2016,62.8,20,111
+volkswagen,Up,1.0,Petrol,2017,64.2,145,152
+volkswagen,Up,1.0,Petrol,2018,64.2,145,62
+volkswagen,Up,1.0,Petrol,2019,54.3,145,111
+volkswagen,Up,1.0,Petrol,2020,54.3,145,67
+audi,A1,1.0,Petrol,,67.3,145,294
+audi,A1,1.2,Petrol,,55.4,30,10
+audi,A1,1.4,Petrol,,56.5,30,447
+audi,A1,1.5,Petrol,,44.8,145,66
+audi,A1,1.6,Diesel,,76.3,0,164
+audi,A1,2.0,Diesel,,68.9,20,6
+audi,A1,2.0,Petrol,,40.9,150,68
+audi,A2,1.4,Diesel,,65.7,30,1
+audi,A3,1.0,Petrol,,60.1,145,79
+audi,A3,1.2,Petrol,,57.6,30,16
+audi,A3,1.4,Hybrid,,176.6,0,13
+audi,A3,1.4,Petrol,,58.9,30,268
+audi,A3,1.5,Petrol,,43.5,145,231
+audi,A3,1.6,Diesel,,68.9,145,382
+audi,A3,1.6,Petrol,,40.9,200,10
+audi,A3,1.8,Petrol,,43.5,160,25
+audi,A3,1.9,Diesel,,53.3,150,4
+audi,A3,2.0,Diesel,,65.7,30,300
+audi,A3,2.0,Petrol,,40.9,145,206
+audi,A3,2.5,Petrol,,34.9,300,3
+audi,A4,1.4,Petrol,,51.4,145,156
+audi,A4,1.8,Petrol,,44.6,180,8
+audi,A4,2.0,Diesel,,64.2,30,614
+audi,A4,2.0,Petrol,,39.2,145,234
+audi,A4,2.5,Diesel,,36.2,315,1
+audi,A4,3.0,Diesel,,40.9,145,75
+audi,A4,3.0,Petrol,,37.7,145,29
+audi,A4,3.2,Petrol,,30.7,325,1
+audi,A4,4.2,Petrol,,22.8,570,1
+audi,A5,1.4,Petrol,,52.3,145,5
+audi,A5,1.8,Petrol,,45.6,160,10
+audi,A5,2.0,Diesel,,55.4,145,386
+audi,A5,2.0,Petrol,,39.8,145,212
+audi,A5,2.7,Diesel,,42.2,235,1
+audi,A5,3.0,Diesel,,54.5,145,28
+audi,A5,3.0,Petrol,,36.7,235,31
+audi,A6,1.8,Petrol,,47.9,145,7
+audi,A6,2.0,Diesel,,58.9,145,463
+audi,A6,2.0,Petrol,,34.0,145,9
+audi,A6,2.5,Diesel,,35.8,308,2
+audi,A6,2.7,Diesel,,42.0,268,2
+audi,A6,3.0,Diesel,,47.1,145,111
+audi,A6,3.0,Petrol,,31.0,148,2
+audi,A6,4.0,Petrol,,30.1,325,7
+audi,A6,4.2,Petrol,,19.3,325,1
+audi,A7,2.0,Diesel,,47.1,145,9
+audi,A7,3.0,Diesel,,52.3,145,77
+audi,A7,3.0,Petrol,,39.8,150,3
+audi,A7,4.0,Petrol,,29.7,238,4
+audi,A8,3.0,Diesel,,47.9,145,84
+audi,A8,3.0,Petrol,,37.7,145,10
+audi,A8,4.0,Petrol,,29.7,325,1
+audi,A8,4.2,Diesel,,38.4,300,2
+audi,Q2,1.0,Petrol,,47.1,145,58
+audi,Q2,1.4,Petrol,,52.3,145,166
+audi,Q2,1.5,Petrol,,42.2,145,143
+audi,Q2,1.6,Diesel,,49.6,145,183
+audi,Q2,2.0,Diesel,,47.9,145,43
+audi,Q2,2.0,Petrol,,33.2,145,63
+audi,Q3,1.4,Petrol,,47.9,145,223
+audi,Q3,1.5,Petrol,,39.8,145,121
+audi,Q3,2.0,Diesel,,50.4,145,535
+audi,Q3,2.0,Petrol,,32.1,145,200
+audi,Q3,2.5,Petrol,,32.8,325,1
+audi,Q5,2.0,Diesel,,39.2,145,393
+audi,Q5,2.0,Hybrid,,117.7,135,10
+audi,Q5,2.0,Petrol,,33.2,145,136
+audi,Q5,3.0,Diesel,,42.2,235,112
+audi,Q5,3.0,Petrol,,34.0,145,34
+audi,Q7,3.0,Diesel,,33.2,145,251
+audi,Q7,4.0,Diesel,,39.2,145,58
+audi,Q7,4.1,Diesel,,28.5,555,2
+audi,Q8,3.0,Diesel,,33.6,145,50
+audi,Q8,4.0,Diesel,,30.7,150,5
+audi,R8,4.2,Petrol,,21.7,570,6
+audi,R8,5.2,Petrol,,21.5,145,20
+audi,RS3,2.5,Petrol,,34.0,150,30
+audi,RS4,2.9,Diesel,,33.6,150,1
+audi,RS4,2.9,Petrol,,29.1,145,18
+audi,RS4,4.2,Petrol,,26.4,555,5
+audi,RS5,2.9,Petrol,,30.1,145,20
+audi,RS5,4.2,Petrol,,26.9,555,3
+audi,RS6,4.0,Petrol,,29.4,325,32
+audi,RS7,4.0,Petrol,,28.8,555,1
+audi,S3,1.8,Petrol,,39.8,325,1
+audi,S3,2.0,Petrol,,40.9,200,17
+audi,S4,3.0,Diesel,,39.2,145,3
+audi,S4,3.0,Petrol,,35.8,150,1
+audi,S4,4.2,Petrol,,21.4,442,2
+audi,S5,3.0,Petrol,,34.9,300,3
+audi,S8,4.0,Petrol,,30.1,315,4
+audi,SQ5,3.0,Diesel,,41.5,260,7
+audi,SQ5,3.0,Petrol,,34.0,145,5
+audi,SQ7,4.0,Diesel,,39.2,145,7
+audi,TT,1.8,Petrol,,47.1,150,53
+audi,TT,2.0,Diesel,,62.8,30,60
+audi,TT,2.0,Petrol,,40.9,150,140
+audi,TT,2.5,Petrol,,30.7,145,17
+audi,TT,3.2,Petrol,,28.6,560,2
+bmw,1 Series,1.5,Diesel,,72.4,20,314
+bmw,1 Series,1.5,Petrol,,52.3,145,351
+bmw,1 Series,1.6,Diesel,,74.3,0,14
+bmw,1 Series,1.6,Petrol,,50.4,145,60
+bmw,1 Series,2.0,Diesel,,65.7,125,572
+bmw,1 Series,2.0,Petrol,,44.1,145,79
+bmw,1 Series,3.0,Petrol,,39.8,200,190
+bmw,2 Series,1.5,Diesel,,72.4,20,57
+bmw,2 Series,1.5,Hybrid,,141.2,135,30
+bmw,2 Series,1.5,Other,,141.2,0,3
+bmw,2 Series,1.5,Petrol,,50.4,145,269
+bmw,2 Series,2.0,Diesel,,62.8,145,376
+bmw,2 Series,2.0,Petrol,,47.9,145,138
+bmw,2 Series,3.0,Petrol,,38.2,200,68
+bmw,3 Series,1.5,Petrol,,52.3,135,34
+bmw,3 Series,1.6,Petrol,,47.9,145,7
+bmw,3 Series,2.0,Diesel,,61.4,145,1079
+bmw,3 Series,2.0,Hybrid,,134.5,0,66
+bmw,3 Series,2.0,Other,,134.5,0,18
+bmw,3 Series,2.0,Petrol,,44.8,145,355
+bmw,3 Series,2.2,Petrol,,29.4,432,2
+bmw,3 Series,2.5,Petrol,,29.6,322,4
+bmw,3 Series,2.8,Petrol,,31.0,245,1
+bmw,3 Series,3.0,Diesel,,51.4,145,333
+bmw,3 Series,3.0,Hybrid,,47.9,135,1
+bmw,3 Series,3.0,Petrol,,34.9,148,54
+bmw,4 Series,2.0,Diesel,,65.7,145,402
+bmw,4 Series,2.0,Petrol,,46.3,145,194
+bmw,4 Series,3.0,Diesel,,51.4,145,146
+bmw,4 Series,3.0,Petrol,,41.5,145,52
+bmw,5 Series,2.0,Diesel,,62.8,125,478
+bmw,5 Series,2.0,Hybrid,,156.9,140,71
+bmw,5 Series,2.0,Other,,156.9,135,1
+bmw,5 Series,2.0,Petrol,,50.4,145,100
+bmw,5 Series,2.2,Petrol,,28.5,325,1
+bmw,5 Series,2.5,Diesel,,35.8,330,1
+bmw,5 Series,2.5,Petrol,,37.7,260,1
+bmw,5 Series,3.0,Diesel,,53.3,145,154
+bmw,5 Series,3.0,Petrol,,39.2,145,22
+bmw,5 Series,3.5,Petrol,,23.7,325,1
+bmw,5 Series,4.4,Petrol,,28.5,555,3
+bmw,6 Series,2.0,Diesel,,42.2,145,7
+bmw,6 Series,2.0,Petrol,,42.8,145,6
+bmw,6 Series,3.0,Diesel,,49.6,160,59
+bmw,6 Series,3.0,Petrol,,36.2,260,7
+bmw,6 Series,4.4,Petrol,,31.0,305,5
+bmw,7 Series,2.0,Hybrid,,120.7,68,2
+bmw,7 Series,2.5,Diesel,,34.4,325,1
+bmw,7 Series,3.0,Diesel,,44.8,145,62
+bmw,7 Series,3.0,Petrol,,34.5,145,10
+bmw,7 Series,4.4,Petrol,,35.3,300,7
+bmw,7 Series,6.6,Petrol,,22.1,148,2
+bmw,8 Series,3.0,Diesel,,39.8,145,16
+bmw,8 Series,3.0,Petrol,,33.2,145,13
+bmw,8 Series,4.4,Petrol,,26.7,145,6
+bmw,M2,3.0,Petrol,,29.1,145,17
+bmw,M3,3.0,Petrol,,34.0,300,13
+bmw,M3,3.2,Petrol,,23.3,325,5
+bmw,M3,4.0,Petrol,,22.8,570,4
+bmw,M4,3.0,Petrol,,34.0,145,101
+bmw,M5,4.4,Petrol,,25.5,145,20
+bmw,M6,4.4,Petrol,,28.5,555,6
+bmw,X1,1.5,Petrol,,46.3,145,61
+bmw,X1,2.0,Diesel,,57.6,145,504
+bmw,X1,2.0,Petrol,,44.8,150,80
+bmw,X2,1.5,Petrol,,42.2,145,10
+bmw,X2,2.0,Diesel,,58.9,145,112
+bmw,X2,2.0,Petrol,,38.7,145,89
+bmw,X3,2.0,Diesel,,54.3,145,297
+bmw,X3,2.0,Petrol,,30.4,145,33
+bmw,X3,2.5,Petrol,,23.7,330,1
+bmw,X3,3.0,Diesel,,47.9,200,67
+bmw,X3,3.0,Petrol,,24.8,145,27
+bmw,X4,2.0,Diesel,,52.3,145,67
+bmw,X4,3.0,Diesel,,40.9,145,56
+bmw,X4,3.0,Petrol,,26.9,145,18
+bmw,X5,2.0,Diesel,,50.4,160,15
+bmw,X5,2.0,Hybrid,,85.6,0,14
+bmw,X5,2.0,Other,,85.6,130,1
+bmw,X5,3.0,Diesel,,37.7,145,297
+bmw,X5,3.0,Hybrid,,188.3,135,4
+bmw,X5,3.0,Petrol,,27.2,145,13
+bmw,X5,4.4,Petrol,,25.4,150,13
+bmw,X6,3.0,Diesel,,39.6,145,72
+bmw,X6,3.0,Petrol,,26.4,145,11
+bmw,X6,4.4,Petrol,,25.4,358,4
+bmw,X7,3.0,Diesel,,33.6,145,39
+bmw,X7,3.0,Petrol,,24.8,145,4
+bmw,Z3,1.9,Petrol,,35.3,270,5
+bmw,Z3,2.2,Petrol,,30.0,325,2
+bmw,Z4,2.0,Petrol,,38.7,145,73
+bmw,Z4,2.2,Petrol,,32.1,325,1
+bmw,Z4,2.5,Petrol,,33.2,305,3
+bmw,Z4,3.0,Petrol,,33.2,150,14
+bmw,i3,0.0,Hybrid,,470.8,0,29
+bmw,i3,0.6,Other,,470.8,0,6
+bmw,i8,1.5,Hybrid,,134.5,135,12
+bmw,i8,1.5,Other,,134.5,0,1
+ford,B-MAX,1.0,Petrol,,55.4,30,116
+ford,B-MAX,1.4,Petrol,,47.1,145,39
+ford,B-MAX,1.5,Diesel,,74.4,0,44
+ford,B-MAX,1.6,Diesel,,70.6,20,19
+ford,B-MAX,1.6,Petrol,,44.1,160,69
+ford,C-MAX,1.0,Petrol,,55.4,30,120
+ford,C-MAX,1.5,Diesel,,68.9,20,184
+ford,C-MAX,1.5,Petrol,,36.7,145,6
+ford,C-MAX,1.6,Diesel,,61.4,30,36
+ford,C-MAX,1.6,Petrol,,44.1,160,43
+ford,C-MAX,1.8,Diesel,,52.3,160,1
+ford,C-MAX,1.8,Petrol,,39.8,235,8
+ford,C-MAX,2.0,Diesel,,56.5,125,25
+ford,C-MAX,2.0,Petrol,,38.7,240,1
+ford,EcoSport,1.0,Petrol,,53.3,145,688
+ford,EcoSport,1.5,Diesel,,64.2,145,121
+ford,EcoSport,1.5,Petrol,,44.8,160,97
+ford,Edge,2.0,Diesel,,47.9,150,159
+ford,Escort,1.8,Petrol,,34.4,265,1
+ford,Fiesta,1.0,Petrol,,65.7,145,3406
+ford,Fiesta,1.1,Petrol,,64.2,145,442
+ford,Fiesta,1.2,Petrol,,54.3,125,746
+ford,Fiesta,1.3,Petrol,,54.3,150,3
+ford,Fiesta,1.4,Diesel,,68.9,20,14
+ford,Fiesta,1.4,Petrol,,48.7,150,33
+ford,Fiesta,1.5,Diesel,,78.5,0,263
+ford,Fiesta,1.5,Petrol,,40.3,145,62
+ford,Fiesta,1.6,Diesel,,78.5,0,30
+ford,Fiesta,1.6,Petrol,,47.9,145,218
+ford,Focus,1.0,Petrol,,60.1,145,1720
+ford,Focus,1.5,Diesel,,74.3,145,844
+ford,Focus,1.5,Petrol,,50.4,145,147
+ford,Focus,1.6,Diesel,,67.3,20,129
+ford,Focus,1.6,Petrol,,44.8,160,121
+ford,Focus,1.8,Diesel,,54.3,145,5
+ford,Focus,1.8,Petrol,,40.4,235,3
+ford,Focus,2.0,Diesel,,67.3,145,290
+ford,Focus,2.0,Petrol,,41.5,145,309
+ford,Focus,2.3,Petrol,,34.5,145,52
+ford,Focus,2.5,Petrol,,28.4,325,4
+ford,Fusion,1.4,Diesel,,62.8,30,2
+ford,Fusion,1.4,Petrol,,43.5,200,3
+ford,Fusion,1.6,Petrol,,42.8,200,3
+ford,Galaxy,1.5,Petrol,,43.5,160,3
+ford,Galaxy,1.6,Diesel,,52.3,150,2
+ford,Galaxy,1.6,Petrol,,39.2,235,2
+ford,Galaxy,1.8,Diesel,,44.8,210,4
+ford,Galaxy,2.0,Diesel,,55.4,145,162
+ford,Galaxy,2.0,Petrol,,35.3,280,2
+ford,Galaxy,2.2,Diesel,,41.5,260,1
+ford,Galaxy,2.3,Petrol,,28.0,305,1
+ford,Grand C-MAX,1.0,Petrol,,54.3,30,55
+ford,Grand C-MAX,1.5,Diesel,,64.2,30,105
+ford,Grand C-MAX,1.6,Diesel,,60.1,125,14
+ford,Grand C-MAX,1.6,Petrol,,40.9,200,4
+ford,Grand C-MAX,2.0,Diesel,,56.5,135,20
+ford,Grand Tourneo Connect,1.5,Diesel,,61.4,145,35
+ford,Grand Tourneo Connect,1.6,Diesel,,58.9,125,4
+ford,KA,1.2,Diesel,,68.1,25,2
+ford,KA,1.2,Petrol,,57.7,30,146
+ford,KA,1.3,Petrol,,44.6,178,6
+ford,Ka+,1.2,Petrol,,57.7,145,432
+ford,Ka+,1.5,Diesel,,56.5,145,1
+ford,Kuga,1.5,Diesel,,64.2,145,317
+ford,Kuga,1.5,Petrol,,38.2,145,357
+ford,Kuga,1.6,Petrol,,36.7,260,14
+ford,Kuga,2.0,Diesel,,54.3,145,1081
+ford,Kuga,2.5,Hybrid,,201.8,135,5
+ford,Kuga,2.5,Petrol,,28.0,555,2
+ford,Mondeo,1.5,Diesel,,78.5,0,42
+ford,Mondeo,1.5,Petrol,,48.3,145,40
+ford,Mondeo,1.6,Diesel,,65.7,20,7
+ford,Mondeo,1.6,Petrol,,44.1,165,3
+ford,Mondeo,1.8,Diesel,,48.7,200,3
+ford,Mondeo,1.8,Petrol,,36.2,260,3
+ford,Mondeo,2.0,Diesel,,64.2,125,272
+ford,Mondeo,2.0,Hybrid,,56.5,135,13
+ford,Mondeo,2.0,Other,,67.3,0,1
+ford,Mondeo,2.0,Petrol,,38.2,240,23
+ford,Mondeo,2.2,Diesel,,46.7,200,4
+ford,Mondeo,2.3,Petrol,,30.4,325,1
+ford,Mondeo,5.0,Petrol,,38.2,235,1
+ford,Mustang,2.3,Petrol,,30.7,145,8
+ford,Mustang,5.0,Petrol,,22.1,145,37
+ford,Puma,1.0,Petrol,,50.4,145,55
+ford,Puma,1.6,Petrol,,38.7,220,1
+ford,Puma,1.7,Petrol,,38.2,230,1
+ford,Ranger,3.2,Diesel,,28.3,240,1
+ford,S-MAX,1.5,Diesel,,56.5,125,1
+ford,S-MAX,1.5,Petrol,,43.5,148,16
+ford,S-MAX,1.6,Diesel,,54.3,145,7
+ford,S-MAX,1.8,Diesel,,45.6,200,2
+ford,S-MAX,2.0,Diesel,,54.3,145,184
+ford,S-MAX,2.0,Petrol,,35.8,260,12
+ford,S-MAX,2.2,Diesel,,39.8,300,4
+ford,S-MAX,2.3,Petrol,,29.1,555,1
+ford,Streetka,1.6,Petrol,,35.3,270,1
+ford,Tourneo Connect,1.0,Petrol,,50.4,125,1
+ford,Tourneo Connect,1.5,Diesel,,61.4,145,26
+ford,Tourneo Connect,1.6,Diesel,,57.7,125,2
+ford,Tourneo Custom,2.0,Diesel,,35.3,145,48
+ford,Tourneo Custom,2.2,Diesel,,42.8,235,2
+hyundai,Amica,1.1,Petrol,,46.3,160,1
+hyundai,Getz,1.1,Petrol,,51.4,125,3
+hyundai,Getz,1.3,Petrol,,37.2,260,1
+hyundai,I10,1.0,Petrol,,60.1,145,462
+hyundai,I10,1.1,Petrol,,56.5,30,1
+hyundai,I10,1.2,Petrol,,57.6,145,365
+hyundai,I20,1.0,Petrol,,58.9,145,65
+hyundai,I20,1.1,Diesel,,74.3,0,1
+hyundai,I20,1.2,Petrol,,55.4,145,281
+hyundai,I20,1.4,Diesel,,68.9,20,9
+hyundai,I20,1.4,Petrol,,45.6,145,34
+hyundai,I30,1.0,Petrol,,56.5,145,71
+hyundai,I30,1.4,Petrol,,48.7,145,114
+hyundai,I30,1.6,Diesel,,74.3,20,186
+hyundai,I30,1.6,Petrol,,41.5,200,18
+hyundai,I30,2.0,Petrol,,34.0,145,43
+hyundai,I30,2.2,Petrol,,48.7,145,1
+hyundai,I40,1.6,Diesel,,53.3,145,11
+hyundai,I40,1.6,Petrol,,40.5,178,2
+hyundai,I40,1.7,Diesel,,65.7,30,80
+hyundai,I800,2.5,Diesel,,31.7,145,98
+hyundai,IX20,1.4,Petrol,,50.4,125,92
+hyundai,IX20,1.6,Diesel,,64.2,30,16
+hyundai,IX20,1.6,Petrol,,43.5,160,48
+hyundai,IX35,1.6,Petrol,,41.5,200,7
+hyundai,IX35,1.7,Diesel,,53.3,145,60
+hyundai,IX35,2.0,Diesel,,47.9,200,23
+hyundai,Ioniq,1.6,Hybrid,,78.5,135,218
+hyundai,Ioniq,1.6,Other,,78.5,140,1
+hyundai,Ioniq,1.6,Petrol,,78.5,135,1
+hyundai,Kona,1.0,Petrol,,44.1,145,232
+hyundai,Kona,1.6,Diesel,,52.3,145,1
+hyundai,Kona,1.6,Hybrid,,52.3,135,15
+hyundai,Kona,1.6,Petrol,,37.7,145,28
+hyundai,Santa Fe,2.2,Diesel,,42.2,145,193
+hyundai,Santa Fe,2.4,Petrol,,29.6,440,2
+hyundai,Terracan,2.9,Diesel,,32.8,325,2
+hyundai,Tucson,1.6,Diesel,,47.1,145,36
+hyundai,Tucson,1.6,Hybrid,,50.4,145,33
+hyundai,Tucson,1.6,Petrol,,36.2,145,390
+hyundai,Tucson,1.7,Diesel,,61.7,30,448
+hyundai,Tucson,2.0,Diesel,,47.9,145,108
+hyundai,Tucson,2.0,Hybrid,,40.4,148,2
+hyundai,Tucson,2.0,Petrol,,35.3,300,1
+hyundai,Veloster,1.6,Petrol,,43.5,160,3
+mercedes,180,1.5,Diesel,,72.4,20,1
+mercedes,200,2.2,Diesel,,64.2,145,1
+mercedes,220,2.0,Diesel,,61.4,145,1
+mercedes,A Class,1.3,Diesel,,65.7,145,1
+mercedes,A Class,1.3,Petrol,,53.3,145,357
+mercedes,A Class,1.4,Petrol,,40.0,235,1
+mercedes,A Class,1.5,Diesel,,68.9,145,773
+mercedes,A Class,1.5,Petrol,,42.8,200,3
+mercedes,A Class,1.6,Petrol,,51.4,145,218
+mercedes,A Class,1.7,Petrol,,42.8,240,1
+mercedes,A Class,1.8,Diesel,,64.2,30,33
+mercedes,A Class,2.0,Diesel,,56.5,145,98
+mercedes,A Class,2.0,Petrol,,40.9,145,129
+mercedes,A Class,2.1,Diesel,,67.3,30,313
+mercedes,A Class,4.0,Petrol,,24.8,145,27
+mercedes,B Class,1.3,Petrol,,45.6,145,114
+mercedes,B Class,1.5,Diesel,,68.9,30,99
+mercedes,B Class,1.5,Petrol,,40.9,240,3
+mercedes,B Class,1.6,Petrol,,49.6,145,28
+mercedes,B Class,1.8,Diesel,,61.4,30,21
+mercedes,B Class,2.0,Diesel,,55.4,145,120
+mercedes,B Class,2.0,Petrol,,37.7,145,5
+mercedes,B Class,2.1,Diesel,,68.9,145,67
+mercedes,B Class,2.2,Diesel,,67.3,145,1
+mercedes,C Class,1.5,Diesel,,50.4,145,1
+mercedes,C Class,1.5,Petrol,,46.3,145,444
+mercedes,C Class,1.6,Diesel,,64.2,145,149
+mercedes,C Class,1.6,Petrol,,44.8,148,54
+mercedes,C Class,1.8,Petrol,,34.5,300,13
+mercedes,C Class,2.0,Diesel,,61.4,145,616
+mercedes,C Class,2.0,Hybrid,,134.5,0,73
+mercedes,C Class,2.0,Other,,134.5,0,5
+mercedes,C Class,2.0,Petrol,,47.1,145,329
+mercedes,C Class,2.1,Diesel,,64.2,30,985
+mercedes,C Class,2.1,Hybrid,,76.4,0,32
+mercedes,C Class,2.2,Diesel,,48.4,205,2
+mercedes,C Class,2.2,Hybrid,,76.4,0,1
+mercedes,C Class,2.5,Petrol,,28.8,555,1
+mercedes,C Class,2.7,Diesel,,39.8,305,1
+mercedes,C Class,3.0,Diesel,,40.2,282,2
+mercedes,C Class,3.0,Petrol,,30.4,145,133
+mercedes,C Class,3.5,Petrol,,28.2,565,1
+mercedes,C Class,4.0,Petrol,,31.7,145,66
+mercedes,C Class,6.2,Petrol,,23.5,570,8
+mercedes,CL Class,1.3,Diesel,,50.4,145,1
+mercedes,CL Class,1.3,Petrol,,44.8,145,31
+mercedes,CL Class,1.6,Petrol,,51.4,125,67
+mercedes,CL Class,1.8,Diesel,,64.2,30,5
+mercedes,CL Class,2.0,Diesel,,55.4,145,6
+mercedes,CL Class,2.0,Petrol,,39.8,145,67
+mercedes,CL Class,2.1,Diesel,,67.3,20,189
+mercedes,CL Class,2.2,Diesel,,51.4,145,45
+mercedes,CL Class,4.7,Petrol,,29.4,555,1
+mercedes,CL Class,5.4,Petrol,,21.1,325,1
+mercedes,CL Class,6.2,Petrol,,19.0,570,1
+mercedes,CLA Class,1.3,Petrol,,44.4,145,8
+mercedes,CLA Class,1.6,Petrol,,51.8,145,10
+mercedes,CLA Class,1.8,Diesel,,64.2,30,1
+mercedes,CLA Class,2.0,Diesel,,55.4,145,2
+mercedes,CLA Class,2.0,Petrol,,40.9,175,12
+mercedes,CLA Class,2.1,Diesel,,67.3,30,34
+mercedes,CLC Class,1.6,Petrol,,35.8,302,2
+mercedes,CLK,1.8,Petrol,,31.7,325,1
+mercedes,CLK,2.1,Diesel,,43.5,260,1
+mercedes,CLK,2.7,Diesel,,39.2,260,3
+mercedes,CLK,4.3,Petrol,,17.8,330,1
+mercedes,CLK,5.0,Petrol,,24.6,325,1
+mercedes,CLS Class,2.0,Diesel,,45.6,145,8
+mercedes,CLS Class,2.0,Petrol,,31.4,145,2
+mercedes,CLS Class,2.1,Diesel,,57.7,145,54
+mercedes,CLS Class,2.9,Diesel,,48.7,145,57
+mercedes,CLS Class,3.0,Diesel,,51.4,165,63
+mercedes,CLS Class,3.0,Petrol,,34.4,145,4
+mercedes,CLS Class,3.5,Petrol,,39.2,192,2
+mercedes,CLS Class,5.5,Petrol,,28.5,555,1
+mercedes,E Class,1.8,Petrol,,33.9,312,4
+mercedes,E Class,2.0,Diesel,,66.5,145,876
+mercedes,E Class,2.0,Hybrid,,188.3,135,23
+mercedes,E Class,2.0,Petrol,,39.8,145,50
+mercedes,E Class,2.1,Diesel,,57.7,125,232
+mercedes,E Class,2.1,Hybrid,,65.8,15,2
+mercedes,E Class,2.2,Diesel,,57.7,125,4
+mercedes,E Class,2.9,Diesel,,47.1,145,7
+mercedes,E Class,3.0,Diesel,,48.7,145,266
+mercedes,E Class,3.0,Petrol,,32.1,145,75
+mercedes,E Class,3.5,Petrol,,37.7,235,2
+mercedes,E Class,4.0,Petrol,,30.1,145,14
+mercedes,E Class,5.5,Petrol,,28.8,555,3
+mercedes,E Class,6.2,Petrol,,19.8,570,1
+mercedes,G Class,3.0,Diesel,,25.2,570,5
+mercedes,G Class,4.0,Petrol,,21.4,148,8
+mercedes,G Class,5.5,Petrol,,20.5,358,2
+mercedes,GL Class,1.6,Petrol,,49.6,145,10
+mercedes,GL Class,2.0,Petrol,,42.8,200,3
+mercedes,GL Class,2.1,Diesel,,56.5,125,60
+mercedes,GL Class,3.0,Diesel,,36.2,325,21
+mercedes,GLA Class,1.6,Petrol,,40.9,145,129
+mercedes,GLA Class,2.0,Diesel,,49.6,145,1
+mercedes,GLA Class,2.0,Petrol,,42.8,200,36
+mercedes,GLA Class,2.1,Diesel,,56.5,125,490
+mercedes,GLA Class,2.2,Diesel,,56.5,145,2
+mercedes,GLB Class,2.0,Diesel,,46.3,145,15
+mercedes,GLC Class,2.0,Diesel,,40.9,145,178
+mercedes,GLC Class,2.0,Petrol,,33.2,145,53
+mercedes,GLC Class,2.1,Diesel,,56.5,145,426
+mercedes,GLC Class,3.0,Diesel,,47.9,150,14
+mercedes,GLC Class,3.0,Petrol,,34.0,145,45
+mercedes,GLC Class,4.0,Petrol,,26.4,145,29
+mercedes,GLE Class,2.0,Diesel,,36.7,145,46
+mercedes,GLE Class,2.1,Diesel,,47.9,200,85
+mercedes,GLE Class,2.9,Diesel,,32.6,145,20
+mercedes,GLE Class,3.0,Diesel,,39.2,145,165
+mercedes,GLE Class,3.0,Hybrid,,76.4,135,3
+mercedes,GLE Class,3.0,Other,,76.4,0,1
+mercedes,GLE Class,3.0,Petrol,,30.1,145,32
+mercedes,GLE Class,5.5,Petrol,,23.9,145,10
+mercedes,GLS Class,2.9,Diesel,,30.4,150,1
+mercedes,GLS Class,3.0,Diesel,,37.2,145,55
+mercedes,GLS Class,5.5,Petrol,,23.0,150,3
+mercedes,M Class,2.1,Diesel,,44.8,200,29
+mercedes,M Class,2.7,Diesel,,29.7,325,1
+mercedes,M Class,3.0,Diesel,,39.2,300,30
+mercedes,M Class,3.7,Petrol,,20.0,330,1
+mercedes,M Class,5.5,Petrol,,23.9,575,2
+mercedes,R Class,3.0,Diesel,,31.8,445,2
+mercedes,S Class,2.1,Hybrid,,62.8,20,2
+mercedes,S Class,2.9,Diesel,,52.3,145,9
+mercedes,S Class,3.0,Diesel,,50.4,145,95
+mercedes,S Class,3.0,Hybrid,,100.9,135,4
+mercedes,S Class,3.0,Petrol,,40.9,145,9
+mercedes,S Class,3.2,Diesel,,36.7,325,3
+mercedes,S Class,3.2,Petrol,,24.6,145,1
+mercedes,S Class,3.5,Hybrid,,43.6,190,2
+mercedes,S Class,3.5,Petrol,,36.7,265,1
+mercedes,S Class,4.0,Petrol,,34.0,145,17
+mercedes,S Class,4.7,Petrol,,32.1,300,7
+mercedes,S Class,5.5,Petrol,,28.0,555,3
+mercedes,S Class,6.0,Petrol,,23.3,265,1
+mercedes,S Class,6.2,Petrol,,19.5,570,1
+mercedes,SL CLASS,1.6,Petrol,,48.7,145,7
+mercedes,SL CLASS,2.0,Petrol,,47.1,145,66
+mercedes,SL CLASS,2.1,Diesel,,70.6,30,61
+mercedes,SL CLASS,3.0,Petrol,,36.7,145,42
+mercedes,SL CLASS,3.2,Petrol,,28.2,255,2
+mercedes,SL CLASS,3.5,Petrol,,29.1,555,5
+mercedes,SL CLASS,3.7,Petrol,,24.1,325,1
+mercedes,SL CLASS,4.7,Petrol,,31.4,145,13
+mercedes,SL CLASS,5.0,Petrol,,22.2,325,4
+mercedes,SL CLASS,5.5,Petrol,,28.0,145,13
+mercedes,SL CLASS,6.2,Petrol,,21.4,570,1
+mercedes,SLK,1.8,Petrol,,38.8,242,12
+mercedes,SLK,2.0,Diesel,,56.5,145,24
+mercedes,SLK,2.0,Petrol,,43.5,200,9
+mercedes,SLK,2.1,Diesel,,56.5,145,16
+mercedes,SLK,2.3,Petrol,,30.0,325,8
+mercedes,SLK,3.0,Diesel,,56.5,150,1
+mercedes,SLK,3.0,Petrol,,29.1,448,2
+mercedes,SLK,3.2,Petrol,,27.2,325,5
+mercedes,SLK,3.5,Petrol,,28.0,442,4
+mercedes,V Class,2.0,Diesel,,36.7,145,41
+mercedes,V Class,2.1,Diesel,,46.3,145,81
+mercedes,V Class,2.2,Diesel,,45.6,145,33
+mercedes,X-CLASS,2.3,Diesel,,35.8,260,42
+mercedes,X-CLASS,3.0,Diesel,,31.4,260,14
+skoda,Citigo,1.0,Petrol,,64.2,20,377
+skoda,Fabia,1.0,Other,,64.2,145,1
+skoda,Fabia,1.0,Petrol,,60.1,145,804
+skoda,Fabia,1.2,Diesel,,83.1,0,1
+skoda,Fabia,1.2,Other,,60.1,82,2
+skoda,Fabia,1.2,Petrol,,60.1,20,392
+skoda,Fabia,1.4,Diesel,,78.5,0,41
+skoda,Fabia,1.4,Petrol,,42.8,200,2
+skoda,Fabia,1.6,Diesel,,67.3,20,9
+skoda,Fabia,1.9,Diesel,,61.4,30,1
+skoda,Kamiq,1.0,Other,,45.6,145,2
+skoda,Kamiq,1.0,Petrol,,47.9,145,48
+skoda,Kamiq,1.5,Other,,43.5,145,1
+skoda,Kamiq,1.5,Petrol,,44.1,145,47
+skoda,Kamiq,1.6,Diesel,,52.3,145,6
+skoda,Karoq,1.0,Petrol,,52.3,145,59
+skoda,Karoq,1.5,Petrol,,50.4,145,105
+skoda,Karoq,1.6,Diesel,,62.8,145,63
+skoda,Karoq,2.0,Diesel,,42.8,145,64
+skoda,Karoq,2.0,Petrol,,33.2,145,6
+skoda,Kodiaq,1.4,Petrol,,44.8,145,74
+skoda,Kodiaq,1.5,Petrol,,34.0,145,57
+skoda,Kodiaq,2.0,Diesel,,44.8,145,201
+skoda,Kodiaq,2.0,Petrol,,31.7,145,48
+skoda,Octavia,1.0,Petrol,,58.9,145,116
+skoda,Octavia,1.2,Petrol,,57.7,30,6
+skoda,Octavia,1.4,Petrol,,55.4,30,143
+skoda,Octavia,1.5,Petrol,,55.4,145,170
+skoda,Octavia,1.6,Diesel,,70.6,145,323
+skoda,Octavia,1.8,Petrol,,50.4,125,1
+skoda,Octavia,1.9,Diesel,,53.8,135,4
+skoda,Octavia,2.0,Diesel,,62.8,145,325
+skoda,Octavia,2.0,Petrol,,42.8,145,85
+skoda,Rapid,1.0,Petrol,,61.4,145,32
+skoda,Rapid,1.2,Petrol,,57.7,30,46
+skoda,Rapid,1.4,Diesel,,76.4,0,8
+skoda,Rapid,1.4,Petrol,,48.7,145,6
+skoda,Rapid,1.6,Diesel,,67.3,30,26
+skoda,Roomster,1.2,Petrol,,49.6,145,9
+skoda,Roomster,1.6,Diesel,,60.1,125,4
+skoda,Roomster,1.6,Petrol,,39.8,230,1
+skoda,Scala,1.0,Petrol,,49.6,145,90
+skoda,Scala,1.5,Petrol,,45.6,145,38
+skoda,Scala,1.6,Diesel,,57.7,145,31
+skoda,Superb,1.4,Hybrid,,188.3,135,15
+skoda,Superb,1.4,Petrol,,54.3,135,46
+skoda,Superb,1.5,Petrol,,36.7,145,87
+skoda,Superb,1.6,Diesel,,67.3,145,50
+skoda,Superb,1.8,Petrol,,38.7,240,1
+skoda,Superb,2.0,Diesel,,62.8,145,334
+skoda,Superb,2.0,Petrol,,38.2,145,112
+skoda,Superb,2.5,Diesel,,35.8,325,1
+skoda,Yeti,1.2,Other,,51.4,145,1
+skoda,Yeti,1.2,Petrol,,51.4,125,69
+skoda,Yeti,1.4,Petrol,,41.5,205,1
+skoda,Yeti,1.6,Diesel,,61.4,30,4
+skoda,Yeti,2.0,Diesel,,51.4,160,33
+skoda,Yeti Outdoor,1.2,Petrol,,51.4,125,234
+skoda,Yeti Outdoor,1.4,Petrol,,44.8,160,4
+skoda,Yeti Outdoor,2.0,Diesel,,55.4,145,106
+toyota,Auris,1.2,Petrol,,58.9,125,93
+toyota,Auris,1.3,Petrol,,51.4,125,9
+toyota,Auris,1.4,Diesel,,74.3,0,15
+toyota,Auris,1.6,Diesel,,67.3,20,20
+toyota,Auris,1.6,Petrol,,46.3,148,32
+toyota,Auris,1.8,Hybrid,,72.4,0,414
+toyota,Auris,1.8,Other,,76.4,0,1
+toyota,Auris,1.8,Petrol,,72.4,0,6
+toyota,Avensis,1.6,Diesel,,67.3,20,31
+toyota,Avensis,1.8,Petrol,,46.3,145,33
+toyota,Avensis,2.0,Diesel,,61.4,30,27
+toyota,Avensis,2.0,Petrol,,30.7,325,1
+toyota,Avensis,2.2,Diesel,,43.4,238,4
+toyota,Aygo,1.0,Other,,67.0,145,46
+toyota,Aygo,1.0,Petrol,,68.9,145,1494
+toyota,C-HR,1.2,Petrol,,47.1,145,95
+toyota,C-HR,1.8,Hybrid,,74.3,135,284
+toyota,C-HR,1.8,Other,,57.7,135,5
+toyota,C-HR,1.8,Petrol,,74.3,0,1
+toyota,C-HR,2.0,Hybrid,,54.3,135,12
+toyota,C-HR,2.0,Other,,54.3,135,1
+toyota,Camry,2.5,Hybrid,,52.3,135,10
+toyota,Corolla,1.2,Petrol,,39.2,145,55
+toyota,Corolla,1.6,Petrol,,37.2,268,2
+toyota,Corolla,1.8,Hybrid,,78.5,135,84
+toyota,Corolla,1.8,Petrol,,36.7,260,6
+toyota,Corolla,2.0,Hybrid,,72.4,135,49
+toyota,Corolla,2.0,Other,,53.3,135,1
+toyota,GT86,2.0,Petrol,,36.2,145,57
+toyota,Hilux,2.4,Diesel,,40.4,260,55
+toyota,Hilux,2.5,Diesel,,38.7,260,6
+toyota,Hilux,3.0,Diesel,,32.8,260,9
+toyota,IQ,1.0,Petrol,,64.2,0,7
+toyota,IQ,1.3,Petrol,,54.3,30,1
+toyota,Land Cruiser,2.8,Diesel,,30.1,145,27
+toyota,Land Cruiser,3.0,Diesel,,34.9,325,11
+toyota,Land Cruiser,4.5,Diesel,,29.7,540,1
+toyota,PROACE VERSO,2.0,Diesel,,38.7,145,12
+toyota,Prius,1.5,Hybrid,,65.7,10,3
+toyota,Prius,1.8,Hybrid,,85.6,0,178
+toyota,Prius,1.8,Other,,68.9,10,15
+toyota,RAV4,1.8,Petrol,,38.2,235,1
+toyota,RAV4,2.0,Diesel,,60.1,125,100
+toyota,RAV4,2.0,Other,,43.5,200,4
+toyota,RAV4,2.0,Petrol,,43.5,200,43
+toyota,RAV4,2.2,Diesel,,42.8,235,44
+toyota,RAV4,2.5,Hybrid,,55.4,20,187
+toyota,RAV4,2.5,Other,,51.1,140,1
+toyota,RAV4,2.5,Petrol,,57.6,20,1
+toyota,Supra,3.0,Other,,34.5,150,1
+toyota,Supra,3.0,Petrol,,34.5,145,7
+toyota,Urban Cruiser,1.3,Petrol,,50.4,125,2
+toyota,Urban Cruiser,1.4,Diesel,,57.6,125,1
+toyota,Verso,1.6,Diesel,,62.8,30,17
+toyota,Verso,1.6,Petrol,,41.5,200,29
+toyota,Verso,1.8,Other,,43.5,165,1
+toyota,Verso,1.8,Petrol,,43.2,165,38
+toyota,Verso,2.0,Diesel,,53.3,145,4
+toyota,Verso-S,1.3,Petrol,,51.4,125,3
+toyota,Yaris,1.0,Petrol,,65.7,30,77
+toyota,Yaris,1.3,Other,,51.5,88,2
+toyota,Yaris,1.3,Petrol,,55.4,30,471
+toyota,Yaris,1.4,Diesel,,80.7,0,19
+toyota,Yaris,1.5,Hybrid,,78.0,0,427
+toyota,Yaris,1.5,Other,,78.0,0,7
+toyota,Yaris,1.5,Petrol,,56.5,145,681
+toyota,Yaris,1.8,Petrol,,39.2,235,3
+vauxhall,Adam,1.0,Petrol,,57.6,30,11
+vauxhall,Adam,1.2,Petrol,,53.3,145,266
+vauxhall,Adam,1.4,Petrol,,52.3,125,91
+vauxhall,Agila,1.0,Petrol,,60.1,20,2
+vauxhall,Agila,1.2,Petrol,,51.4,125,17
+vauxhall,Ampera,1.4,Hybrid,,235.4,0,1
+vauxhall,Antara,2.0,Diesel,,37.7,302,4
+vauxhall,Antara,2.2,Diesel,,44.1,240,20
+vauxhall,Astra,1.0,Petrol,,62.8,145,196
+vauxhall,Astra,1.2,Diesel,,68.9,20,3
+vauxhall,Astra,1.2,Petrol,,54.3,145,82
+vauxhall,Astra,1.4,Petrol,,51.4,145,1022
+vauxhall,Astra,1.5,Diesel,,65.0,145,2
+vauxhall,Astra,1.6,Diesel,,72.4,20,504
+vauxhall,Astra,1.6,Petrol,,44.8,165,173
+vauxhall,Astra,1.7,Diesel,,62.8,30,17
+vauxhall,Astra,1.8,Petrol,,36.7,260,16
+vauxhall,Astra,2.0,Diesel,,60.1,125,61
+vauxhall,Astra,2.0,Petrol,,34.9,300,10
+vauxhall,Cascada,1.6,Petrol,,39.2,235,1
+vauxhall,Cascada,2.0,Diesel,,56.0,128,2
+vauxhall,Combo Life,1.2,Petrol,,42.2,145,30
+vauxhall,Combo Life,1.5,Diesel,,53.3,145,93
+vauxhall,Corsa,1.0,Petrol,,57.6,30,67
+vauxhall,Corsa,1.1,Petrol,,47.1,160,1
+vauxhall,Corsa,1.2,Diesel,,75.3,20,30
+vauxhall,Corsa,1.2,Petrol,,51.4,125,284
+vauxhall,Corsa,1.3,Diesel,,83.1,0,31
+vauxhall,Corsa,1.4,Petrol,,54.3,145,2150
+vauxhall,Corsa,1.5,Diesel,,70.6,150,4
+vauxhall,Corsa,1.6,Petrol,,37.7,235,24
+vauxhall,Corsa,1.7,Diesel,,61.4,30,1
+vauxhall,Crossland X,1.2,Petrol,,47.1,145,443
+vauxhall,Crossland X,1.5,Diesel,,60.1,145,74
+vauxhall,Crossland X,1.6,Diesel,,78.5,145,28
+vauxhall,GTC,1.4,Petrol,,47.1,160,43
+vauxhall,GTC,1.6,Diesel,,65.7,30,12
+vauxhall,GTC,1.6,Petrol,,44.8,160,6
+vauxhall,GTC,2.0,Diesel,,60.1,125,9
+vauxhall,GTC,2.0,Petrol,,36.2,145,12
+vauxhall,Grandland X,1.2,Petrol,,44.1,145,239
+vauxhall,Grandland X,1.5,Diesel,,56.5,145,136
+vauxhall,Grandland X,1.5,Petrol,,55.4,145,1
+vauxhall,Grandland X,1.6,Diesel,,70.6,145,60
+vauxhall,Grandland X,2.0,Diesel,,46.3,145,7
+vauxhall,Insignia,1.4,Petrol,,50.4,125,25
+vauxhall,Insignia,1.5,Petrol,,47.1,145,166
+vauxhall,Insignia,1.6,Diesel,,68.9,25,252
+vauxhall,Insignia,1.6,Petrol,,44.8,145,4
+vauxhall,Insignia,1.8,Petrol,,40.4,205,24
+vauxhall,Insignia,2.0,Diesel,,54.3,145,339
+vauxhall,Insignia,2.8,Petrol,,26.6,555,3
+vauxhall,Kadjar,1.3,Petrol,,42.2,145,1
+vauxhall,Meriva,1.2,Diesel,,57.6,125,3
+vauxhall,Meriva,1.4,Petrol,,47.1,145,166
+vauxhall,Meriva,1.6,Diesel,,64.2,30,14
+vauxhall,Meriva,1.6,Petrol,,37.7,265,3
+vauxhall,Meriva,1.7,Diesel,,45.2,202,8
+vauxhall,Mokka,1.4,Petrol,,44.8,160,242
+vauxhall,Mokka,1.6,Diesel,,65.7,30,143
+vauxhall,Mokka,1.6,Petrol,,40.9,200,164
+vauxhall,Mokka,1.7,Diesel,,60.1,30,84
+vauxhall,Mokka X,1.4,Petrol,,39.2,145,1298
+vauxhall,Mokka X,1.6,Diesel,,65.7,145,157
+vauxhall,Mokka X,1.6,Petrol,,42.2,200,204
+vauxhall,Tigra,1.4,Petrol,,46.3,162,2
+vauxhall,Tigra,1.8,Petrol,,36.7,265,1
+vauxhall,Vectra,1.8,Petrol,,38.7,235,1
+vauxhall,Vectra,1.9,Diesel,,39.8,200,1
+vauxhall,Viva,1.0,Other,,65.7,0,1
+vauxhall,Viva,1.0,Petrol,,62.8,145,361
+vauxhall,Vivaro,1.6,Diesel,,48.4,150,16
+vauxhall,Zafira,1.4,Petrol,,41.5,200,347
+vauxhall,Zafira,1.6,Diesel,,62.8,30,18
+vauxhall,Zafira,1.6,Petrol,,42.2,205,24
+vauxhall,Zafira,1.7,Diesel,,55.4,145,10
+vauxhall,Zafira,1.8,Petrol,,39.2,240,12
+vauxhall,Zafira,1.9,Diesel,,45.6,235,3
+vauxhall,Zafira,2.0,Diesel,,54.3,145,51
+vauxhall,Zafira,2.0,Petrol,,29.4,555,1
+vauxhall,Zafira Tourer,1.4,Petrol,,41.5,200,38
+vauxhall,Zafira Tourer,1.6,Diesel,,62.8,30,3
+vauxhall,Zafira Tourer,1.8,Petrol,,39.2,235,1
+vauxhall,Zafira Tourer,2.0,Diesel,,54.3,145,7
+volkswagen,Amarok,2.0,Diesel,,35.3,260,19
+volkswagen,Amarok,3.0,Diesel,,33.6,260,68
+volkswagen,Arteon,1.5,Petrol,,40.4,145,25
+volkswagen,Arteon,2.0,Diesel,,50.4,145,108
+volkswagen,Arteon,2.0,Other,,48.8,148,2
+volkswagen,Arteon,2.0,Petrol,,47.1,145,64
+volkswagen,Beetle,1.2,Petrol,,51.4,145,17
+volkswagen,Beetle,1.4,Petrol,,48.7,150,11
+volkswagen,Beetle,1.6,Diesel,,65.7,30,6
+volkswagen,Beetle,1.6,Petrol,,36.7,260,7
+volkswagen,Beetle,1.9,Diesel,,50.4,150,1
+volkswagen,Beetle,2.0,Diesel,,61.4,125,19
+volkswagen,Beetle,2.0,Petrol,,38.0,235,8
+volkswagen,CC,1.4,Petrol,,49.6,145,3
+volkswagen,CC,1.8,Petrol,,39.2,200,4
+volkswagen,CC,2.0,Diesel,,58.9,125,62
+volkswagen,Caddy,1.6,Diesel,,48.7,200,1
+volkswagen,Caddy,2.0,Diesel,,57.8,145,4
+volkswagen,Caddy Life,1.6,Diesel,,49.6,165,1
+volkswagen,Caddy Life,2.0,Diesel,,55.4,145,3
+volkswagen,Caddy Maxi,1.6,Diesel,,48.7,200,3
+volkswagen,Caddy Maxi,2.0,Diesel,,56.5,145,1
+volkswagen,Caddy Maxi Life,1.4,Petrol,,47.1,145,1
+volkswagen,Caddy Maxi Life,1.6,Diesel,,48.7,205,1
+volkswagen,Caddy Maxi Life,2.0,Diesel,,46.3,145,50
+volkswagen,California,2.0,Diesel,,33.2,260,13
+volkswagen,Caravelle,2.0,Diesel,,33.6,145,78
+volkswagen,Caravelle,2.5,Diesel,,34.4,325,3
+volkswagen,Eos,1.4,Petrol,,41.5,185,1
+volkswagen,Eos,2.0,Diesel,,53.4,160,4
+volkswagen,Fox,1.2,Petrol,,46.3,148,2
+volkswagen,Fox,1.4,Petrol,,42.0,200,1
+volkswagen,Golf,1.0,Other,,45.6,150,3
+volkswagen,Golf,1.0,Petrol,,49.6,145,230
+volkswagen,Golf,1.2,Petrol,,57.6,30,19
+volkswagen,Golf,1.4,Diesel,,72.4,145,9
+volkswagen,Golf,1.4,Hybrid,,156.9,135,49
+volkswagen,Golf,1.4,Other,,188.3,0,8
+volkswagen,Golf,1.4,Petrol,,53.3,30,609
+volkswagen,Golf,1.5,Hybrid,,44.8,148,16
+volkswagen,Golf,1.5,Other,,43.5,145,3
+volkswagen,Golf,1.5,Petrol,,47.1,145,636
+volkswagen,Golf,1.6,Diesel,,67.3,20,713
+volkswagen,Golf,1.6,Petrol,,41.5,200,11
+volkswagen,Golf,1.9,Diesel,,53.3,145,2
+volkswagen,Golf,2.0,Diesel,,62.8,30,861
+volkswagen,Golf,2.0,Other,,48.2,145,8
+volkswagen,Golf,2.0,Petrol,,39.8,145,645
+volkswagen,Golf,3.2,Petrol,,25.4,448,2
+volkswagen,Golf SV,1.0,Petrol,,45.3,145,4
+volkswagen,Golf SV,1.2,Petrol,,56.5,30,1
+volkswagen,Golf SV,1.4,Petrol,,54.3,30,49
+volkswagen,Golf SV,1.5,Petrol,,43.5,145,88
+volkswagen,Golf SV,1.6,Diesel,,72.4,0,46
+volkswagen,Golf SV,2.0,Diesel,,60.1,145,25
+volkswagen,Jetta,1.6,Diesel,,67.3,20,4
+volkswagen,Jetta,2.0,Diesel,,67.3,20,20
+volkswagen,Passat,1.4,Hybrid,,43.5,135,45
+volkswagen,Passat,1.4,Other,,41.5,135,1
+volkswagen,Passat,1.4,Petrol,,55.4,145,18
+volkswagen,Passat,1.5,Other,,39.8,148,2
+volkswagen,Passat,1.5,Petrol,,42.8,145,89
+volkswagen,Passat,1.6,Diesel,,68.9,20,127
+volkswagen,Passat,1.8,Petrol,,48.7,145,1
+volkswagen,Passat,2.0,Diesel,,61.4,125,404
+volkswagen,Passat,2.0,Other,,49.6,150,1
+volkswagen,Passat,2.0,Petrol,,35.8,145,23
+volkswagen,Polo,1.0,Other,,48.7,145,5
+volkswagen,Polo,1.0,Petrol,,58.9,145,1201
+volkswagen,Polo,1.2,Diesel,,72.4,20,7
+volkswagen,Polo,1.2,Other,,60.1,20,3
+volkswagen,Polo,1.2,Petrol,,60.1,20,984
+volkswagen,Polo,1.4,Diesel,,83.1,0,58
+volkswagen,Polo,1.4,Petrol,,61.4,20,130
+volkswagen,Polo,1.6,Diesel,,57.7,145,35
+volkswagen,Polo,1.8,Petrol,,47.0,145,55
+volkswagen,Polo,2.0,Other,,39.8,145,1
+volkswagen,Polo,2.0,Petrol,,39.8,145,79
+volkswagen,Scirocco,1.4,Petrol,,52.3,125,24
+volkswagen,Scirocco,2.0,Diesel,,55.4,30,127
+volkswagen,Scirocco,2.0,Petrol,,44.1,145,41
+volkswagen,Sharan,1.4,Other,,32.5,145,1
+volkswagen,Sharan,1.4,Petrol,,32.5,145,32
+volkswagen,Sharan,2.0,Diesel,,43.5,145,180
+volkswagen,Sharan,2.0,Other,,41.5,150,1
+volkswagen,Sharan,2.0,Petrol,,29.6,442,2
+volkswagen,Shuttle,2.0,Diesel,,45.6,145,49
+volkswagen,T-Cross,1.0,Petrol,,47.9,145,167
+volkswagen,T-Cross,1.2,Diesel,,52.3,145,2
+volkswagen,T-Cross,1.6,Diesel,,52.3,145,70
+volkswagen,T-Roc,1.0,Other,,44.1,145,1
+volkswagen,T-Roc,1.0,Petrol,,55.4,145,76
+volkswagen,T-Roc,1.5,Other,,42.2,145,2
+volkswagen,T-Roc,1.5,Petrol,,42.2,145,202
+volkswagen,T-Roc,1.6,Diesel,,50.4,145,93
+volkswagen,T-Roc,1.6,Other,,50.4,145,1
+volkswagen,T-Roc,2.0,Diesel,,50.4,145,119
+volkswagen,T-Roc,2.0,Other,,49.6,145,3
+volkswagen,T-Roc,2.0,Petrol,,32.5,145,69
+volkswagen,Tiguan,1.4,Petrol,,46.3,145,133
+volkswagen,Tiguan,1.5,Diesel,,37.2,145,6
+volkswagen,Tiguan,1.5,Other,,37.7,145,1
+volkswagen,Tiguan,1.5,Petrol,,38.2,145,76
+volkswagen,Tiguan,2.0,Diesel,,49.6,145,1049
+volkswagen,Tiguan,2.0,Other,,40.4,150,13
+volkswagen,Tiguan,2.0,Petrol,,38.2,145,106
+volkswagen,Tiguan Allspace,1.4,Petrol,,43.5,145,2
+volkswagen,Tiguan Allspace,1.5,Petrol,,35.8,145,10
+volkswagen,Tiguan Allspace,2.0,Diesel,,39.2,145,64
+volkswagen,Tiguan Allspace,2.0,Petrol,,30.7,145,5
+volkswagen,Touareg,3.0,Diesel,,34.5,145,259
+volkswagen,Touareg,3.0,Other,,25.5,145,3
+volkswagen,Touareg,3.0,Petrol,,25.5,145,6
+volkswagen,Touran,1.0,Petrol,,40.9,145,8
+volkswagen,Touran,1.2,Petrol,,52.3,145,9
+volkswagen,Touran,1.4,Petrol,,49.6,145,26
+volkswagen,Touran,1.5,Other,,38.7,145,1
+volkswagen,Touran,1.5,Petrol,,38.7,145,31
+volkswagen,Touran,1.6,Diesel,,61.4,30,139
+volkswagen,Touran,1.6,Petrol,,35.2,302,2
+volkswagen,Touran,1.9,Diesel,,47.1,200,1
+volkswagen,Touran,2.0,Diesel,,60.1,145,67
+volkswagen,Up,1.0,Other,,58.6,82,2
+volkswagen,Up,1.0,Petrol,,62.8,20,676
+audi,A1,,,,56.5,30,1055
+audi,A2,,,,65.7,30,1
+audi,A3,,,,56.5,145,1537
+audi,A4,,,,52.3,145,1119
+audi,A5,,,,50.4,145,673
+audi,A6,,,,56.5,145,604
+audi,A7,,,,47.9,145,93
+audi,A8,,,,47.1,145,97
+audi,Q2,,,,47.9,145,656
+audi,Q3,,,,47.9,145,1080
+audi,Q5,,,,39.2,145,685
+audi,Q7,,,,33.6,145,311
+audi,Q8,,,,33.6,145,55
+audi,R8,,,,21.5,148,26
+audi,RS3,,,,34.0,150,30
+audi,RS4,,,,29.1,145,24
+audi,RS5,,,,30.1,145,23
+audi,RS6,,,,29.4,325,32
+audi,RS7,,,,28.8,555,1
+audi,S3,,,,40.9,200,18
+audi,S4,,,,37.5,148,6
+audi,S5,,,,34.9,300,3
+audi,S8,,,,30.1,315,4
+audi,SQ5,,,,41.5,248,12
+audi,SQ7,,,,39.2,145,7
+audi,TT,,,,44.1,145,272
+bmw,1 Series,,,,57.7,145,1580
+bmw,2 Series,,,,52.3,145,941
+bmw,3 Series,,,,54.3,145,1954
+bmw,4 Series,,,,56.5,145,794
+bmw,5 Series,,,,60.1,145,833
+bmw,6 Series,,,,49.6,160,84
+bmw,7 Series,,,,44.1,145,84
+bmw,8 Series,,,,33.2,145,35
+bmw,M2,,,,29.1,145,17
+bmw,M3,,,,34.0,305,22
+bmw,M4,,,,34.0,145,101
+bmw,M5,,,,25.5,145,20
+bmw,M6,,,,28.5,555,6
+bmw,X1,,,,56.5,145,645
+bmw,X2,,,,48.7,145,211
+bmw,X3,,,,54.3,145,425
+bmw,X4,,,,42.8,145,141
+bmw,X5,,,,37.7,145,357
+bmw,X6,,,,37.7,145,87
+bmw,X7,,,,33.6,145,43
+bmw,Z3,,,,35.3,270,7
+bmw,Z4,,,,38.7,145,91
+bmw,i3,,,,470.8,0,35
+bmw,i8,,,,134.5,135,13
+ford,B-MAX,,,,55.4,145,287
+ford,C-MAX,,,,61.4,30,424
+ford,EcoSport,,,,53.3,145,906
+ford,Edge,,,,47.9,150,159
+ford,Escort,,,,34.4,265,1
+ford,Fiesta,,,,62.8,145,5217
+ford,Focus,,,,60.1,145,3624
+ford,Fusion,,,,43.2,200,8
+ford,Galaxy,,,,55.4,145,177
+ford,Grand C-MAX,,,,58.9,30,198
+ford,Grand Tourneo Connect,,,,61.4,125,39
+ford,KA,,,,57.7,30,154
+ford,Ka+,,,,57.7,145,433
+ford,Kuga,,,,54.3,145,1776
+ford,Mondeo,,,,62.8,140,413
+ford,Mustang,,,,22.6,145,45
+ford,Puma,,,,50.4,145,57
+ford,Ranger,,,,28.3,240,1
+ford,S-MAX,,,,54.3,145,227
+ford,Streetka,,,,35.3,270,1
+ford,Tourneo Connect,,,,61.4,125,29
+ford,Tourneo Custom,,,,38.8,145,50
+hyundai,Amica,,,,46.3,160,1
+hyundai,Getz,,,,51.4,125,4
+hyundai,I10,,,,60.1,145,828
+hyundai,I20,,,,55.4,145,390
+hyundai,I30,,,,56.5,145,433
+hyundai,I40,,,,65.7,125,93
+hyundai,I800,,,,31.7,145,98
+hyundai,IX20,,,,50.4,145,156
+hyundai,IX35,,,,53.3,150,90
+hyundai,Ioniq,,,,78.5,135,220
+hyundai,Kona,,,,44.1,145,276
+hyundai,Santa Fe,,,,42.2,145,195
+hyundai,Terracan,,,,32.8,325,2
+hyundai,Tucson,,,,50.4,145,1018
+hyundai,Veloster,,,,43.5,160,3
+mercedes,180,,,,72.4,20,1
+mercedes,200,,,,64.2,145,1
+mercedes,220,,,,61.4,145,1
+mercedes,A Class,,,,64.2,145,1954
+mercedes,B Class,,,,55.4,145,458
+mercedes,C Class,,,,58.9,145,2916
+mercedes,CL Class,,,,53.3,145,414
+mercedes,CLA Class,,,,53.3,145,67
+mercedes,CLC Class,,,,35.8,302,2
+mercedes,CLK,,,,39.2,300,7
+mercedes,CLS Class,,,,49.6,145,191
+mercedes,E Class,,,,58.9,145,1559
+mercedes,G Class,,,,21.4,150,15
+mercedes,GL Class,,,,55.4,145,94
+mercedes,GLA Class,,,,56.5,145,658
+mercedes,GLB Class,,,,46.3,145,15
+mercedes,GLC Class,,,,56.5,145,745
+mercedes,GLE Class,,,,37.7,145,362
+mercedes,GLS Class,,,,37.2,145,59
+mercedes,M Class,,,,39.2,300,63
+mercedes,R Class,,,,31.8,445,2
+mercedes,S Class,,,,48.7,145,155
+mercedes,SL CLASS,,,,47.1,145,215
+mercedes,SLK,,,,56.5,150,81
+mercedes,V Class,,,,45.6,145,155
+mercedes,X-CLASS,,,,35.8,260,56
+skoda,Citigo,,,,64.2,20,377
+skoda,Fabia,,,,60.1,145,1253
+skoda,Kamiq,,,,46.7,145,104
+skoda,Karoq,,,,50.4,145,297
+skoda,Kodiaq,,,,40.9,145,380
+skoda,Octavia,,,,58.9,145,1173
+skoda,Rapid,,,,60.1,125,118
+skoda,Roomster,,,,49.6,145,14
+skoda,Scala,,,,49.6,145,159
+skoda,Superb,,,,56.5,145,646
+skoda,Yeti,,,,51.4,125,108
+skoda,Yeti Outdoor,,,,51.4,125,344
+toyota,Auris,,,,72.4,0,590
+toyota,Avensis,,,,61.4,145,96
+toyota,Aygo,,,,68.9,145,1540
+toyota,C-HR,,,,74.3,135,398
+toyota,Camry,,,,52.3,135,10
+toyota,Corolla,,,,72.4,135,197
+toyota,GT86,,,,36.2,145,57
+toyota,Hilux,,,,37.7,260,70
+toyota,IQ,,,,62.2,10,8
+toyota,Land Cruiser,,,,31.4,150,39
+toyota,PROACE VERSO,,,,38.7,145,12
+toyota,Prius,,,,85.6,0,196
+toyota,RAV4,,,,55.4,125,381
+toyota,Supra,,,,34.5,145,8
+toyota,Urban Cruiser,,,,50.4,125,3
+toyota,Verso,,,,42.8,165,89
+toyota,Verso-S,,,,51.4,125,3
+toyota,Yaris,,,,58.0,135,1687
+vauxhall,Adam,,,,53.3,125,368
+vauxhall,Agila,,,,55.4,30,19
+vauxhall,Ampera,,,,235.4,0,1
+vauxhall,Antara,,,,44.1,240,24
+vauxhall,Astra,,,,51.4,145,2086
+vauxhall,Cascada,,,,54.3,130,3
+vauxhall,Combo Life,,,,53.3,145,123
+vauxhall,Corsa,,,,54.3,145,2592
+vauxhall,Crossland X,,,,47.1,145,545
+vauxhall,GTC,,,,47.1,160,82
+vauxhall,Grandland X,,,,48.7,145,443
+vauxhall,Insignia,,,,54.3,145,813
+vauxhall,Kadjar,,,,42.2,145,1
+vauxhall,Meriva,,,,47.1,145,194
+vauxhall,Mokka,,,,44.8,160,633
+vauxhall,Mokka X,,,,42.2,145,1659
+vauxhall,Tigra,,,,46.3,165,3
+vauxhall,Vectra,,,,39.2,218,2
+vauxhall,Viva,,,,62.8,145,362
+vauxhall,Vivaro,,,,48.4,150,16
+vauxhall,Zafira,,,,42.2,200,466
+vauxhall,Zafira Tourer,,,,42.2,200,49
+volkswagen,Amarok,,,,35.3,260,87
+volkswagen,Arteon,,,,47.1,145,199
+volkswagen,Beetle,,,,50.4,145,69
+volkswagen,CC,,,,58.9,125,69
+volkswagen,Caddy,,,,55.4,145,5
+volkswagen,Caddy Life,,,,52.5,145,4
+volkswagen,Caddy Maxi,,,,50.5,180,4
+volkswagen,Caddy Maxi Life,,,,46.3,145,52
+volkswagen,California,,,,33.2,260,13
+volkswagen,Caravelle,,,,33.6,145,81
+volkswagen,Eos,,,,48.0,185,5
+volkswagen,Fox,,,,46.3,150,3
+volkswagen,Golf,,,,53.3,145,3824
+volkswagen,Golf SV,,,,54.3,145,213
+volkswagen,Jetta,,,,67.3,20,24
+volkswagen,Passat,,,,60.1,145,711
+volkswagen,Polo,,,,60.1,145,2558
+volkswagen,Scirocco,,,,53.3,125,192
+volkswagen,Sharan,,,,42.2,145,216
+volkswagen,Shuttle,,,,45.6,145,49
+volkswagen,T-Cross,,,,47.9,145,239
+volkswagen,T-Roc,,,,50.0,145,566
+volkswagen,Tiguan,,,,47.9,145,1384
+volkswagen,Tiguan Allspace,,,,39.2,145,81
+volkswagen,Touareg,,,,34.5,145,268
+volkswagen,Touran,,,,60.1,145,284
+volkswagen,Up,,,,62.8,20,678
+audi,,,,,49.6,145,8424
+bmw,,,,,53.3,145,8526
+ford,,,,,58.9,145,14226
+hyundai,,,,,55.4,145,3807
+mercedes,,,,,56.5,145,10246
+skoda,,,,,57.7,145,4973
+toyota,,,,,62.8,135,5384
+vauxhall,,,,,51.4,145,10484
+volkswagen,,,,,53.3,145,11878

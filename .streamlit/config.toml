@@ -1,0 +1,17 @@
+# Tema "Showroom": abu terang, kartu putih, hitam untuk pilihan, merah untuk aksi. Hiasan lain ada di style.css
+[client]
+toolbarMode = "minimal"                # tombol Deploy dan menu pengembang disembunyikan
+
+[theme]
+base = "light"
+primaryColor = "#E32B31"               # merah: tombol utama
+backgroundColor = "#ECEFF2"
+secondaryBackgroundColor = "#F6F7F9"   # kotak isian
+textColor = "#101114"
+borderColor = "#D5D9DE"
+showWidgetBorder = true
+# Diambil browser dari Google Fonts; tanpa internet jatuh ke huruf bawaan
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "'Inter Tight':https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&display=swap, sans-serif"
+baseRadius = "0.875rem"
+buttonRadius = "full"
