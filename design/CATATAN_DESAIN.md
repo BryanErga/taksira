@@ -29,6 +29,7 @@ Kalau ada keputusan baru yang mengubah salah satu baris di bawah, perbarui baris
 - Judul tab mengikuti halaman.
 - Iklan Streamlit "Help agents write better apps" disembunyikan.
 - Baris bacaan di Tentang paling panjang sekitar 80 huruf.
+- Di "Cara membaca hasil", tiap potongan kartu dan artinya berada dalam satu kotak, dikelompokkan jadi Harga, Kotak merah, dan Data yang dipakai. Hal yang berlaku untuk semua kotak merah ditulis sekali di pengantarnya.
 
 ### HP (lebar sampai 640 piksel)
 - Menu melayang di bawah dan tidak tembus pandang. Jaraknya 54 piksel dari tepi bawah, supaya tidak tertutup lencana Streamlit Cloud.
@@ -36,7 +37,7 @@ Kalau ada keputusan baru yang mengubah salah satu baris di bawah, perbarui baris
 - Di langkah pertama, kartu mobil di atas dan pendek, jadi pilihan merek langsung terlihat.
 - "Ubah mesin" dan "Ubah pemakaian" dibuka di pertanyaannya, bukan di atas halaman.
 - Mulai lebar 375, bahan bakar dan transmisi masing-masing satu baris.
-- Ketiga tab Tentang muat, spanduknya pendek, dan kartu angkanya sebaris.
+- Ketiga tab Tentang muat dan tulisannya satu baris mulai lebar 320, spanduknya pendek, dan kartu angkanya sebaris.
 - Di lebar 320: "Volkswagen" satu baris, "Sebelumnya" dan "Selanjutnya" utuh.
 
 ### HP miring dan tablet tegak (641 sampai 960 piksel)

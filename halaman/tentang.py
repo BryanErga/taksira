@@ -82,7 +82,7 @@ TIPE_BARU = ("skoda", "Kamiq")  # contoh tahun yang belum ada di data: tipe yang
 
 @st.cache_resource
 def cara_baca():
-    """Isi kartu harga dijelaskan urut dari atas, tiap butir dengan potongan kartunya sebagai contoh."""
+    """Isi kartu harga dijelaskan urut dari atas. Tiap butir satu kotak: potongan kartunya, lalu artinya."""
     model = muat_model()
     lazim = muat_lazim()
 
@@ -93,35 +93,47 @@ def cara_baca():
     harga, rendah, tinggi, _ = taksir_contoh(CONTOH_MOBIL)
     harga_tua, rendah_tua, tinggi_tua, _ = taksir_contoh({**CONTOH_MOBIL, "year": TAHUN_TUA})
     tahun_kosong = rentang_tahun(lazim)[TIPE_BARU][0] - 7  # jauh sebelum iklan tertuanya
-    butir = [
-        (f'<b class="contoh-harga">{pound(harga)}</b>', "Angka besar: perkiraan harga",
-         "Kira-kira segini mobil seperti itu dipasang di iklan jual pada tahun 2020."),
-        (f'<b>{pound(rendah)} sampai {pound(tinggi)}</b>', "Kisaran acuan: harga terendah sampai tertinggi",
-         f"Harga di iklan jarang persis sama dengan perkiraan. Karena itu kami beri jarak {LEBAR_BIASA:.0%} ke bawah "
-         f"dan ke atas. Saat kami coba, harga {PELUANG_BIASA} mobil berada di kisaran ini."),
-        ('<span class="contoh-awas">Mobil tua atau murah lebih sulit ditaksir.</span>',
-         "Kotak merah: mobil tua atau murah",
-         f"Muncul untuk mobil buatan 2010 atau lebih lama, atau yang perkiraannya di bawah £5.000. Jaraknya kami "
-         f"perbesar jadi {LEBAR_SULIT:.0%}, dan itu pun hanya pas untuk {PELUANG_SULIT} mobil. Contohnya Golf tadi "
-         f"kalau buatan {TAHUN_TUA}: perkiraan {pound(harga_tua)}, kisaran {pound(rendah_tua)} sampai "
-         f"{pound(tinggi_tua)}."),
-        (f'<span class="contoh-awas">Belum ada iklan Skoda Kamiq tahun\u00a0{tahun_kosong} di data kami.</span>'
-         '<span class="contoh-atau">atau</span>'
-         '<span class="contoh-awas">Belum ada iklan Volkswagen Golf 6,6\u00a0L bensin di data kami.</span>',
-         "Kotak merah: belum ada di data kami",
-         "Muncul kalau tahunnya lebih lama atau lebih baru daripada semua iklan tipe itu, atau kalau tipe, mesin, "
-         "dan bahan bakarnya tidak pernah muncul bersama di data kami. Isianmu belum tentu salah, tetapi jaraknya "
-         f"kami perbesar jadi {LEBAR_SULIT:.0%} dan kalimat “{PELUANG_BIASA}” tidak ditulis."),
-        ('<span class="contoh-awas">Iklan BMW i8 hanya sedikit di data kami.</span>',
-         "Kotak merah: tipe yang jarang diiklankan",
-         f"Muncul kalau iklan tipe itu kurang dari {MIN_IKLAN} di data yang dipakai melatih model. Jaraknya juga jadi "
-         f"{LEBAR_SULIT:.0%} dan kalimat “{PELUANG_BIASA}” tidak ditulis. Yang muncul selalu hanya satu kotak merah."),
-        (f'<span class="contoh-isian">Tahun <b>{CONTOH_MOBIL["year"]}</b></span>', "Data yang dipakai: isianmu",
-         "Periksa sekali lagi. Kalau ada yang salah, tekan tombol Ubah di atas kartu, lalu taksir ulang."),
+
+    def potongan(label, nilai, kelas=""):
+        return f'<div class="contoh{kelas}"><span>{label}</span><strong>{nilai}</strong></div>'
+
+    def merah(pesan):
+        return f'<div class="contoh awas"><strong>{pesan}</strong></div>'
+
+    # Tiap kelompok: judul, pengantar (boleh kosong), lalu pasangan (potongan kartu, artinya)
+    kelompok = [
+        ("Harga", "", [
+            (potongan("Taksiran harga iklan", pound(harga), " besar"),
+             "Kira-kira segini mobil seperti itu dipasang di iklan jual pada tahun 2020."),
+            (potongan("Kisaran acuan", f"{pound(rendah)} sampai {pound(tinggi)}"),
+             f"Harga di iklan jarang persis sama dengan perkiraan. Karena itu kami beri jarak {LEBAR_BIASA:.0%} ke "
+             f"bawah dan ke atas. Saat kami coba, harga {PELUANG_BIASA} mobil berada di kisaran ini."),
+        ]),
+        ("Kotak merah",
+         f"Muncul kalau perkiraannya kurang pasti. Isianmu belum tentu salah. Kisarannya kami lebarkan jadi "
+         f"{LEBAR_SULIT:.0%}, dan kalimat “{PELUANG_BIASA}” tidak ditulis. Yang muncul selalu hanya satu.", [
+            (merah("Mobil tua atau murah lebih sulit ditaksir."),
+             f"Mobilnya buatan 2010 atau lebih lama, atau perkiraannya di bawah £5.000. Kisaran {LEBAR_SULIT:.0%} pun "
+             f"hanya pas untuk {PELUANG_SULIT} mobil. Kalau Golf tadi buatan {TAHUN_TUA}, perkiraannya "
+             f"{pound(harga_tua)}, kisarannya {pound(rendah_tua)} sampai {pound(tinggi_tua)}."),
+            (merah(f"Belum ada iklan Skoda Kamiq tahun\u00a0{tahun_kosong} di data kami."),
+             "Tahunnya lebih lama atau lebih baru daripada semua iklan tipe itu."),
+            (merah("Belum ada iklan Volkswagen Golf 6,6\u00a0L bensin di data kami."),
+             "Tipe, mesin, dan bahan bakarnya tidak pernah muncul bersama di data kami."),
+            (merah("Iklan BMW i8 hanya sedikit di data kami."),
+             f"Iklan tipe itu kurang dari {MIN_IKLAN} di data yang dipakai melatih model."),
+        ]),
+        ("Data yang dipakai", "", [
+            (potongan("Tahun", CONTOH_MOBIL["year"]),
+             "Ini isianmu, jadi periksa sekali lagi. Kalau ada yang salah, tekan tombol Ubah di atas kartu, "
+             "lalu taksir ulang."),
+        ]),
     ]
-    return ('<div class="baca"><p>Contohnya VW Golf 2019, mesin 2,0 liter, sudah dipakai 20.000 mil.</p>'
-            + "".join(f'<div><span class="contoh">{contoh}</span><div><strong>{judul}</strong><p>{arti}</p></div></div>'
-                      for contoh, judul, arti in butir) + "</div>")
+    html = '<div class="baca"><p>Contohnya VW Golf 2019, mesin 2,0 liter, sudah dipakai 20.000 mil.</p>'
+    for judul, pengantar, butir in kelompok:
+        html += f"<h4>{judul}</h4>" + (f"<p>{pengantar}</p>" if pengantar else "")
+        html += "".join(f'<div class="butir">{contoh}<p>{arti}</p></div>' for contoh, arti in butir)
+    return html + "</div>"
 
 
 @st.cache_resource
@@ -160,7 +172,7 @@ st.html(f'<div class="spanduk"><div><h1>Tentang {NAMA_APP}</h1><p>{NAMA_APP} (da
         f'taksirannya rata-rata meleset 6,42%.</p></div>{foto_mobil("volkswagen_golf", "masuk")}</div>')
 
 # Bagian teknis dipisah, supaya yang bukan orang data tidak harus melewatinya
-pengguna, teknis, temuan = st.tabs(["Panduan pemakaian", "Data dan model", "Temuan"])
+pengguna, teknis, temuan = st.tabs(["Panduan", "Data dan model", "Temuan"])
 
 with pengguna:
     kiri, kanan = st.columns(2, gap="medium")
