@@ -31,9 +31,8 @@ h1, h2, h3 { text-wrap: balance; word-spacing: .08em; }
 
 /* ---------- Menu ---------- */
 .st-key-bilah { justify-content: space-between; flex-wrap: nowrap; margin-bottom: 8px; }
-.merek { display: flex; align-items: center; gap: 10px; }
-.merek img { width: 42px; height: 42px; }
-.merek strong { font: 700 1.45rem/1 var(--judul); letter-spacing: -.03em; }
+.merek { display: flex; align-items: center; }
+.merek img { width: auto; height: 48px; }
 .st-key-menu { width: auto; flex: none; flex-wrap: nowrap; gap: 4px; padding: 5px; background: #fff; border-radius: 999px; box-shadow: var(--bayang); }
 [data-testid="stLayoutWrapper"]:has(> .st-key-menu), .st-key-menu > *, .st-key-menu [class*="st-key-menu_"] { width: auto; flex: none; }
 .st-key-menu a { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; background: transparent; }

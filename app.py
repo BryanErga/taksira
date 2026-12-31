@@ -20,7 +20,7 @@ st.html(FOLDER / "style.css")          # berlaku untuk semua halaman
 
 # Menu buatan sendiri: di atas pada layar lebar, melayang di bawah pada HP (diatur di style.css)
 with st.container(key="bilah", horizontal=True, vertical_alignment="center"):
-    st.html(f'<div class="merek"><img src="{gambar("logo_simbol.svg")}" alt=""><strong>{NAMA_APP}</strong></div>')
+    st.html(f'<div class="merek"><img src="{gambar("logo.svg")}" alt="{NAMA_APP}"></div>')
     with st.container(key="menu", horizontal=True):
         for nama, tujuan in MENU.items():
             with st.container(key=f"menu_{nama}" + ("_kini" if tujuan.url_path == halaman.url_path else "")):
